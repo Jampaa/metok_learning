@@ -50,14 +50,15 @@ class FirestoreVocabRepository implements VocabRepository {
 
   @override
   Future<VocabEntry?> get(String wordId) async {
-    try {
-      final d = await _db
-          .collection('vocab')
-          .doc(wordId)
-          .get()
-          .timeout(const Duration(seconds: 4));
-      if (d.exists) return VocabEntry.fromMap(d.id, d.data()!);
-    } catch (_) {}
+    final ref = _db.collection('vocab').doc(wordId);
+    for (final source in [Source.cache, Source.serverAndCache]) {
+      try {
+        final d = await ref
+            .get(GetOptions(source: source))
+            .timeout(const Duration(seconds: 4));
+        if (d.exists) return VocabEntry.fromMap(d.id, d.data()!);
+      } catch (_) {}
+    }
     return _fallback.get(wordId);
   }
 

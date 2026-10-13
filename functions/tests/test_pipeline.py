@@ -67,26 +67,53 @@ def test_new_word_from_dictionary_is_verified_and_gets_audio():
     fake = Fake(APPLE, dictionary="ཀུ་ཤུ")
     r = run(fake)
     assert r["word"] == {"id": "apple", "english": "apple", "tibetan": "ཀུ་ཤུ", "phonetic": "",
-                         "verified": True, "audioUrl": "https://a/x.wav", "category": "food"}
+                         "verified": True, "audioUrl": "https://a/x.wav", "category": "food",
+                         "needsReview": False}
     assert fake.vocab["apple"]["source"] == "monlam_dictionary"
     assert fake.audio_calls == ["apple"]
 
 
-def test_llm_guess_is_saved_but_never_sent_to_the_app():
+def test_melong_word_is_shown_flagged_and_spoken():
+    """Owner's rule (D74, revising D36): a Melong translation is shown and
+    gets audio, marked needsReview."""
     fake = Fake(APPLE, dictionary=None, llm="ཀུ་ཤུ")
     r = run(fake)
     assert r["status"] == "found"
+    assert r["word"]["tibetan"] == "ཀུ་ཤུ"
+    assert r["word"]["verified"] is True
+    assert r["word"]["needsReview"] is True
+    assert r["word"]["audioUrl"] == "https://a/x.wav"
+    assert fake.vocab["apple"]["source"] == "monlam_llm"
+    assert fake.vocab["apple"]["needsReview"] is True
+    assert fake.audio_calls == ["apple"]
+
+
+def test_tibetan_from_anywhere_else_is_never_sent():
+    fake = Fake(APPLE, vocab={"apple": {"english": "apple", "tibetan": "x", "source": "gemini"}})
+    r = run(fake)
     assert r["word"]["tibetan"] == ""
     assert r["word"]["verified"] is False
-    assert r["word"]["audioUrl"] is None
-    assert fake.vocab["apple"] == {"english": "apple", "tibetan": "ཀུ་ཤུ", "phonetic": "", "verified": False,
-                                   "source": "monlam_llm", "category": "food", "createdAt": "now"}
-    assert fake.audio_calls == []
+
+
+def test_ensure_word_looks_up_monlam_once_and_saves():
+    fake = Fake(APPLE, dictionary="ཀུ་ཤུ")
+    doc = pipeline.ensure_word("apple", "apple", "fruits", fake, now=NOW)
+    assert doc["tibetan"] == "ཀུ་ཤུ" and fake.vocab["apple"]["source"] == "monlam_dictionary"
+    fake._dictionary = "SHOULD NOT BE CALLED"
+    assert pipeline.ensure_word("apple", "apple", "fruits", fake, now=NOW)["tibetan"] == "ཀུ་ཤུ"
+
+
+def test_ensure_word_keeps_what_it_had_when_monlam_has_nothing():
+    fake = Fake(APPLE, vocab={"thing": {"english": "thing", "tibetan": "", "category": "home"}})
+    doc = pipeline.ensure_word("thing", "thing", "home", fake, now=NOW)
+    assert doc["tibetan"] == ""
+    assert fake.vocab["thing"]["category"] == "home"
 
 
 def test_dictionary_outage_falls_back_to_llm():
     fake = Fake(APPLE, dictionary=RuntimeError("down"), llm="ཀུ་ཤུ")
-    assert run(fake)["word"]["verified"] is False
+    r = run(fake)
+    assert r["word"]["tibetan"] == "ཀུ་ཤུ" and r["word"]["needsReview"] is True
 
 
 def test_unknown_word_still_counts_as_found_in_english():

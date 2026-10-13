@@ -7,10 +7,7 @@ import 'package:go_router/go_router.dart';
 import '../../app/routes.dart';
 import '../../app/tab_visits.dart';
 import '../../data/curriculum_providers.dart';
-import '../../data/models/progress.dart';
 import '../../data/models/word.dart';
-import '../../data/stickers.dart';
-import '../../services/providers.dart';
 import '../../theme/colors.dart';
 import '../../theme/motion.dart';
 import '../../theme/text.dart';
@@ -21,7 +18,7 @@ import '../../widgets/toy_surface.dart';
 import '../../widgets/word_photo.dart';
 
 /// My Backpack (spec §5): the words the child has found, each card showing
-/// the child's own photo (D37), plus stickers from map chests.
+/// the child's own photo (D37). (Chest stickers went with the map, D73.)
 class BackpackScreen extends ConsumerWidget {
   const BackpackScreen({super.key});
 
@@ -31,7 +28,6 @@ class BackpackScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final words = ref.watch(wordsProvider).value ?? const <FoundWord>[];
-    final stickers = ref.watch(stickersProvider).value ?? const <EarnedSticker>[];
     final visit = ref.watch(tabVisitProvider(1));
 
     return SafeArea(
@@ -74,29 +70,6 @@ class BackpackScreen extends ConsumerWidget {
               );
             }),
           const SizedBox(height: 28),
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: [
-              Expanded(child: Text('Stickers', style: YText.heading(24))),
-              Text('${math.min(stickers.length, StickerCatalog.slots)} of ${StickerCatalog.slots} · from map chests',
-                  style: YText.text(14, color: YColors.muted, bold: true)),
-            ],
-          ),
-          const SizedBox(height: 12),
-          Row(
-            children: [
-              for (var i = 0; i < StickerCatalog.slots; i++) ...[
-                if (i > 0) const SizedBox(width: 14),
-                i < stickers.length
-                    ? PopIn(
-                        key: ValueKey('sticker-${stickers[i].id}'),
-                        child: _EarnedSticker(stickers[i].id),
-                      )
-                    : const _EmptySlot(),
-              ],
-            ],
-          ),
-          const SizedBox(height: 28),
           ToyButton(
             semanticLabel: 'Find more words',
             label: 'Find more words',
@@ -109,23 +82,23 @@ class BackpackScreen extends ConsumerWidget {
   }
 }
 
-/// One found word. Tapping plays its audio (verified words only) and
-/// wiggles the card.
-class WordCard extends ConsumerStatefulWidget {
+/// One found word. Tapping opens its word page (D65), with a small
+/// wiggle as it goes.
+class WordCard extends StatefulWidget {
   const WordCard({super.key, required this.word, this.tilt = 0});
 
   final FoundWord word;
   final double tilt;
 
   @override
-  ConsumerState<WordCard> createState() => _WordCardState();
+  State<WordCard> createState() => _WordCardState();
 }
 
-class _WordCardState extends ConsumerState<WordCard>
+class _WordCardState extends State<WordCard>
     with SingleTickerProviderStateMixin {
   late final AnimationController _wiggle = AnimationController(
     vsync: this,
-    duration: const Duration(milliseconds: 420),
+    duration: YMotion.answerWiggle,
   );
 
   @override
@@ -135,11 +108,8 @@ class _WordCardState extends ConsumerState<WordCard>
   }
 
   void _tap() {
-    final w = widget.word;
-    if (w.verified && w.tibetan.isNotEmpty) {
-      ref.read(audioServiceProvider).playWord(w.id, url: w.audioUrl);
-    }
     if (!ReducedMotion.of(context)) _wiggle.forward(from: 0);
+    context.push(Routes.wordPage(widget.word.id));
   }
 
   @override
@@ -149,7 +119,7 @@ class _WordCardState extends ConsumerState<WordCard>
     return Semantics(
       container: true,
       button: true,
-      label: showTibetan ? '${w.english}. Tap to hear it' : w.english,
+      label: '${w.english}. Open the word',
       excludeSemantics: true,
       child: GestureDetector(
         onTap: _tap,
@@ -197,67 +167,4 @@ class _WordCardState extends ConsumerState<WordCard>
       ),
     );
   }
-}
-
-class _EarnedSticker extends StatelessWidget {
-  const _EarnedSticker(this.id);
-
-  final String id;
-
-  @override
-  Widget build(BuildContext context) {
-    return Transform.rotate(
-      angle: -6 * math.pi / 180,
-      child: Container(
-        width: 72,
-        height: 72,
-        padding: const EdgeInsets.all(8),
-        decoration: BoxDecoration(
-          color: YColors.white,
-          shape: BoxShape.circle,
-          border: Border.all(color: YColors.ink, width: 2),
-        ),
-        child: Image.asset(StickerCatalog.asset(id),
-            semanticLabel: '$id sticker', fit: BoxFit.contain),
-      ),
-    );
-  }
-}
-
-class _EmptySlot extends StatelessWidget {
-  const _EmptySlot();
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      container: true,
-      label: 'Empty sticker slot',
-      child: const SizedBox.square(
-        dimension: 72,
-        child: CustomPaint(painter: _DashedCircle()),
-      ),
-    );
-  }
-}
-
-class _DashedCircle extends CustomPainter {
-  const _DashedCircle();
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final paint = Paint()
-      ..color = YColors.disabledBorder
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = 2.5
-      ..strokeCap = StrokeCap.round;
-    final rect = (Offset.zero & size).deflate(2);
-    const dashes = 18;
-    for (var i = 0; i < dashes; i++) {
-      final start = i * 2 * math.pi / dashes;
-      canvas.drawArc(rect, start, math.pi / dashes, false, paint);
-    }
-  }
-
-  @override
-  bool shouldRepaint(_DashedCircle old) => false;
 }

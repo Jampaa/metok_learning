@@ -1,24 +1,38 @@
 import 'package:go_router/go_router.dart';
 
 import '../features/backpack/backpack_screen.dart';
+import '../features/dev/dev_screen.dart';
+import '../features/gallery/category_screen.dart';
 import '../features/gallery/gallery_screen.dart';
-import '../features/map/map_screen.dart';
 import '../features/profile/parent_screen.dart';
 import '../features/profile/profile_screen.dart';
 import '../features/quests/quests_screen.dart';
 import '../features/scanner/scanner_screen.dart';
+import '../features/trace/trace_screen.dart';
+import '../features/word/sentence_screen.dart';
+import '../features/word/word_screen.dart';
 import 'routes.dart';
 import 'shell.dart';
 
 GoRouter buildRouter({String? status}) => GoRouter(
-      initialLocation: Routes.map,
+      initialLocation: Routes.gallery,
       routes: [
         StatefulShellRoute.indexedStack(
           builder: (context, state, shell) =>
               AppShell(navigationShell: shell),
           branches: [
             StatefulShellBranch(routes: [
-              GoRoute(path: Routes.map, builder: (_, _) => const MapScreen()),
+              GoRoute(
+                path: Routes.gallery,
+                builder: (_, _) => const GalleryScreen(),
+                routes: [
+                  GoRoute(
+                    path: ':category',
+                    builder: (_, state) =>
+                        CategoryScreen(category: state.pathParameters['category']!),
+                  ),
+                ],
+              ),
             ]),
             StatefulShellBranch(routes: [
               GoRoute(
@@ -41,8 +55,27 @@ GoRouter buildRouter({String? status}) => GoRouter(
         ),
         GoRoute(path: Routes.parents, builder: (_, _) => const ParentScreen()),
         GoRoute(
-          path: Routes.gallery,
-          builder: (_, _) => GalleryScreen(status: status),
+          path: Routes.word,
+          builder: (_, state) => WordScreen(
+            wordId: state.pathParameters['id']!,
+            fromScan: state.uri.queryParameters['from'] == 'scan',
+          ),
+          routes: [
+            GoRoute(
+              path: 'trace',
+              builder: (_, state) =>
+                  WordTraceScreen(wordId: state.pathParameters['id']!),
+            ),
+            GoRoute(
+              path: 'sentence',
+              builder: (_, state) =>
+                  SentenceScreen(wordId: state.pathParameters['id']!),
+            ),
+          ],
+        ),
+        GoRoute(
+          path: Routes.dev,
+          builder: (_, _) => DevScreen(status: status),
         ),
       ],
     );

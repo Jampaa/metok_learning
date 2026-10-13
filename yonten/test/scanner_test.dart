@@ -12,8 +12,8 @@ void main() {
     await tester.tap(find.bySemanticsLabel('Scan').first);
     await tester.pumpAndSettle();
     expect(find.text('Magic Eye'), findsOneWidget);
-    expect(find.text("Let's look!"), findsOneWidget);
-    expect(find.text("What's in your kitchen?"), findsOneWidget);
+    expect(find.text("Find something to snap!"), findsOneWidget);
+    expect(find.text('Point, snap, and discover a word!'), findsOneWidget);
   }
 
   Future<void> shoot(WidgetTester tester) async {
@@ -26,7 +26,8 @@ void main() {
       .widgetList<RichText>(find.byType(RichText))
       .map((r) => r.text.toPlainText())
       .firstWhere(
-          (t) => t.contains('find') || t.contains('try again') || t.contains('look') || t.contains('later'),
+          (t) => t.contains('snap!') || t.contains('find') || t.contains('try again') ||
+              t.contains('look') || t.contains('later'),
           orElse: () => '');
 
   testWidgets('a verified find shows the photo, Tibetan and audio button',
@@ -59,6 +60,34 @@ void main() {
     expect(find.bySemanticsLabel('Play audio'), findsNothing);
   });
 
+  testWidgets('after a find, the child can learn the word and come back',
+      (tester) async {
+    await pumpYonten(tester, scans: [verifiedApple]);
+    await openScanner(tester);
+    await shoot(tester);
+    await tester.tap(find.bySemanticsLabel('Learn this word'));
+    await tester.pumpAndSettle();
+    expect(find.text('My word'), findsOneWidget);
+    expect(find.text('Trace it'), findsOneWidget);
+    await tester.tap(find.bySemanticsLabel('Back to camera'));
+    await tester.pumpAndSettle();
+    expect(find.text('Magic Eye'), findsOneWidget);
+  });
+
+  testWidgets('a word page opened from the Backpack has no camera button',
+      (tester) async {
+    await pumpYonten(tester, scans: [verifiedApple]);
+    await openScanner(tester);
+    await shoot(tester);
+    await tester.tap(find.bySemanticsLabel('Close'));
+    await tester.pumpAndSettle();
+    await openTab(tester, 'Backpack');
+    await tester.tap(find.text('ཀུ་ཤུ'));
+    await tester.pumpAndSettle();
+    expect(find.text('My word'), findsOneWidget);
+    expect(find.bySemanticsLabel('Back to camera'), findsNothing);
+  });
+
   testWidgets('retry is gentle and returns to looking after 2 s',
       (tester) async {
     await pumpYonten(tester, scans: [const ScanRetry()]);
@@ -67,7 +96,7 @@ void main() {
     expect(speech(tester), "Hmm, let's try again!");
     await tester.pump(const Duration(seconds: 2));
     await tester.pumpAndSettle();
-    expect(speech(tester), "Let's look!");
+    expect(speech(tester), "Find something to snap!");
   });
 
   testWidgets('offline scans are queued with a friendly note', (tester) async {
@@ -77,7 +106,7 @@ void main() {
     expect(find.text('Yonten will check this when we’re back online'), findsOneWidget);
     await tester.pump(const Duration(seconds: 3));
     await tester.pumpAndSettle();
-    expect(speech(tester), "Let's look!");
+    expect(speech(tester), "Find something to snap!");
   });
 
   testWidgets('the shutter after a find starts a new scan', (tester) async {
@@ -86,22 +115,6 @@ void main() {
     await shoot(tester);
     await tester.tap(find.bySemanticsLabel('Scan again'));
     await tester.pumpAndSettle();
-    expect(speech(tester), "Let's look!");
-  });
-
-  testWidgets('scanning from the active node completes the lesson',
-      (tester) async {
-    final c = await pumpYonten(tester, demo: true, scans: [verifiedApple]);
-    final node = find.byKey(const ValueKey('node-unit1-nga'));
-    Scrollable.ensureVisible(tester.element(node), alignment: 0.5);
-    await tester.pumpAndSettle();
-    await tester.tap(node);
-    await tester.pumpAndSettle();
-    await shoot(tester);
-    await tester.tap(find.bySemanticsLabel('Close'));
-    await tester.pumpAndSettle();
-    // ང done; the chest after it opens itself when reached.
-    expect(c.read(progressProvider).isDone('unit1-nga'), isTrue);
-    await tester.pump(const Duration(seconds: 3));
+    expect(speech(tester), "Find something to snap!");
   });
 }

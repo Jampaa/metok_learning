@@ -11,6 +11,9 @@ import '../data/models/word.dart';
 /// Uploads a photo and returns its download URL.
 abstract interface class PhotoUploader {
   Future<String> upload(String photoId, Uint8List jpeg);
+
+  /// Deletes every uploaded photo of this child.
+  Future<void> deleteAll();
 }
 
 /// `users/{uid}/photos/{photoId}.jpg` in Cloud Storage. Storage rules allow
@@ -26,6 +29,14 @@ class FirebasePhotoUploader implements PhotoUploader {
     final ref = _storage.ref(PhotoRecord.storagePath(_uid, photoId));
     await ref.putData(jpeg, SettableMetadata(contentType: 'image/jpeg'));
     return ref.getDownloadURL();
+  }
+
+  @override
+  Future<void> deleteAll() async {
+    final list = await _storage.ref('users/$_uid/photos').listAll();
+    for (final item in list.items) {
+      await item.delete();
+    }
   }
 }
 
@@ -64,6 +75,14 @@ class PhotoStore {
         {'id': photoId, 'wordId': wordId}]);
     }
     await _prune();
+  }
+
+  /// Queues a photo that's already on the device (e.g. taken in local
+  /// mode) for upload.
+  Future<void> queueUpload(String photoId, {String? wordId}) async {
+    if (uploader == null || local(photoId) == null) return;
+    if (_pending.any((p) => p['id'] == photoId)) return;
+    await _setPending([..._pending, {'id': photoId, 'wordId': wordId}]);
   }
 
   /// Remembers which word a queued photo belongs to (known after the scan).
@@ -110,6 +129,17 @@ class PhotoStore {
       done++;
     }
     return done;
+  }
+
+  /// Deletes every photo: on the device, in the upload queue, and in
+  /// Storage. Throws if the cloud copies can't be deleted (e.g. offline);
+  /// the device copies are gone either way.
+  Future<void> deleteAll() async {
+    for (final k in _store.keys.where((k) => k.startsWith('photo.')).toList()) {
+      await _store.remove(k);
+    }
+    await _store.remove(StoreKeys.photoUploads);
+    await uploader?.deleteAll();
   }
 
   Future<void> _prune() async {

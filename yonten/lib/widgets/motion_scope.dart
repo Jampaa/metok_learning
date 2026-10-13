@@ -135,11 +135,15 @@ class _LoopBuilderState extends State<LoopBuilder>
 
   @override
   Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: _controller,
-      child: widget.child,
-      builder: (context, child) =>
-          widget.builder(context, _controller.value, child),
+    // Its own layer, so a looping animation (cloud, flame, flags) repaints
+    // only itself, not the screen around it.
+    return RepaintBoundary(
+      child: AnimatedBuilder(
+        animation: _controller,
+        child: widget.child,
+        builder: (context, child) =>
+            widget.builder(context, _controller.value, child),
+      ),
     );
   }
 }

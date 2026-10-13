@@ -146,7 +146,7 @@ class PickerCapture extends CaptureSource {
       source: ImageSource.camera,
       maxWidth: 1024,
       maxHeight: 1024,
-      imageQuality: 82,
+      imageQuality: 80,
     );
     return file?.readAsBytes();
   }

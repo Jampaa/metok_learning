@@ -11,6 +11,29 @@ import 'package:yonten/widgets/word_photo.dart';
 
 import 'helpers.dart';
 
+/// Holds the parent button, then answers the grown-ups question.
+Future<void> openParentArea(WidgetTester tester, {bool answer = true}) async {
+  await openTab(tester, 'Me');
+  final button = find.byType(HoldToUnlock);
+  await tester.scrollUntilVisible(button, 200, scrollable: find.byType(Scrollable).last);
+  await tester.pumpAndSettle();
+  final g = await tester.startGesture(tester.getCenter(button));
+  await tester.pump(const Duration(milliseconds: 1600));
+  await tester.pumpAndSettle();
+  await g.up();
+  await tester.pumpAndSettle();
+  expect(find.text('Grown-ups only'), findsOneWidget);
+  if (!answer) return;
+  final q = tester
+      .widgetList<Text>(find.byType(Text))
+      .map((t) => t.data ?? '')
+      .firstWhere((t) => t.startsWith('What is '));
+  final m = RegExp(r'(\d+) × (\d+)').firstMatch(q)!;
+  await tester.enterText(find.byType(TextField), '${int.parse(m[1]!) * int.parse(m[2]!)}');
+  await tester.tap(find.bySemanticsLabel('Check the answer'));
+  await tester.pumpAndSettle();
+}
+
 void main() {
   FoundWord word(String id, {bool verified = false, String tibetan = ''}) => FoundWord(
       id: id, english: id, tibetan: tibetan, verified: verified,
@@ -33,33 +56,19 @@ void main() {
       expect(find.byType(WordPhoto), findsNWidgets(2));
       expect(find.text('ཀུ་ཤུ'), findsOneWidget); // verified
       expect(find.text('cup'), findsOneWidget); // unverified: English only
-      expect(find.text('0 of 3 · from map chests'), findsOneWidget);
     });
 
-    testWidgets('tapping a verified card plays it; unverified stays quiet',
-        (tester) async {
+    testWidgets('tapping a card opens its word page', (tester) async {
       final store = MemoryStore();
       final repo = LocalUserData(store);
       await repo.recordScan(word('cup'));
       await repo.recordScan(word('sun', verified: true, tibetan: 'ཉི་མ'));
-      final audio = RecordingAudio();
-      await pumpYonten(tester, store: store, audio: audio);
+      await pumpYonten(tester, store: store);
       await openTab(tester, 'Backpack');
       await tester.tap(find.byWidgetPredicate((w) => w is WordCard && w.word.id == 'sun'));
-      await tester.tap(find.byWidgetPredicate((w) => w is WordCard && w.word.id == 'cup'));
       await tester.pumpAndSettle();
-      expect(audio.played, ['sun']);
-    });
-
-    testWidgets('a chest sticker fills a slot', (tester) async {
-      final c = await pumpYonten(tester, demo: true);
-      final chest = lessonsInOrder(loadUnit1()).firstWhere((l) => l.isChest);
-      await c.read(userDataProvider).completeLesson(chest, lessonsInOrder(loadUnit1()));
-      await tester.pump(const Duration(seconds: 3));
-      await openTab(tester, 'Backpack');
-      expect(find.text('1 of 3 · from map chests'), findsOneWidget);
-      expect(find.bySemanticsLabel('chorten sticker'), findsOneWidget);
-      expect(find.bySemanticsLabel('Empty sticker slot'), findsNWidgets(2));
+      expect(find.text('My word'), findsOneWidget);
+      expect(find.text('ཉི་མ'), findsOneWidget);
     });
 
     testWidgets('"Find more words" opens the scanner', (tester) async {
@@ -78,7 +87,7 @@ void main() {
       final store = MemoryStore();
       final c = await pumpYonten(tester, store: store);
       await openTab(tester, 'Quests');
-      expect(find.text('Find 3 things in the kitchen'), findsOneWidget);
+      expect(find.text('Find 3 things'), findsOneWidget);
       expect(find.text('0/3'), findsOneWidget);
       expect(find.bySemanticsLabel('Claim, not ready yet'), findsNWidgets(3));
 
@@ -104,8 +113,8 @@ void main() {
     testWidgets('stats, level ribbon and this week', (tester) async {
       await pumpYonten(tester, demo: true);
       await openTab(tester, 'Me');
-      expect(find.text('Level 1 Explorer'), findsOneWidget);
-      expect(find.bySemanticsLabel('Lessons Done: 3'), findsOneWidget);
+      expect(find.text('Level 1'), findsOneWidget);
+      expect(find.bySemanticsLabel(RegExp('Lessons Done')), findsNothing);
       expect(find.bySemanticsLabel('Current Streak: 3'), findsOneWidget);
       expect(find.text('3-day streak!'), findsOneWidget);
       expect(find.byType(ButterLamp), findsNWidgets(7));
@@ -134,22 +143,25 @@ void main() {
       await tester.pumpAndSettle();
       await g.up();
       await tester.pumpAndSettle();
-      expect(find.text('Parent Settings'), findsOneWidget);
+      // The hold leads to the grown-ups question, not straight in.
+      expect(find.text('Grown-ups only'), findsOneWidget);
+      expect(find.text('Parent Settings'), findsNothing);
+    });
+
+    testWidgets('a wrong answer keeps the parent area locked', (tester) async {
+      await pumpYonten(tester);
+      await openParentArea(tester, answer: false);
+      await tester.enterText(find.byType(TextField), '1');
+      await tester.tap(find.bySemanticsLabel('Check the answer'));
+      await tester.pumpAndSettle();
+      expect(find.text('Not quite. Here is another one.'), findsOneWidget);
+      expect(find.text('Parent Settings'), findsNothing);
     });
 
     testWidgets('parent area saves name, daily goal and sound', (tester) async {
       final c = await pumpYonten(tester);
-      await openTab(tester, 'Me');
-      final button = find.byType(HoldToUnlock);
-      await tester.scrollUntilVisible(button, 200,
-          scrollable: find.byType(Scrollable).last);
-      await tester.pumpAndSettle();
-      final g = await tester.startGesture(tester.getCenter(button));
-      await tester.pump(const Duration(milliseconds: 1600));
-      await tester.pumpAndSettle();
-      await g.up();
-      await tester.pumpAndSettle();
-
+      await openParentArea(tester);
+      expect(find.text('Parent Settings'), findsOneWidget);
       expect(find.text('Accounts need an internet connection.'), findsOneWidget);
       await tester.enterText(find.byType(TextField).first, 'Tenzin');
       await tester.tap(find.bySemanticsLabel('Save name'));
@@ -166,9 +178,70 @@ void main() {
       expect(p.settings.dailyGoal, 4);
       expect(p.settings.sound, isFalse);
 
-      await tester.tap(find.bySemanticsLabel('Close parent settings'));
+      final close = find.bySemanticsLabel('Close parent settings');
+      await tester.drag(find.byType(ListView).first, const Offset(0, 3000));
+      await tester.pumpAndSettle();
+      await tester.tap(close);
+      await tester.pumpAndSettle();
+      // The name is at the top of Me; scroll back up to it.
+      await tester.drag(find.byType(ListView).first, const Offset(0, 3000));
       await tester.pumpAndSettle();
       expect(find.text('Tenzin'), findsOneWidget);
+    });
+  });
+
+  group('Deleting data', () {
+    Future<void> confirm(WidgetTester tester, String action, String button) async {
+      await tester.drag(find.byType(ListView).first, const Offset(0, -2000));
+      await tester.pumpAndSettle();
+      final f = find.bySemanticsLabel(action);
+      await tester.tap(f);
+      await tester.pumpAndSettle();
+      await tester.tap(find.bySemanticsLabel(button).last);
+      await tester.pumpAndSettle();
+      await tester.drag(find.byType(ListView).first, const Offset(0, -2000));
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('delete all photos keeps the words', (tester) async {
+      final store = MemoryStore();
+      final repo = LocalUserData(store);
+      await store.write(StoreKeys.photoBytes('p-cup'), 'AQID');
+      await repo.recordPhoto(PhotoRecord(id: 'p-cup', takenAt: DateTime(2026, 10, 9), status: 'found', wordId: 'cup'));
+      await repo.recordScan(word('cup'));
+      final c = await pumpYonten(tester, store: store);
+      await openParentArea(tester);
+      await confirm(tester, 'Delete all photos', 'Delete photos');
+      expect(find.text('All photos are deleted.'), findsOneWidget);
+      expect(store.read(StoreKeys.photoBytes('p-cup')), isNull);
+      expect(await repo.watchPhotos().first, isEmpty);
+      final w = (await repo.watchWords().first).single;
+      expect(w.id, 'cup');
+      expect(w.photoId, isNull);
+      expect(c.read(profileProvider).value!.stats.words, 1);
+    });
+
+    testWidgets('delete everything wipes the child\'s data', (tester) async {
+      final store = MemoryStore();
+      await LocalUserData(store).recordScan(word('cup'));
+      final c = await pumpYonten(tester, store: store, demo: true);
+      await openParentArea(tester);
+      await confirm(tester, 'Delete everything', 'Delete everything');
+      expect(store.keys, isEmpty);
+      // The name went too, so the app asks for it again (D76).
+      await tester.pumpAndSettle();
+      expect(find.text('What’s your name?'), findsOneWidget);
+      await tester.pumpAndSettle();
+      expect(c.read(progressProvider).completed, isEmpty);
+    });
+
+    testWidgets('cancel deletes nothing', (tester) async {
+      final store = MemoryStore();
+      await LocalUserData(store).recordScan(word('cup'));
+      await pumpYonten(tester, store: store);
+      await openParentArea(tester);
+      await confirm(tester, 'Delete everything', 'Cancel');
+      expect(await LocalUserData(store).watchWords().first, hasLength(1));
     });
   });
 }

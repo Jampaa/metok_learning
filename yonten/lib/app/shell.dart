@@ -9,14 +9,14 @@ import 'routes.dart';
 import 'tab_visits.dart';
 
 /// The tab shell: the current tab's screen above the 88 px bottom nav, plus
-/// the streak and words pills on the Map and Backpack only (spec §5).
+/// the streak and words pills on the Gallery and Backpack only.
 class AppShell extends ConsumerWidget {
   const AppShell({super.key, required this.navigationShell});
 
   final StatefulNavigationShell navigationShell;
 
   static const tabs = [
-    NavTab('Map', 'nav-map'),
+    NavTab('Gallery', 'icon-book'),
     NavTab('Backpack', 'nav-backpack'),
     NavTab('Quests', 'nav-quests'),
     NavTab('Me', 'nav-me'),

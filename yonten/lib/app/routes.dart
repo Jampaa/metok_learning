@@ -1,6 +1,8 @@
 /// Route paths in one place.
 abstract final class Routes {
-  static const map = '/map';
+  /// Words by category; the app opens here (D73).
+  static const gallery = '/gallery';
+  static String category(String id) => '$gallery/${Uri.encodeComponent(id)}';
   static const backpack = '/backpack';
   static const quests = '/quests';
   static const me = '/me';
@@ -9,6 +11,16 @@ abstract final class Routes {
   /// Parent area, opened by the hold-to-unlock button on Me.
   static const parents = '/parents';
 
-  /// Hidden developer gallery; reachable by URL only.
-  static const gallery = '/gallery';
+  /// A Backpack word's page, and its activities (D65).
+  static const word = '/word/:id';
+  static String wordPage(String id) => '/word/${Uri.encodeComponent(id)}';
+
+  /// The word page opened from a fresh scan result: it offers "Back to
+  /// camera".
+  static String wordFromScan(String id) => '${wordPage(id)}?from=scan';
+  static String wordTrace(String id) => '${wordPage(id)}/trace';
+  static String wordSentence(String id) => '${wordPage(id)}/sentence';
+
+  /// Hidden developer screen (tokens, images, data debug); URL only.
+  static const dev = '/dev';
 }

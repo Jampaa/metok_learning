@@ -51,6 +51,10 @@ class FirestoreUserData implements UserDataRepository {
   DocumentReference<Map<String, dynamic>> _quests(String date) =>
       _user.collection('quests').doc(date);
 
+  /// `users/{uid}/activities/{date}`: `{done: [activityId, ...]}` (D67).
+  DocumentReference<Map<String, dynamic>> _activities(String date) =>
+      _user.collection('activities').doc(date);
+
   @override
   Stream<UserProfile> watchProfile() {
     return _user.snapshots().map((snap) {
@@ -211,6 +215,81 @@ class FirestoreUserData implements UserDataRepository {
   }
 
   @override
+  Future<bool> recordActivity(String activityId) async {
+    final today = dateKey(_now());
+    bool doneIn(Map<String, dynamic>? d) =>
+        ((d?['done'] as List?) ?? const []).contains(activityId);
+    Map<String, dynamic> activityWrite() => {
+          'done': FieldValue.arrayUnion([activityId]),
+        };
+    try {
+      return await _db.runTransaction((tx) async {
+        final done = await tx.get(_activities(today));
+        if (doneIn(done.data())) return false;
+        final snap = await tx.get(_user);
+        final questSnap = await tx.get(_quests(today));
+        final before = UserProfile.fromMap(snap.data());
+        final quests = _questsFrom(questSnap.data()) ??
+            GameRules.defaultQuests(dailyGoal: before.settings.dailyGoal);
+        tx.set(_activities(today), activityWrite(), SetOptions(merge: true));
+        tx.set(
+            _user,
+            _profileWrite(GameRules.recordActivity(before, _now()))..remove('progress'),
+            SetOptions(merge: true));
+        tx.set(_quests(today), _questsDoc(GameRules.questsAfterActivity(quests)));
+        return true;
+      });
+    } catch (_) {
+      try {
+        final cached =
+            await _activities(today).get(const GetOptions(source: Source.cache));
+        if (doneIn(cached.data())) return false;
+      } catch (_) {}
+      List<QuestEntry>? quests;
+      try {
+        quests = _questsFrom(
+            (await _quests(today).get(const GetOptions(source: Source.cache))).data());
+      } catch (_) {}
+      final before = await _cachedProfile();
+      quests ??= GameRules.defaultQuests(dailyGoal: before.settings.dailyGoal);
+      final batch = _db.batch()
+        ..set(_activities(today), activityWrite(), SetOptions(merge: true))
+        ..set(
+            _user,
+            _profileWrite(GameRules.recordActivity(before, _now()))..remove('progress'),
+            SetOptions(merge: true))
+        ..set(_quests(today), _questsDoc(GameRules.questsAfterActivity(quests)));
+      unawaited(batch.commit());
+      return true;
+    }
+  }
+
+  @override
+  Future<bool> addSampleWords(List<FoundWord> words) async {
+    try {
+      await _db.runTransaction((tx) async {
+        final snaps = [for (final w in words) await tx.get(_words.doc(w.id))];
+        for (final (i, w) in words.indexed) {
+          if (!snaps[i].exists) tx.set(_words.doc(w.id), _wordDoc(w));
+        }
+      });
+      return true;
+    } catch (_) {
+      // Offline: try again on the next sync, so a found word is never
+      // overwritten by a sample.
+      return false;
+    }
+  }
+
+  @override
+  Future<void> removeSampleWords(List<String> ids) async {
+    for (final id in ids) {
+      final doc = await _words.doc(id).get();
+      if (doc.exists && doc.data()?['photoId'] == null) await doc.reference.delete();
+    }
+  }
+
+  @override
   Future<void> claimQuest(String date, String questId) async {
     try {
       await _db.runTransaction((tx) async {
@@ -303,10 +382,26 @@ class FirestoreUserData implements UserDataRepository {
   }
 
   @override
+  Future<void> deletePhotoRecords() async {
+    await _deleteAll(_photos);
+    final words = await _words.get();
+    for (final d in words.docs) {
+      await d.reference.update({
+        'photoId': FieldValue.delete(),
+        'imageUrl': FieldValue.delete(),
+      });
+    }
+  }
+
+  @override
+  Future<void> deleteEverything() => debugReset();
+
+  @override
   Future<void> debugReset() async {
     await _deleteAll(_words);
     await _deleteAll(_stickers);
     await _deleteAll(_user.collection('quests'));
+    await _deleteAll(_user.collection('activities'));
     await _deleteAll(_photos);
     // Deleting the doc (rather than rewinding it) keeps the forward-only
     // rule intact; watchProfile recreates a fresh doc.

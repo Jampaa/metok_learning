@@ -80,6 +80,14 @@ Future<void> main() async {
   final stickers = await db.collection('users/$uid/stickers').get(const GetOptions(source: Source.server));
   _log(stickers.docs.map((d) => d.id).toList().join(',') == 'chorten', 'sticker granted once: ${stickers.docs.map((d) => d.id).toList()}');
 
+  // Word activities (D67): XP once per activity per day.
+  final first = await repo.recordActivity('trace:apple');
+  final again = await repo.recordActivity('trace:apple');
+  final afterTrace = (await db.doc('users/$uid').get(const GetOptions(source: Source.server))).data()!;
+  final acts = (await db.doc('users/$uid/activities/$dk').get(const GetOptions(source: Source.server))).data();
+  _log(first && !again && afterTrace['xp'] == 30 && (acts?['done'] as List?)?.join(',') == 'trace:apple',
+      'trace XP once a day (xp=${afterTrace['xp']}, done=${acts?['done']})');
+
   // Rules: rewinding progress must be rejected by the server.
   try {
     await db.doc('users/$uid').update({'progress.completedLessonIds': <String>[]});

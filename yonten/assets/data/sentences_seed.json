@@ -1,0 +1,4 @@
+{
+  "_comment": "Example sentences for word activities (DECISIONS.md D64). Tibetan comes only from the owner or a fluent speaker, never from a model. A sentence is shown to a child only with approved: true (set after the owner confirms the Tibetan, with source: owner). Optional `word` is the word exactly as written in the sentence, if it differs from the dictionary form. Uploaded by functions/seed_sentences.py.",
+  "sentences": []
+}

@@ -52,6 +52,8 @@ class ProfileScreen extends ConsumerWidget {
             visit: visit,
           ),
           const SizedBox(height: 22),
+          const _InstallGuide(),
+          const SizedBox(height: 22),
           HoldToUnlock(
             label: 'Parent Settings (Hold to unlock)',
             onUnlocked: () => context.push(Routes.parents),
@@ -116,7 +118,7 @@ class _LevelRibbon extends StatelessWidget {
               child: FittedBox(
                 fit: BoxFit.scaleDown,
                 child: Text(
-                  'Level $level Explorer',
+                  'Level $level',
                   style: YText.label(18, color: YColors.white),
                 ),
               ),
@@ -190,22 +192,19 @@ class _StatsGrid extends StatelessWidget {
         YColors.maroonTint,
         const InkIcon(InkGlyph.magnifier, size: 32),
       ),
-      _Stat(
-        'Lessons Done',
-        p.stats.lessons,
-        YColors.slateTint,
-        const InkIcon(InkGlyph.pecha, size: 32),
-      ),
     ];
     return LayoutBuilder(
       builder: (context, c) {
         const gap = 14.0;
-        final w = (c.maxWidth - gap) / 2;
+        // Three tiles: in one row when there's room, otherwise 2 + 1 wide.
+        final three = c.maxWidth >= 360;
+        final w = three ? (c.maxWidth - gap * 2) / 3 : (c.maxWidth - gap) / 2;
         return Wrap(
           spacing: gap,
           runSpacing: gap,
           children: [
-            for (final t in tiles) SizedBox(width: w, height: 112, child: t),
+            for (final (i, t) in tiles.indexed)
+              SizedBox(width: !three && i == 2 ? c.maxWidth : w, height: 112, child: t),
           ],
         );
       },
@@ -237,7 +236,7 @@ class _Stat extends StatelessWidget {
               children: [
                 icon,
                 const Spacer(),
-                Text('$value', style: YText.heading(30)),
+                Text('$value', style: YText.heading(28)),
               ],
             ),
             const Spacer(),
@@ -595,6 +594,51 @@ class _HoldToUnlockState extends State<HoldToUnlock>
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+
+/// How to put Yonten on the home screen like an app (D76). The web app is
+/// a PWA: added to the home screen it opens full screen, with its icon.
+class _InstallGuide extends StatelessWidget {
+  const _InstallGuide();
+
+  static const _steps = [
+    ('iPad or iPhone (Safari)', [
+      'Open yonten.web.app in Safari.',
+      'Tap the Share button (the square with an arrow pointing up).',
+      'Choose "Add to Home Screen", then tap Add.',
+    ]),
+    ('Android (Chrome)', [
+      'Open yonten.web.app in Chrome.',
+      'Tap the menu (three dots) at the top right.',
+      'Choose "Add to Home screen" or "Install app".',
+    ]),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return ToyCard(
+      color: YColors.skyTint,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text('Put Yonten on your home screen', style: YText.heading(22)),
+          const SizedBox(height: 4),
+          Text('Then it opens like an app, full screen, with its own icon.',
+              style: YText.text(15, color: YColors.mutedStrong)),
+          for (final (device, steps) in _steps) ...[
+            const SizedBox(height: 12),
+            Text(device, style: YText.label(17)),
+            for (final (i, step) in steps.indexed)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text('${i + 1}. $step', style: YText.text(15)),
+              ),
+          ],
+        ],
       ),
     );
   }

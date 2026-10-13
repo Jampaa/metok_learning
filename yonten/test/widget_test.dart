@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:yonten/widgets/motion_scope.dart';
+import 'package:yonten/widgets/paper_grain.dart';
 import 'package:yonten/widgets/stat_pills.dart';
 import 'package:yonten/widgets/toy_button.dart';
 import 'package:yonten/widgets/toy_surface.dart';
@@ -26,16 +27,17 @@ String shownFrame(WidgetTester tester) {
 }
 
 void main() {
-  testWidgets('opens on the map with the nav and pills', (tester) async {
+  testWidgets('opens on the Gallery with the nav and pills', (tester) async {
     await pumpApp(tester);
-    expect(find.byKey(const ValueKey('node-unit1-nga')), findsOneWidget);
-    for (final label in ['Map', 'Backpack', 'Scan', 'Quests', 'Me']) {
-      expect(find.text(label), findsOneWidget);
+    expect(find.text('Pick a group of words'), findsOneWidget);
+    // "Gallery" is both the screen title and the tab label.
+    for (final label in ['Gallery', 'Backpack', 'Scan', 'Quests', 'Me']) {
+      expect(find.text(label), findsWidgets);
     }
     expect(find.byType(StatPills), findsOneWidget);
   });
 
-  testWidgets('tabs switch screens; pills only on Map and Backpack',
+  testWidgets('tabs switch screens; pills only on Gallery and Backpack',
       (tester) async {
     await pumpApp(tester);
 
@@ -51,7 +53,7 @@ void main() {
 
     await tester.tap(find.text('Me'));
     await tester.pumpAndSettle();
-    expect(find.text('Explorer'), findsOneWidget);
+    expect(find.text('Tashi'), findsOneWidget);
     expect(find.byType(StatPills), findsNothing);
   });
 
@@ -61,11 +63,26 @@ void main() {
     await tester.tap(find.bySemanticsLabel('Scan').first);
     await tester.pumpAndSettle();
     expect(find.text('Magic Eye'), findsOneWidget);
-    expect(find.text('Map'), findsNothing);
+    expect(find.text('Gallery'), findsNothing);
 
     await tester.tap(find.bySemanticsLabel('Close'));
     await tester.pumpAndSettle();
-    expect(find.byKey(const ValueKey('node-unit1-nga')), findsOneWidget);
+    expect(find.text('Pick a group of words'), findsOneWidget);
+  });
+
+  testWidgets('a new child is asked their name first, then sees it on Me',
+      (tester) async {
+    await pumpYonten(tester, childName: null);
+    expect(find.text('What’s your name?'), findsOneWidget);
+    await tester.enterText(find.byKey(const ValueKey('child-name')), 'Pema');
+    await tester.pump();
+    await tester.tap(find.bySemanticsLabel('Save my name'));
+    await tester.pumpAndSettle();
+    expect(find.text('Pick a group of words'), findsOneWidget);
+    await openTab(tester, 'Me');
+    expect(find.text('Pema'), findsOneWidget);
+    expect(find.text('Lessons Done'), findsNothing);
+    expect(find.text('Put Yonten on your home screen'), findsOneWidget);
   });
 
   testWidgets('wave plays a, b, a, b, a then returns to idle', (tester) async {
@@ -152,5 +169,19 @@ void main() {
     await tester.pumpAndSettle();
     expect(taps, 1);
     expect(tester.getTopLeft(face).dy, faceTopBefore);
+  });
+
+  testWidgets('toggling the paper texture keeps app state', (tester) async {
+    final c = await pumpYonten(tester, demo: true);
+    await tester.tap(find.text('Backpack').last);
+    await tester.pumpAndSettle();
+    expect(find.text('My Backpack'), findsOneWidget);
+    final before = tester.state(find.byType(Navigator).first);
+    c.read(paperGrainEnabledProvider.notifier).toggle();
+    await tester.pumpAndSettle();
+    c.read(paperGrainEnabledProvider.notifier).toggle();
+    await tester.pumpAndSettle();
+    expect(tester.state(find.byType(Navigator).first), same(before));
+    expect(find.text('My Backpack'), findsOneWidget);
   });
 }

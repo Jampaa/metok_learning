@@ -3,104 +3,85 @@
 ## Principle
 
 ```
-AI DISCOVERS       -> Gemini Vision returns a plain English object name
-                       + category only
-MONLAM DICTIONARY  -> Monlam's real English-Tibetan dictionary supplies the
-TEACHES               Tibetan word (with an LLM sense-check when the
-                       dictionary itself is ambiguous — see below)
-MONLAM SPEAKS       -> Audio is generated once via Monlam and stored in
-                       Firebase Storage; the app only ever plays back that URL
-CACHE REMEMBERS     -> Firestore caches each discovered word (text, audio,
-                       photo, sentences) so it's never re-looked-up
-GAME MOTIVATES      -> Stars / badges / missions drive repetition
+AI DISCOVERS       Gemini Flash names the object in English, with confidence
+                   and a kid-safe flag. Never Tibetan.
+DICTIONARY TEACHES The vocab catalog (2,000 common words), then Monlam's
+                   English–Tibetan dictionary, then Monlam's Melong LLM
+                   when the dictionary has nothing, supplies the Tibetan
+                   word. Melong words are shown, flagged for review (D74).
+MONLAM SPEAKS      Audio is generated once per word with Monlam TTS, stored
+                   in Cloud Storage, and only ever played back from there.
+CACHE REMEMBERS    Firestore (offline persistence) and Hive on the device.
+GAME MOTIVATES     Treasure map, stickers, quests, streak lamps, XP.
 ```
 
-Gemini is never the source of Tibetan vocabulary — it only classifies
-photos. Monlam's dictionary is the authoritative source of the Tibetan
-word itself; an LLM (also Monlam, model `melong`) is only used to pick
-between the dictionary's own candidate entries when they conflict (see
-`backend/app/services/monlam_dictionary.py`) — it never invents a
-translation from nothing.
+A Melong translation (when the dictionary has no entry) is shown to the
+child and stored with `needsReview: true` for the owner to check. Tibetan
+from anywhere other than Monlam, the owner or the alphabet is blanked on
+the server (DECISIONS.md D74).
 
 ## Request flow
 
 ```
-React (frontend/)
-  -> Firebase client SDK directly for: auth, writing progress/learning_events
-     (covered by firestore.rules)
-  -> FastAPI (backend/) for anything that needs a secret key:
-       POST /api/discover            -> the main pipeline (see docs/api.md):
-                                         Gemini -> Monlam dictionary -> Monlam
-                                         TTS -> Monlam chat -> Firestore cache
-       POST /api/recognize-object    -> Gemini Vision only (standalone)
-       POST /api/generate-sentences  -> Monlam chat (standalone)
-       POST /api/generate-tts        -> Monlam TTS -> Firebase Storage (standalone)
-       GET  /api/vocabulary/{id}     -> Firestore read-through
-       POST /api/learning-event      -> Firestore (mainly for non-JS clients)
-       POST /api/nfc-event           -> Firestore (ESP32 reporting a tap)
-```
-
-The frontend never holds a Gemini or Monlam key. `frontend/src/services/api.ts`
-and `firebase/client.ts` both degrade gracefully to local-only mocks when
-`VITE_API_URL` / Firebase env vars aren't set, so the app is demoable before
-any backend is deployed.
-
-## Offline-first demo mode
-
-Every external dependency has a local fallback so the golden demo path
-works with zero configuration:
-
-| Dependency | Fallback |
-|---|---|
-| Backend / `/api/discover` | Random pick from local `frontend/src/data/vocabulary.ts` (`services/api.ts`'s `mockDiscover`) |
-| Monlam audio | Browser `SpeechSynthesis` (best-effort; most browsers lack a Tibetan voice) |
-| Dynamically discovered words | `progress.discoveredWords` (local cache, `hooks/useProgress.tsx`) — the offline vocabulary file only backs the mock, not real usage |
-| Firebase Auth | Progress stored in `localStorage` instead of a signed-in user doc |
-| Real NFC (Web NFC / ESP32) | "Simulate Tap" buttons in `features/nfc/NfcScreen.tsx` |
-
-## Child privacy (legacy app)
-
-Camera images are read into memory for the request and discarded by
-default — **except** when a photo results in a genuinely new learned word
-(a real, confident, dictionary-matched discovery). In that case the photo
-is uploaded to Firebase Storage and shown in the app instead of a generic
-emoji (`imageUrl` on the vocabulary record), same caching pattern as audio:
-stored once per *word*, not per scan — a blurry shot, a low-confidence
-guess, or an object outside Monlam's dictionary is never stored anywhere.
-See `backend/app/routes/discovery.py`.
-
-This is a deliberate, narrower version of Section 25's original "never
-store camera images" rule — the image is tied to the discovered word, not
-to the child, and only the single best photo of each word is ever kept
-(re-scanning the same object doesn't add more copies).
-
-## Yonten rebuild (Flutter + Firebase)
-
-The app is moving to Flutter (`yonten/`) and Python Cloud Functions
-(`functions/`). See `docs/yonten-phases.md`. The principle above doesn't
-change (`DECISIONS.md` D2):
-
-```
 Flutter app (yonten/)
-  -> Firebase Auth (anonymous first, linked by a parent later)
-  -> Firestore (users/{uid}/**, read-only vocab + curriculum), offline persistence
-  -> Hive (profile snapshot, settings, audio paths) for instant cold start
-  -> callable identify_object (App Check)
-       Gemini Flash   -> English name + confidence + kid_safe only
-       vocab catalog  -> verified Tibetan, if we already have it
-       Monlam dict    -> candidate Tibetan for new words (verified: false)
-       get_word_audio -> Monlam TTS -> Storage audio/{wordId}.mp3
+  Firebase Auth          welcome screen: Google, email or guest
+                         (anonymous); a guest can link an account later
+                         (same uid); sign out in Parent Settings (D76)
+  Firestore              users/{uid} + words, stickers, quests, activities,
+                         photos (owner-only); curriculum, vocab (read-only);
+                         sentences (read-only, approved only, D64)
+  Cloud Storage          users/{uid}/photos/*.jpg (every photo the child
+                         takes, D37); audio/*.wav (public read)
+  Hive                   instant cold start: profile cache, audio URLs,
+                         photo bytes, offline scan and upload queues
+  callable identify_object (functions/main.py, pipeline.py)
+      Gemini -> vocab catalog -> Monlam dictionary -> (Monlam LLM, unverified)
+      -> Monlam TTS for verified words -> {status: found | retry}
+  callable get_word_audio  vocab/{id}.audioUrl, generating it once
+  callable get_sentence_audio  sentences/{id}.audioUrl for an approved
+                         sentence, Monlam only (D66)
+  callable lookup_word   a Gallery word with no Tibetan: catalog, then
+                         Monlam dictionary, then Melong; saved (D74)
 ```
 
-The legacy request flow above stays live until the Phase 10 cutover.
+No server to run: Cloud Functions hold the Gemini and Monlam keys as
+secrets. The app never holds a secret.
 
-### Yonten: photos (DECISIONS.md D37)
+## Offline and fallbacks
 
-At the owner's request, Yonten keeps every photo a child takes. Each one
-is saved on the device, uploaded to `users/{uid}/photos/{photoId}.jpg`
-(owner-only Storage rule, images up to 2 MB), and recorded in
-`users/{uid}/photos/{photoId}`. A word's flash card shows only the
-child's own photo of it. Gemini sees the photo only for the
-`identify_object` call and the function never stores it. Before store
-release (Phase 11b) the parent area needs a delete control, and the
-privacy policy must disclose photo storage.
+| Situation | What happens |
+|---|---|
+| Cold start, no connection | Hive profile and the Firestore cache draw the app at once; curriculum reads the cache first, then the bundled `curriculum.json` |
+| Firebase or sign-in unavailable at startup | Local mode: everything is saved on the device and merged into the account on a later online launch (D53) |
+| Scan while offline, or function unreachable | Photo kept on the device; scan queued ("Yonten will check this when we're back online") and retried at startup and every 90 s |
+| Transaction can't reach the server | Same change written as a forward-only merge from the cache (D31, D48) |
+| Photo upload fails | Queued and retried; cards show the device copy meanwhile |
+| Monlam down or out of quota | Finds still count in English; no Tibetan or audio until verified |
+| No Monlam audio for a word or sentence yet | Speaker button looks muted; a tap asks the server again, then says "Sound is coming soon". Never another voice (D66) |
+| Word activities offline | Tracing is scored on the device; sentences come from the bundled `sentences_seed.json` |
+| No camera or permission | System photo picker |
+| Reduced motion (OS setting or gallery toggle) | Every loop stops; sequences jump to their end |
+
+## Child privacy
+
+At the owner's request, every photo a child takes is kept (D37): on the
+device, at `users/{uid}/photos/{photoId}.jpg` (owner-only, images up to
+2 MB), and as a record in `users/{uid}/photos`. A word's card shows only the
+child's own photo. Gemini sees a photo only during `identify_object`, and
+the function doesn't store it. Parents can delete the photos, or all the
+child's data, from Parent Settings (Phase 11). See `docs/privacy-policy.md`.
+
+## Security
+
+`firebase/firestore.rules` and `firebase/storage.rules`, tested by
+`firebase/tests` against the emulators:
+- every `users/{uid}/**` path is owner-only;
+- completed lessons can only grow;
+- curriculum and vocab are read-only;
+- sentences are read-only, and readable only once approved;
+- audio is public to read but never client-writable.
+
+App Check is wired in the app and the functions, and is switched on with a
+reCAPTCHA Enterprise key (D52).
+
+The old app's architecture is in `legacy/docs/architecture-legacy-app.md`.

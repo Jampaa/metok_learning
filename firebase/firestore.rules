@@ -1,8 +1,9 @@
 rules_version = '2';
 
-// Shared by the Yonten app (yonten/) and, until the Phase 10 cutover, the
-// legacy React app (frontend/ + backend/). Legacy rules are kept unchanged
-// at the bottom.
+// Yonten (yonten/ + functions/). The legacy app's rules were removed at the
+// Phase 10 cutover; anything not matched below is denied. The legacy
+// FastAPI backend, if still running, uses the Admin SDK, which bypasses
+// rules.
 
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -28,6 +29,15 @@ service cloud.firestore {
     // scripts. `verified` is set by a human after a fluent speaker checks it.
     match /vocab/{wordId} {
       allow read: if isSignedIn();
+      allow write: if false;
+    }
+
+    // Example sentences for word activities (DECISIONS.md D64). Written
+    // only by functions/seed_sentences.py. A sentence is readable only once
+    // a person has approved it, so unapproved Tibetan never reaches a
+    // client; queries must ask for approved == true.
+    match /sentences/{sentenceId} {
+      allow read: if isSignedIn() && resource.data.approved == true;
       allow write: if false;
     }
 
@@ -65,49 +75,15 @@ service cloud.firestore {
       allow read, write: if isOwner(uid);
     }
 
+    // Word activities done each day, for once-a-day XP (D67).
+    match /users/{uid}/activities/{date} {
+      allow read, write: if isOwner(uid);
+    }
+
     // Every photo the child takes (DECISIONS.md D37). The image itself is
     // in Storage at users/{uid}/photos/{photoId}.jpg.
     match /users/{uid}/photos/{photoId} {
       allow read, write: if isOwner(uid);
-    }
-
-    // ---------- Legacy app (remove at the Phase 10 cutover) ----------
-
-    match /vocabulary/{vocabId} {
-      allow read: if isSignedIn();
-      allow write: if false;
-    }
-
-    match /sentences/{sentenceId} {
-      allow read: if isSignedIn();
-      allow write: if false;
-    }
-
-    match /missions/{missionId} {
-      allow read: if isSignedIn();
-      allow write: if false;
-    }
-
-    match /nfc_tags/{tagUid} {
-      allow read: if isSignedIn();
-      allow write: if false;
-    }
-
-    // Each user's own discovery record for a word. Only the Admin SDK
-    // (legacy backend) writes these; the owner can read their own.
-    match /users/{uid}/discoveries/{wordId} {
-      allow read: if isOwner(uid);
-      allow write: if false;
-    }
-
-    match /progress/{uid} {
-      allow read, write: if isOwner(uid);
-    }
-
-    match /learning_events/{eventId} {
-      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
-      allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
-      allow update, delete: if false;
     }
   }
 }

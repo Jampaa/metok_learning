@@ -3,8 +3,10 @@
 Source: yonten/assets/data/vocab_seed.json (the starter words from the spec
 plus the Unit 1 letters). The same file is the app's offline fallback.
 
-Verification (DECISIONS.md D36):
+Verification (DECISIONS.md D36, D62):
   - Letters are the alphabet itself, not translations, so they're verified.
+  - A word the owner (a fluent speaker) confirmed has `source: "owner"` and
+    `verified: true` in the seed file, and stays verified.
   - A word is verified only if Monlam's dictionary gives the same Tibetan as
     the seed file. Otherwise it stays unverified, with the dictionary's
     answer saved as `dictionaryTibetan` for a teacher to compare.
@@ -89,6 +91,8 @@ def main() -> None:
         doc = {k: v for k, v in e.items() if k not in ("id", "verified")}
         if wid.startswith("letter-"):
             doc.update(verified=True, source="alphabet")
+        elif e.get("source") == "owner" and e.get("verified") is True:
+            doc.update(verified=True, source="owner")
         elif monlam:
             try:
                 found = monlam.lookup(e["english"], "other")

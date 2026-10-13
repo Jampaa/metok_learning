@@ -343,3 +343,427 @@ tapping them wiggles the card without playing audio. With no words yet,
 a friendly line invites the child to go find something. Sticker slots
 are fixed at 3 (`StickerCatalog`); the chorten is the first chest's
 sticker.
+
+## Phase 9
+
+**D52. App Check is ready to switch on.** The app activates App Check
+when built with `--dart-define=APP_CHECK_SITE_KEY` (reCAPTCHA Enterprise
+on web, Play Integrity on Android, App Attest with DeviceCheck fallback on
+iOS). The functions read `ENFORCE_APP_CHECK` from `functions/.env` at
+deploy time. Turning it on is a console rollout, so it's an owner step:
+key, watch the metrics, then enforce (`docs/yonten-dev.md`).
+
+**D53. Local-mode recovery (closes D33).** On the next online launch,
+`LocalImport` merges an earlier local-mode session into the account, then
+clears `local.*`:
+- lessons are replayed in order (forward only; chests grant their
+  stickers);
+- words go through `recordScan`, and their photos are queued for upload;
+- photo records, name and settings are copied.
+
+Quest claims made in local mode aren't carried over. Sign-in isn't
+retried mid-session; the next launch handles it.
+
+**D54. Active tab label color.** The spec's #1A8AC1 is 3.85:1 on white,
+below the spec's own 4.5:1 rule (D18). The active tab label uses
+`YColors.skyText` #167BAD (4.7:1), the nearest passing shade. The tile
+stays spec sky blue.
+
+**D55. Automated audits.**
+- `test/accessibility_test.dart` runs Flutter's 44 px tap-target, labelled
+  tap-target and 4.5:1 contrast guidelines on all five screens, and on the
+  scanner result.
+- `test/banned_list_test.dart` scans `lib/` for every spec §4 ban.
+
+Both run with `flutter test`. Fixes they forced: the duplicate Scan label
+is hidden from screen readers, and the active tab color (D54).
+
+**D56. Rendering performance.**
+- Every looping animation sits in its own `RepaintBoundary`.
+- The paper grain draws over a boundary, so it no longer repaints whenever
+  anything animates.
+- `PaperGrain` keeps a fixed widget structure: before, the app remounted
+  once when the texture loaded and lost its state.
+- Cold start: curriculum and vocab read the Firestore cache first, so
+  offline starts don't wait up to 4 s for a server timeout.
+
+Measuring map scrolling on a mid-range Android phone needs a device; it's
+listed for Phase 11.
+
+## Phase 10
+
+**D57. Cutover.**
+- `frontend/`, `backend/`, `hardware/` and the empty root `assets/` moved
+  to `legacy/`, with the old app's docs in `legacy/docs/`. Nothing in the
+  repo referenced a Render deployment. If the FastAPI backend runs
+  anywhere, Yonten doesn't use it.
+- Hosting serves `yonten/build/web`, with long caching for assets and
+  `no-cache` for `index.html`, the service worker and `main.dart.js`, plus
+  `nosniff`, a referrer policy, and camera-only permissions.
+- The legacy Firestore rules are removed, so anything unmatched is denied.
+- `functions/.env` (non-secret params) is now tracked, overriding the
+  global `.env` ignore.
+
+**D58. PWA.** Icons are generated from Yonten's avatar on sky blue by
+`tools/make_icons.py`: any-purpose at 80%, maskable at 62% (inside the
+safe circle). The manifest: "Yonten: learn Tibetan", theme #2AB0EE,
+background #F7F9FA, portrait, categories education and kids.
+
+## Phase 11
+
+**D59. Kids-app compliance in the app.**
+- Parental gate: after the 1.5 s hold, a grown-up must answer a
+  single-digit multiplication question (3–9 × 3–9). A wrong answer gives a
+  new question. Apple's Kids Category needs a gate a child can't easily
+  pass before settings, account linking and external actions.
+- Parent Settings → "Your child's data":
+  - **Delete all photos:** device copies, upload queue, Storage
+    `users/{uid}/photos/`, photo records, and the photo links on word
+    cards. Words stay.
+  - **Delete everything:** all data, then the Firebase account. A linked
+    account may need a recent sign-in first; the parent is told.
+  - Both ask for confirmation.
+- `docs/privacy-policy.md` (draft for legal review) and
+  `docs/data-inventory.md` (answers for the store forms). No analytics, ad
+  or tracking SDKs are in the app.
+
+**D60. Native configuration.**
+- Bundle ID and package name `org.gtpn.yonten`. The iOS Firebase app is
+  registered and `firebase_options.dart` covers web, Android and iOS
+  (closes D11).
+- Camera and photo-library usage text, plus `INTERNET` and `CAMERA`
+  permissions; the camera isn't a required feature, since the picker is
+  the fallback.
+- Portrait only on phones and tablets. The iPad Info.plist keeps all
+  orientations, as Apple requires for multitasking; the app locks portrait
+  in code.
+- Launcher icons (including Android adaptive icons) and splash screens are
+  generated from `tools/make_icons.py` output with
+  `flutter_launcher_icons` and `flutter_native_splash`.
+- **Verified:** `flutter build apk --debug` builds.
+- **Not verified:** the iOS build stops because Xcode 26.6 doesn't have
+  the iOS platform component (`xcodebuild -downloadPlatform iOS`, about
+  8 GB). Installing it is left to the owner. CocoaPods is installed, and
+  the Swift packages resolve.
+
+**D61. CI.** `.github/workflows/ci.yml` runs the app (analyze, test, web
+build), functions (pytest) and rules (emulator) checks on every push and
+PR. On `v*` tags it also builds an Android APK and an unsigned iOS build.
+Release signing, TestFlight and Play upload need the owner's store
+accounts. The workflow hasn't run yet; its first push will tell.
+
+## Phase 12a: word activities
+
+**D62. Owner-verified sample words.** The owner, a fluent speaker,
+confirmed ཀུ་ཤུ = apple and ཆུ = water on 2026-10-09. Both are
+`verified: true, source: "owner"` in `vocab_seed.json` (a speaker's
+confirmation counts under D36). `seed_vocab.py` keeps an owner-verified
+word verified, whatever the dictionary says. They are the two sample
+words for the activities, and "Load demo" puts them in the Backpack. The
+Firestore catalog changes only when the owner re-runs `seed_vocab.py`.
+
+**D63. Tracing scores shape, not stroke order.** There's no stroke-order
+data for Tibetan, so none is invented: any order and direction is fine.
+- **Target:** `TraceTarget` lays out the word or letter in Jomolhari. The
+  same `paint` draws the light ghost on screen and the scoring mask
+  offscreen (`Picture.toImage`, half resolution), so they can't disagree.
+- **Precomputed per target:** an exact distance field to the glyph, its
+  Zhang–Suen skeleton, and its median stroke width.
+- **Coverage:** the share of the skeleton within 0.9 stroke widths of the
+  ink's center line.
+- **Precision:** the share of the ink within half an ink width plus 0.3
+  stroke widths of the glyph.
+- **Why averages aren't enough:** similar letters share most of their
+  shape (ཁ drawn on ཀ covered 76%). So the longest untraced part and the
+  longest stray run, both in stroke widths, also limit the stars.
+- **Stars:**
+  - 3: coverage ≥ 0.9, precision ≥ 0.85, gap ≤ 0.5, stray ≤ 1.
+  - 2: coverage ≥ 0.7, precision ≥ 0.6, gap ≤ 1, stray ≤ 1.5.
+  - 1 otherwise ("Let's try once more!", with blue dots on the untraced
+    parts). Never red, never "wrong".
+- **Tuning:** against 16 letters. A careful trace and a wobble of 0.6
+  stroke widths get 3 stars; a full-pad scribble and half a trace get 1.
+  Of 240 wrong-letter pairs, 8 still pass. These are near-twins in
+  Jomolhari (པ/བ, ཏ/ཉ, ཕ/བ…), where one letter is the other plus or
+  minus a few pixels. Shape coverage at a child's tolerance can't tell
+  them apart. The dotted guide still shows any missing part.
+- **Input:** one pointer at a time. Second touches and palm-sized
+  contacts are ignored, and once a stylus is seen, plain touches are
+  treated as a resting hand. Points are resampled every 2.5 px with light
+  smoothing; faster lines draw up to 30% thinner.
+- **No loops while tracing:** Yonten appears only in the result panel.
+- **Letters:** `TraceScreen(text: 'ཀ', letter: true)` works for single
+  letters. It isn't wired to the map yet (follow-up).
+
+**D64. Sentences.** `sentences/{id}` holds `{wordId, english, tibetan,
+approved, source, word?, audioUrl?}`.
+- Clients can read a sentence only if `approved == true`, so queries must
+  filter on it. They can never write. Covered by rules tests.
+- `sentences_seed.json` is bundled as the offline source and uploaded by
+  `seed_sentences.py`. Because it ships inside the app, it may not hold
+  unapproved Tibetan. The script, pytest and a Flutter test all check
+  this.
+- Approved entries need `source: "owner"`, a verified word, and that word
+  appearing exactly once (optional `word` gives the form used in the
+  sentence).
+- The file has no sentences yet: the owner hasn't sent the two sample
+  sentences, and none were made up. "Learn a sentence" shows only for a
+  word with at least one approved sentence.
+- **Fill in the blank:** three Tibetan choices (the word, then other
+  verified words from the Backpack, the catalog, then letters). A wrong
+  pick says "Try another one!" and greys that choice; a right pick
+  celebrates.
+
+**D65. Word page.** Tapping a Backpack card opens `/word/:id`
+(full screen, close ×) instead of playing audio (revises D51). The page
+shows the child's photo (D37), and Tibetan, the speaker and the
+activities only for a verified word. An unverified word shows English
+and "We'll learn this one in Tibetan soon!".
+
+**D66. Speakers play Monlam audio only.**
+- `AudioService` returns `played`, `notReady` or `soundOff`.
+- A speaker looks muted until a stored Monlam URL is known. A tap still
+  asks the server (`get_word_audio` / `get_sentence_audio`) and otherwise
+  shows "Sound is coming soon". There is no browser TTS or other voice,
+  so audio starts working as soon as the Monlam key has quota, with no
+  app change.
+- `get_sentence_audio` never stores the silent stub that `get_word_audio`
+  uses on a keyless emulator. Without Monlam it answers "unavailable".
+
+**D67. Activity XP.** `recordActivity(id)` on both repositories gives
++10 XP the first time each activity (`trace:{wordId}`,
+`sentence:{sentenceId}`) is done on a local day. It also marks the day
+active (streak and lamps) and adds to the XP quest, like a scan. The
+day's ids are kept in `users/{uid}/activities/{date}` (owner-only) or
+`local.activities.{date}`. The Firestore version uses a transaction, with
+the same cache-based fallback offline (D48). Activity XP earned in local
+mode isn't carried over by `LocalImport` (like quest claims, D53).
+
+**D68. Every Backpack starts with the sample words.** At the owner's
+request, apple (ཀུ་ཤུ) and water (ཆུ) are added to each child's Backpack
+on first launch, so the word page and activities can be tried before the
+first scan.
+- The words come from the bundled starter list, where the owner verified
+  them (D62). The Firestore catalog may not be re-seeded yet.
+- Each word is added only if the child doesn't have it, and gives no XP,
+  stats or quest progress. Sample cards have no photo, so they show the
+  plain paper tile (D37).
+- It happens once per child (`samples.added.{uid}` on the device). Words
+  the child or a parent removes aren't added back. On Firestore it uses a
+  transaction; offline it waits for the next sync rather than risk
+  overwriting a found word.
+
+## Common-word catalog
+
+**D69. 2,000 common words, translated by Monlam ahead of time.**
+- **List:** `functions/data/common_words.tsv` holds 2,000 everyday English
+  words in 34 categories (kitchen, food, home, animals, Tibetan culture,
+  colors, actions and more). The categories are for the planned Gallery.
+  English only; nothing in it is Tibetan.
+- **Translation:** `functions/translate_vocab.py` translates each word
+  with Monlam and saves progress in `data/vocab_translations.json`, so it
+  can resume. `--upload` then writes the words to Firestore `vocab`.
+  Scans look in the catalog first and call Monlam only for words it
+  doesn't have, so each word costs Monlam once.
+- **Lookup (`MonlamClient.lookup_detail`):** dictionary `suggestions`
+  finds every exact sense, then their entries are fetched. With one
+  meaning, it's used directly. With several, Melong picks one of the
+  dictionary's own entries, and its answer must be one of them. With no
+  entry, Melong translates. This makes 2–7 calls a word instead of up to
+  10, and the dictionary's top `search` hit (often the wrong sense: pen as
+  a fence, table as a chart) is no longer trusted on its own.
+- **Headwords:** `headword()` takes the main word out of an entry,
+  dropping part-of-speech tags, list markers (ཀཿ ཁཿ), notes in brackets
+  and synonyms.
+- **Chat model is `melong-2.5`** (`MONLAM_CHAT_MODEL` overrides it). The
+  old `melong` model returned a 404 for every request on 2026-10-10,
+  including the docs' own example; `melong-2.5` answers at about $0.0004
+  a call. If Melong is down, words with several meanings keep the
+  dictionary's first meaning (`dictionary_unpicked`) and words with no
+  entry wait (`llm_pending`). Re-running the script redoes both. Replies
+  may be JSON or just the word; both are accepted.
+- **Review report:** `data/review_report.tsv` lists every Melong
+  translation, doubtful pick and pending word for the owner, who fixes
+  them in Firestore.
+- **What's stored:** each word records `source`, `translatedBy`,
+  `needsReview` and `dictionaryCandidates`. Dictionary words are
+  `verified: true` (D36). Melong translations are stored `verified:
+  false` for now. Showing them to children, as the owner wants, changes
+  D36 and AGENTS.md, and comes with the scan and Gallery rework.
+- **Upload safety:** it never overwrites an owner-set word (apple, water)
+  or an existing audio URL.
+- **No audio yet:** `get_word_audio` makes each word's audio the first
+  time it's played, so the quota goes on translation first.
+
+**D70. Example sentences for the common words, by Melong.**
+- **Context first:** `functions/data/word_context.tsv` says which meaning
+  of each English word we mean. 105 words with several meanings get a
+  specific note (basketball: the game; boots: footwear; August: the
+  month); the rest use their category. English only; the owner can edit
+  it.
+- **Generation:** `functions/generate_sentences.py` gives Melong 2.5 the
+  English word, its meaning and our Tibetan word. Melong checks that the
+  Tibetan fits that meaning (suggesting a better word if not) and writes
+  two very short sentences for 4–8-year-olds, each with an English
+  translation. Gemini isn't involved.
+- **Checks:** a sentence is kept only if it uses the word exactly once
+  (verbs and describing words may drop their པ/བ/པོ suffix), is Tibetan
+  script only, is short, and has English.
+  When the word is flagged, the old word must not appear. Failures are
+  retried once with the problem explained.
+- **Self-corrections:** Melong sometimes corrects itself mid-reply; its
+  last complete JSON answer is used.
+- **Sentence style (owner's request):** picture-book sentences of 2–5
+  words ("I like apples." "Let's eat an apple." "This is water."), at
+  most 40 characters.
+- **Corrections (owner's request):** when Melong says our Tibetan isn't
+  the everyday word, its word replaces ours in
+  `data/vocab_translations.json` (`method: melong_corrected`). The old
+  word stays in `previous_tibetan`, and the word is flagged for review.
+- **Results** go to `data/sentences_generated.json`, with status `ok`,
+  `corrected` or `failed`.
+- **Nothing is shown to children yet.** Under the current rule a
+  sentence needs `approved: true` from a person (AGENTS.md). Showing
+  Melong sentences directly, as the owner plans, changes that rule
+  together with the scan and Gallery rework.
+
+**D71. Photo quality for iPad.** Most users will be on iPad, where the
+word page shows a photo at about 800–1,000 pixels. Photos stay at most
+1024 px, now at JPEG quality 80 (was 82): about 120–250 KB each, sharp
+on iPad. A smaller grid copy and deleting unmatched photos after 30 days
+were proposed to the owner, but not done yet.
+
+**D72. Clearing the legacy app's service worker.** The old React app
+(`learnwithyak`) was a PWA with a vite-plugin-pwa service worker at
+`/sw.js`. After Yonten replaced it on Hosting, browsers that had opened
+the old site kept showing it from that cache. `yonten/web/sw.js` is a
+clean-up worker: browsers re-check `/sw.js`, install this version, and
+it deletes the non-Flutter caches, unregisters itself and reloads open
+tabs. `/registerSW.js` is a no-op. Both are served with `no-cache`.
+
+## Scan-first Yonten
+
+**D73. The map is gone; the Gallery is the home screen.** The owner
+dropped the Duolingo-style learning path from Yonten to build it as a
+separate app.
+- **Archive:** the map screen, its widgets and tests moved to
+  `archive/learning-path/` (outside the build, with a README listing the
+  data pieces still inside Yonten: curriculum, lesson progress, chest
+  stickers). The Backpack's sticker row went with it.
+- **Tabs:** Gallery | Backpack | [Scan] | Quests | Me. The Gallery shows
+  the 34 catalog categories; a category lists its words, ticking the ones
+  in the Backpack; a word opens its word page.
+- **Word pages for any catalog word:** a word not yet found has no photo
+  (a plain tile and "Find one and scan it to add your photo!", D37) but
+  can be heard and traced.
+- **Catalog bundled offline:** the catalog ships as
+  `assets/data/catalog.json` (`translate_vocab.py --export-catalog`),
+  and Firestore `vocab` updates it when online.
+- **Renames:** the developer screen moved from `/gallery` to `/dev`.
+- **Gallery tab icon:** the drawn book glyph; there's no image-pack art
+  for it.
+- **Contrast:** the inactive tab label colour is now #646E7D. The spec's
+  #6B7685 measured 4.42–4.46:1 over the paper grain, below the 4.5:1
+  rule.
+
+**D74. Melong's Tibetan is shown to children (owner's decision, revises
+D36).**
+- **What may be shown:** Tibetan from Monlam's dictionary, Monlam's Melong
+  LLM, the owner, a fluent speaker or the alphabet. Melong words carry
+  `needsReview: true`, and the owner fixes them in Firestore. Gemini still
+  only names objects; Tibetan from anywhere else is blanked on the
+  server.
+- **Lookup order:** catalog, then dictionary, then Melong. When the
+  dictionary has nothing, Melong gives its best everyday word instead of
+  "not sure".
+- **Missing words:** a word with no Tibetan anywhere is looked up live by
+  `lookup_word` (and by `get_word_audio` before making audio), saved to
+  `vocab`, and voiced by Monlam TTS. Each word costs Monlam once.
+- **AGENTS.md and docs:** updated to this rule.
+- **Not changed yet:** Melong's example sentences still need
+  `approved: true` before a child sees them (D64, D70).
+- **Catalog filled:** the 146 catalog words with no Tibetan were
+  re-translated under this rule, so all 2,000 now have Tibetan (961 from
+  Melong).
+- **Parsing:** Melong sometimes sends a corrected second answer in the
+  same reply; `monlam.last_json` takes its last one for both words and
+  sentences.
+- **Tested live on 2026-10-10:** "peeler" → པགས་བཤུ (Melong, flagged),
+  with Monlam audio stored at `audio/peeler.wav`.
+
+**D75. Cheaper Gemini scans.** The owner saw about 0.7 ₹ for 5 scans.
+Measured on `gemini-3.8-flash` with one photo:
+- **Before:** about 1,500 tokens a scan (1,265 photo + ~200 thinking +
+  ~40 answer). The photo at full detail and default thinking were the
+  cost; the prompt and answer are tiny.
+- **Now:** photo detail "low" and thinking "low", about 550 tokens (455
+  photo + ~75 thinking + ~25 answer), roughly 63% cheaper, with the same
+  answer and confidence. Thinking can't be switched off entirely on this
+  model ("minimal" is rejected).
+- **Settings:** `GEMINI_MEDIA_RESOLUTION` and `GEMINI_THINKING_LEVEL` in
+  `functions/.env`. A model that rejects them (HTTP 400) is asked again
+  without them, so a scan never fails over a setting.
+- **Watch:** recognition on cluttered real photos. If it slips, "medium"
+  detail (~930 tokens) is the middle step.
+
+**D76. Sign in, guest, the child's name, and other owner requests.**
+- **Welcome screen:** shown whenever nobody is signed in: sign in with
+  Google or email, or play as a guest (anonymous). The old start signed
+  everyone in anonymously.
+- **Fresh state per account:** `YontenRoot` follows the signed-in user and
+  gives each account a fresh app state (a new ProviderScope), so one child
+  never sees another's words.
+- **Sign out:** in Parent Settings → Account, behind the parental gate,
+  with an in-page confirmation (guests are told their words will be
+  lost). It clears this device's cached profile and the scan and photo
+  queues before signing out.
+- **Sign-in methods:** Google is switched on in Firebase. Email/password
+  must be switched on in the console (Authentication → Sign-in method).
+- **Name:** after sign-in or guest, the child is asked their name once
+  (`UserProfile.hasName`; "Explorer" means unset). The Me tab shows it,
+  and the ribbon says "Level N".
+- **Me:** "Lessons Done" is removed; three stat tiles remain. A "Put
+  Yonten on your home screen" guide covers iPad/iPhone Safari and Android
+  Chrome.
+- **Backpack:** no sample words (revises D68). Apple and water are taken
+  out once from Backpacks that got them, unless they have the child's
+  photo.
+- **Scanner:**
+  - after the shutter, the viewfinder pauses on the photo just taken;
+  - Yonten cycles the earlier app's lines ("Looking closely…", "Hmm… what
+    did we find?", "Finding the Tibetan word…"), as text, so it also runs
+    under reduced motion;
+  - the prompt is "Point, snap, and discover a word!" (was "What's in
+    your kitchen?"), and Yonten says "Find something to snap!";
+  - the quest is "Find N things".
+- **Gallery:** never lists a word without Tibetan.
+
+**D77. Audio plays for the word you tapped; learning straight from a
+scan.**
+- **The bug:** the first play of a word asks Monlam to make its audio,
+  which takes a few seconds. If the child moved to another word
+  meanwhile, the late reply played over it.
+- **Latest tap wins:** every play or stop takes a new ticket, and a sound
+  that arrives after a newer tap isn't played. Leaving a word page or a
+  Gallery list stops its sound.
+- **One request per word:** a second tap while a word's audio is being
+  made waits for the same request instead of starting another.
+- **Speaker buttons are always tappable** (no more muted look). While the
+  sound is being made, the button shows "Making the sound…" (a toast in
+  list tiles) and plays as soon as it's ready. "Sound is coming soon"
+  shows only if Monlam can't make it right now.
+- **Gallery lists:** every word in a category has its own speaker button.
+- **After a scan:** tapping the result card, or its "Learn this word"
+  button, opens the word page (`/word/:id?from=scan`) with "Back to
+  camera". The word page opened any other way has no camera button.
+
+**D78. yonten.web.app.** A second Hosting site, `yonten`, was created in
+the `tashi-learn` project on 2026-10-10 at the owner's request.
+- **Both sites serve the same build** (`firebase.json` lists both).
+  `tashi-learn.web.app` keeps working, because browser data, including a
+  guest's account, belongs to the address it was made on.
+- **Shared address:** the home-screen guide in Me now says
+  yonten.web.app.
+- **Google sign-in:** Firebase Auth only allows sign-in from listed
+  domains. `yonten.web.app` must be added under Authentication → Settings
+  → Authorized domains (an owner step in the console).

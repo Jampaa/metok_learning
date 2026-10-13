@@ -66,10 +66,13 @@ class _PaperGrainState extends ConsumerState<PaperGrain> {
   Widget build(BuildContext context) {
     final enabled = ref.watch(paperGrainEnabledProvider);
     final grain = _grain;
-    if (!enabled || grain == null) return widget.child;
+    // Same widget structure whether or not the grain is showing, so the app
+    // underneath is never remounted (and never loses its state) when the
+    // texture finishes loading or is toggled. The boundary keeps the grain
+    // from repainting whenever anything in the app animates.
     return CustomPaint(
-      foregroundPainter: _GrainPainter(grain),
-      child: widget.child,
+      foregroundPainter: enabled && grain != null ? _GrainPainter(grain) : null,
+      child: RepaintBoundary(child: widget.child),
     );
   }
 }

@@ -146,6 +146,13 @@ class YontenController extends ChangeNotifier {
         delay: YMotion.waveDelay,
       );
 
+  /// Crouch, jump, land: the cheer for a chest, a good trace or a right
+  /// answer (spec §6).
+  void celebrate() => play(
+        const [YontenPose.crouch, YontenPose.cheerJump, YontenPose.cheerLand],
+        frame: YMotion.celebrateFrame,
+      );
+
   /// Shows [frames] in order, [frame] apart, then returns to the base pose
   /// unless [holdLast] is true.
   void play(

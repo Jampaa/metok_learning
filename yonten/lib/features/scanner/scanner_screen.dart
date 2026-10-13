@@ -21,6 +21,7 @@ import '../../widgets/ink_icons.dart';
 import '../../widgets/motion_scope.dart';
 import '../../widgets/toy_button.dart';
 import '../../widgets/yonten_sprite.dart';
+import 'prayer_wheel.dart';
 import 'result_card.dart';
 import 'viewfinder.dart';
 
@@ -52,6 +53,21 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
   ScanResult? _result;
   int _step = -1;
   int _confetti = 0;
+
+  /// The photo just taken: the viewfinder pauses on it while Yonten looks
+  /// (D76), instead of showing the live camera.
+  Uint8List? _shot;
+
+  /// Which "thinking" line Yonten is on.
+  int _thinkLine = 0;
+  Timer? _thinkTimer;
+
+  /// Yonten's lines while the photo is checked, as in the earlier app.
+  static const thinkingLines = [
+    'Looking closely…',
+    'Hmm… what did we find?',
+    'Finding the Tibetan word…',
+  ];
   final _timers = <Timer>[];
 
   @override
@@ -67,6 +83,7 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
 
   @override
   void dispose() {
+    _thinkTimer?.cancel();
     _cancelTimers();
     _camera.removeListener(_onCamera);
     _camera.dispose();
@@ -85,9 +102,11 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
 
   void _reset() {
     _cancelTimers();
+    _thinkTimer?.cancel();
     setState(() {
       _state = ScanState.looking;
       _result = null;
+      _shot = null;
       _step = -1;
     });
   }
@@ -112,7 +131,17 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
       return;
     }
     if (raw == null || !mounted) return;
-    setState(() => _state = ScanState.thinking);
+    setState(() {
+      _state = ScanState.thinking;
+      _shot = raw;
+      _thinkLine = 0;
+    });
+    // Changing words, not motion, so it also runs under reduced motion.
+    _thinkTimer?.cancel();
+    _thinkTimer = Timer.periodic(const Duration(milliseconds: 1400), (_) {
+      if (!mounted || _state != ScanState.thinking) return;
+      setState(() => _thinkLine = (_thinkLine + 1) % thinkingLines.length);
+    });
     await WidgetsBinding.instance.endOfFrame;
     final jpeg = shrinkJpeg(raw);
 
@@ -124,6 +153,7 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
     final result = await ref
         .read(scanFlowProvider)
         .scan(jpeg, lesson: _isOpen(lesson) ? lesson : null, ordered: ordered);
+    _thinkTimer?.cancel();
     if (!mounted) return;
     _result = result;
     switch (result.outcome) {
@@ -168,8 +198,8 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
   }
 
   String get _speech => switch (_state) {
-    ScanState.looking => "Let's look!",
-    ScanState.thinking => 'Let me see…',
+    ScanState.looking => 'Find something to snap!',
+    ScanState.thinking => thinkingLines[_thinkLine],
     ScanState.found => 'ཡག་པོ་རེད། Great find!',
     ScanState.retry => "Hmm, let's try again!",
     ScanState.queued => "I'll check it later!",
@@ -209,7 +239,7 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
         _roundButton(
           label: 'Close',
           onTap: () =>
-              context.canPop() ? context.pop() : context.go(Routes.map),
+              context.canPop() ? context.pop() : context.go(Routes.gallery),
           child: const InkIcon(InkGlyph.close, size: 28),
         ),
         Expanded(
@@ -252,11 +282,17 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
       children: [
         Positioned.fill(
           child: Viewfinder(
-            preview:
-                _camera.preview() ??
-                (_state == ScanState.looking
-                    ? const NoCameraHint()
-                    : const SizedBox.shrink()),
+            preview: _state != ScanState.looking && _shot != null
+                ? Image.memory(
+                    _shot!,
+                    fit: BoxFit.cover,
+                    gaplessPlayback: true,
+                    semanticLabel: 'The photo you just took',
+                  )
+                : _camera.preview() ??
+                      (_state == ScanState.looking
+                          ? const NoCameraHint()
+                          : const SizedBox.shrink()),
             scanning:
                 _state == ScanState.looking || _state == ScanState.thinking,
             fast: _state == ScanState.thinking,
@@ -267,7 +303,9 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
                   left: 0,
                   right: 0,
                   child: Center(
-                    child: ViewfinderSticker(text: "What's in your kitchen?"),
+                    child: ViewfinderSticker(
+                      text: 'Point, snap, and discover a word!',
+                    ),
                   ),
                 ),
               if (_state == ScanState.queued)
@@ -296,6 +334,10 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
                 final w = (result.outcome as ScanFound).word;
                 ref.read(audioServiceProvider).playWord(w.id, url: w.audioUrl);
               },
+              // Learn it now; the word page offers "Back to camera".
+              onOpen: () => context.push(
+                Routes.wordFromScan((result.outcome as ScanFound).word.id),
+              ),
             ),
           ),
       ],
@@ -410,22 +452,28 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
         width: 76,
         height: 72,
         child: ToyButton(
-          semanticLabel: _state == ScanState.looking
-              ? 'Take a photo'
-              : 'Scan again',
+          semanticLabel: switch (_state) {
+            ScanState.looking => 'Take a photo',
+            ScanState.thinking => 'Yonten is thinking',
+            _ => 'Scan again',
+          },
           color: YColors.white,
           circle: true,
           border: 3,
           padding: EdgeInsets.zero,
-          onPressed: _state == ScanState.thinking ? null : _onShutter,
-          child: Container(
-            width: 52,
-            height: 52,
-            decoration: const BoxDecoration(
-              color: YColors.sky,
-              shape: BoxShape.circle,
-            ),
-          ),
+          // Stays bright while thinking so the wheel reads as busy, not
+          // broken; _onShutter ignores taps then.
+          onPressed: _onShutter,
+          child: _state == ScanState.thinking
+              ? const PrayerWheel()
+              : Container(
+                  width: 52,
+                  height: 52,
+                  decoration: const BoxDecoration(
+                    color: YColors.sky,
+                    shape: BoxShape.circle,
+                  ),
+                ),
         ),
       ),
     );

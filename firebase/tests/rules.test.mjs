@@ -65,6 +65,38 @@ describe('global content', () => {
   });
 });
 
+describe('sentences (D64)', () => {
+  beforeEach(async () => {
+    await env.withSecurityRulesDisabled(async (ctx) => {
+      const db = ctx.firestore();
+      await setDoc(doc(db, 'sentences/ok'), { wordId: 'apple', english: 'x', tibetan: 'x', approved: true });
+      await setDoc(doc(db, 'sentences/draft'), { wordId: 'apple', english: 'x', tibetan: 'x', approved: false });
+    });
+  });
+
+  test('signed-in users can read approved sentences', async () => {
+    await assertSucceeds(getDoc(doc(alice(), 'sentences/ok')));
+  });
+
+  test('an unapproved sentence is unreadable, even to signed-in users', async () => {
+    await assertFails(getDoc(doc(alice(), 'sentences/draft')));
+    await assertFails(getDoc(doc(nobody(), 'sentences/ok')));
+  });
+
+  test('queries must ask for approved sentences only', async () => {
+    const { collection, getDocs, query, where } = await import('firebase/firestore');
+    const c = collection(alice(), 'sentences');
+    await assertSucceeds(getDocs(query(c, where('wordId', '==', 'apple'), where('approved', '==', true))));
+    await assertFails(getDocs(query(c, where('wordId', '==', 'apple'))));
+  });
+
+  test('clients can never write sentences', async () => {
+    await assertFails(setDoc(doc(alice(), 'sentences/ok'), { approved: true }, { merge: true }));
+    await assertFails(setDoc(doc(alice(), 'sentences/new'), { wordId: 'apple', approved: true }));
+    await assertFails(deleteDoc(doc(alice(), 'sentences/ok')));
+  });
+});
+
 describe('users/{uid}', () => {
   test('owner reads and writes their own data', async () => {
     await assertSucceeds(getDoc(doc(alice(), 'users/alice')));
@@ -111,6 +143,46 @@ describe('users/{uid}', () => {
   });
 });
 
+describe('every Yonten collection is private to its owner', () => {
+  const paths = [
+    'users/alice',
+    'users/alice/words/apple',
+    'users/alice/stickers/chorten',
+    'users/alice/quests/2026-10-09',
+    'users/alice/activities/2026-10-09',
+    'users/alice/photos/p1',
+  ];
+
+  beforeEach(async () => {
+    await env.withSecurityRulesDisabled(async (ctx) => {
+      const db = ctx.firestore();
+      for (const p of paths) await setDoc(doc(db, p), { x: 1 }, { merge: true });
+    });
+  });
+
+  for (const p of paths) {
+    test(`${p}: owner yes, other user no, signed-out no`, async () => {
+      await assertSucceeds(getDoc(doc(alice(), p)));
+      await assertFails(getDoc(doc(bob(), p)));
+      await assertFails(getDoc(doc(nobody(), p)));
+      await assertFails(setDoc(doc(bob(), p), { x: 2 }, { merge: true }));
+      await assertFails(setDoc(doc(nobody(), p), { x: 2 }, { merge: true }));
+      await assertFails(deleteDoc(doc(bob(), p)));
+    });
+  }
+
+  test('no client can list another user\'s words', async () => {
+    const { collection, getDocs } = await import('firebase/firestore');
+    await assertFails(getDocs(collection(bob(), 'users/alice/words')));
+    await assertSucceeds(getDocs(collection(alice(), 'users/alice/words')));
+  });
+
+  test('unknown collections are closed', async () => {
+    await assertFails(setDoc(doc(alice(), 'anything/else'), { x: 1 }));
+    await assertFails(setDoc(doc(alice(), 'users/alice/secret/x'), { x: 1 }));
+  });
+});
+
 describe('storage', () => {
   const png = new Uint8Array([137, 80, 78, 71]);
 
@@ -119,6 +191,14 @@ describe('storage', () => {
       uploadBytes(ref(ctx.storage(), 'audio/apple.mp3'), png, { contentType: 'audio/mpeg' }));
     await assertSucceeds(getBytes(ref(env.unauthenticatedContext().storage(), 'audio/apple.mp3')));
     await assertFails(uploadBytes(ref(env.authenticatedContext('alice').storage(), 'audio/x.mp3'), png, { contentType: 'audio/mpeg' }));
+  });
+
+  test('child photos are private to their owner', async () => {
+    await env.withSecurityRulesDisabled((ctx) =>
+      uploadBytes(ref(ctx.storage(), 'users/alice/photos/p1.jpg'), png, { contentType: 'image/jpeg' }));
+    await assertSucceeds(getBytes(ref(env.authenticatedContext('alice').storage(), 'users/alice/photos/p1.jpg')));
+    await assertFails(getBytes(ref(env.authenticatedContext('bob').storage(), 'users/alice/photos/p1.jpg')));
+    await assertFails(getBytes(ref(env.unauthenticatedContext().storage(), 'users/alice/photos/p1.jpg')));
   });
 
   test('owner can upload a small image to their own folder', async () => {

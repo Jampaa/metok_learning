@@ -1,11 +1,11 @@
 {
-    "name": "yonten",
-    "short_name": "yonten",
+    "name": "Yonten: learn Tibetan",
+    "short_name": "Yonten",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#F7F9FA",
+    "theme_color": "#2AB0EE",
+    "description": "Learn Tibetan words with Yonten the yak. Find things at home, hear their Tibetan names, and follow the treasure map through the alphabet.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
@@ -31,5 +31,10 @@
             "type": "image/png",
             "purpose": "maskable"
         }
-    ]
+    ],
+    "categories": [
+        "education",
+        "kids"
+    ],
+    "lang": "en"
 }

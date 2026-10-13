@@ -1,6 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:cloud_functions/cloud_functions.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -8,8 +9,10 @@ import '../data/curriculum_providers.dart';
 import '../data/local_store.dart';
 import 'audio_service.dart';
 import 'capture_service.dart';
+import 'local_import.dart';
 import 'photo_store.dart';
 import 'scan_flow.dart';
+import 'session.dart';
 import 'vision_service.dart';
 
 /// `--dart-define=VISION_MOCK=true` cycles through the starter words
@@ -64,5 +67,23 @@ final audioServiceProvider = Provider<AudioService>((ref) {
     cache: AudioPathCache(b.store),
     functions: b.online ? functionsInstance() : null,
     soundOn: () => ref.read(profileProvider).value?.settings.sound ?? true,
+  );
+});
+
+/// Sign in, guest and sign out (D76). Null in local mode.
+final sessionProvider = Provider<Session?>((ref) {
+  final b = ref.watch(backendProvider);
+  return b.firebase ? Session(FirebaseAuth.instance, b.store) : null;
+});
+
+/// Merges data from an earlier local-mode session into the signed-in
+/// account (D53). Null in local mode.
+final localImportProvider = Provider<LocalImport?>((ref) {
+  final b = ref.watch(backendProvider);
+  if (!b.online) return null;
+  return LocalImport(
+    store: b.store,
+    target: ref.watch(userDataProvider),
+    photos: ref.watch(photoStoreProvider),
   );
 });

@@ -79,6 +79,10 @@ abstract final class StoreKeys {
   static const photoUploads = 'queue.photoUploads';
   static String photoBytes(String id) => 'photo.$id';
   static String localQuests(String date) => 'local.quests.$date';
+  static String localActivities(String date) => 'local.activities.$date';
+
+  /// Set once the sample words are in this child's Backpack (D68).
+  static String samplesAdded(String who) => 'samples.added.$who';
 }
 
 /// Remembers where each word's audio file lives on this device (spec §7),

@@ -23,10 +23,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -65,5 +62,14 @@ class DefaultFirebaseOptions {
     messagingSenderId: '949191680600',
     projectId: 'tashi-learn',
     storageBucket: 'tashi-learn.firebasestorage.app',
+  );
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyA79j6idgmjFbjaMvphwg4uzsKrIT_Mwcc',
+    appId: '1:949191680600:ios:e209ef4099af11f474e02d',
+    messagingSenderId: '949191680600',
+    projectId: 'tashi-learn',
+    storageBucket: 'tashi-learn.firebasestorage.app',
+    iosClientId: '949191680600-ke3a7bg5r8s55371aurn1mlm16v76iam.apps.googleusercontent.com',
+    iosBundleId: 'org.gtpn.yonten',
   );
 }

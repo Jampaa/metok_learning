@@ -121,6 +121,48 @@ class LocalUserData implements UserDataRepository {
   }
 
   @override
+  Future<bool> recordActivity(String activityId) async {
+    final today = dateKey(_now());
+    final key = StoreKeys.localActivities(today);
+    final done = [for (final e in (_store.read(key) as List?) ?? const []) e as String];
+    if (done.contains(activityId)) return false;
+    await _store.write(key, [...done, activityId]);
+    final quests = _quests(today) ??
+        GameRules.defaultQuests(dailyGoal: _profile.settings.dailyGoal);
+    await _store.write(StoreKeys.localQuests(today), [
+      for (final q in GameRules.questsAfterActivity(quests)) q.toMap(),
+    ]);
+    await _saveProfile(GameRules.recordActivity(_profile, _now()));
+    return true;
+  }
+
+  @override
+  Future<bool> addSampleWords(List<FoundWord> words) async {
+    final have = _list(StoreKeys.localWords);
+    final missing = [
+      for (final w in words)
+        if (!have.any((e) => e['id'] == w.id)) {'id': w.id, ...w.toMap()},
+    ];
+    if (missing.isNotEmpty) {
+      await _store.write(StoreKeys.localWords, [...have, ...missing]);
+      _changes.add(null);
+    }
+    return true;
+  }
+
+  @override
+  Future<void> removeSampleWords(List<String> ids) async {
+    final words = _list(StoreKeys.localWords);
+    final kept = [
+      for (final e in words)
+        if (!ids.contains(e['id']) || e['photoId'] != null) e,
+    ];
+    if (kept.length == words.length) return;
+    await _store.write(StoreKeys.localWords, kept);
+    _changes.add(null);
+  }
+
+  @override
   Future<void> recordPhoto(PhotoRecord photo) async {
     await _store.write(StoreKeys.localPhotos, [
       for (final e in _list(StoreKeys.localPhotos))
@@ -179,6 +221,19 @@ class LocalUserData implements UserDataRepository {
   @override
   Future<void> updateName(String name) async =>
       _saveProfile(_profile.copyWith(displayName: name.trim()));
+
+  @override
+  Future<void> deletePhotoRecords() async {
+    await _store.remove(StoreKeys.localPhotos);
+    await _store.write(StoreKeys.localWords, [
+      for (final e in _list(StoreKeys.localWords))
+        {...e}..remove('photoId')..remove('imageUrl'),
+    ]);
+    _changes.add(null);
+  }
+
+  @override
+  Future<void> deleteEverything() => debugReset();
 
   @override
   Future<void> debugReset() async {

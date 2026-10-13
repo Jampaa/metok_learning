@@ -1,0 +1,268 @@
+id	english	category	tibetan	source	why	dictionary candidates
+pillow	pillow	bedroom	སྔས་མགོ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	སྔས་མགོ / མགོ་སྔས
+stomach	stomach	body	ཕོ་བོ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	ཕོ་བོ / ཕོ་བ
+temple	temple	body	ལྷ་ཁང	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	ལྷ་ཁང / མཆོད་ཁང / མུར་གོང་གཤོངས
+jelly	jelly	food	ཕིག་ཕིག	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	ཕིག་ཕིག / སིལ་ཁན
+roof	roof	home	ཁང་ཐོག	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	ཁང་ཐོག / ཁང་པའི་ཐོག
+violin	violin	music	ཨོག་ལེན་པི་ཝང	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	ཨོག་ལེན་པི་ཝང / ཨོག་ལེན
+stream	stream	nature	རྒྱུན	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	རྒྱུན / ཆུ་བོ / ཆུ་ཀླུང
+thunder	thunder	nature	བྲུག	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	བྲུག / འབྲུག་སྐད / ཐོག་འབབ
+principal	principal	school	གཙོ་བོ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	གཙོ་བོ / གཙོ / ཙོ་བོ / མ་དངུལ
+starfish	starfish	sea	མཚོ་འབུ་སྐར་མ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	མཚོ་འབུ་སྐར་མ / སྐར་ཉ
+puppet	puppet	toys	གསང་ཐག་ལྷ་མོ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	གསང་ཐག་ལྷ་མོ / ཤིང་བརྙན
+fold	fold	actions	ལྟེབ	monlam_llm	No dictionary entry; translated by Melong	
+pick-up	pick up	actions	ལེན་པ	monlam_llm	No dictionary entry; translated by Melong	
+beak	beak	animals	མཆུ་ཏོ	monlam_llm	No dictionary entry; translated by Melong	
+blue-sheep	blue sheep	animals	གནའ་བ	monlam_llm	No dictionary entry; translated by Melong	
+cowshed	cowshed	animals	ཕྱུགས་ཁང	monlam_llm	No dictionary entry; translated by Melong	
+flock	flock	animals	ཁྱུ་ཚོགས	monlam_llm	No dictionary entry; translated by Melong	
+hippo	hippo	animals	ཆུ་རྟ་ཆེན་པོ	monlam_llm	No dictionary entry; translated by Melong	
+kiang	kiang	animals	རྐྱང	monlam_llm	No dictionary entry; translated by Melong	
+koala	koala	animals	ཀོ་ལ	monlam_llm	No dictionary entry; translated by Melong	
+llama	llama	animals	ཨ་ལྤ་ཀ	monlam_llm	No dictionary entry; translated by Melong	
+piglet	piglet	animals	ཕག་ཕྲུག	monlam_llm	No dictionary entry; translated by Melong	
+pika	pika	animals	པི་ཀ	monlam_llm	No dictionary entry; translated by Melong	
+raccoon	raccoon	animals	སྲེ་མོང	monlam_llm	No dictionary entry; translated by Melong	
+red-panda	red panda	animals	དམར་པོ་དོམ་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+tail	tail	animals	མཇུག་མ	monlam_llm	No dictionary entry; translated by Melong	
+bath-mat	bath mat	bathroom	ཁྲུས་གདན	monlam_llm	No dictionary entry; translated by Melong	
+conditioner	conditioner	bathroom	གཅིན་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+cotton-bud	cotton bud	bathroom	རྣ་སྤབས་ཕྱིས་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+hairbrush	hairbrush	bathroom	སྐྲ་ཤད	monlam_llm	No dictionary entry; translated by Melong	
+makeup	makeup	bathroom	གདོང་བྱུག	monlam_llm	No dictionary entry; translated by Melong	
+nail-clipper	nail clipper	bathroom	སེན་མོ་གཅོད་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+shaving-cream	shaving cream	bathroom	སྐྲ་བཞར་བྱུག་སྣུམ	monlam_llm	No dictionary entry; translated by Melong	
+soap-dish	soap dish	bathroom	ཁྲུས་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+toilet-brush	toilet brush	bathroom	གསང་སྤྱོད་ཕྱགས་མ	monlam_llm	No dictionary entry; translated by Melong	
+toothbrush-holder	toothbrush holder	bathroom	སོ་ཤིང་འཇོག་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+wet-wipes	wet wipes	bathroom	གཙང་ཤོག	monlam_llm	No dictionary entry; translated by Melong	
+bedsheet	bedsheet	bedroom	ཉལ་གདན	monlam_llm	No dictionary entry; translated by Melong	
+bedside-table	bedside table	bedroom	མལ་ཁྲིའི་འགྲམ་གྱི་ཅོག་ཙེ	monlam_llm	No dictionary entry; translated by Melong	
+duvet	duvet	bedroom	ཉལ་གདན	monlam_llm	No dictionary entry; translated by Melong	
+jewelry-box	jewelry box	bedroom	རྩེད་ཆས་སྒམ	monlam_llm	No dictionary entry; translated by Melong	
+night-light	night light	bedroom	མཚན་སྒྲོན	monlam_llm	No dictionary entry; translated by Melong	
+nightgown	nightgown	bedroom	ཉལ་གོས	monlam_llm	No dictionary entry; translated by Melong	
+bar-headed-goose	bar-headed goose	birds	གངས་དཀར་མོ	monlam_llm	No dictionary entry; translated by Melong	
+lammergeier	lammergeier	birds	བྱ་རྒོད་གཤོག་རིང	monlam_llm	No dictionary entry; translated by Melong	
+turkey	turkey	birds	བྱ་གག	monlam_llm	No dictionary entry; translated by Melong	
+armpit	armpit	body	མཆན་ཁུང	monlam_llm	No dictionary entry; translated by Melong	
+belly-button	belly button	body	ལྟེ་བ	monlam_llm	No dictionary entry; translated by Melong	
+hip	hip	body	སྐེད་པ	monlam_llm	No dictionary entry; translated by Melong	
+beanie	beanie	clothes	ཞྭ་མོ་ཆུང་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+chuba	chuba	clothes	ཕྲུག་གོས	monlam_llm	No dictionary entry; translated by Melong	
+earmuffs	earmuffs	clothes	རྣ་ཁེབས	monlam_llm	No dictionary entry; translated by Melong	
+glasses	glasses	clothes	མིག་ཤེལ	monlam_llm	No dictionary entry; translated by Melong	
+gloves	gloves	clothes	ལག་ཤུབས	monlam_llm	No dictionary entry; translated by Melong	
+hair-clip	hair clip	clothes	སྐྲ་འཛིན	monlam_llm	No dictionary entry; translated by Melong	
+headband	headband	clothes	མགོ་དཀྲིས	monlam_llm	No dictionary entry; translated by Melong	
+jeans	jeans	clothes	གོས་ཐུང་རྐང་རིང	monlam_llm	No dictionary entry; translated by Melong	
+kurta	kurta	clothes	གོས་ཐུང	monlam_llm	No dictionary entry; translated by Melong	
+leggings	leggings	clothes	རྐང་སུལ་གོས་ཐུང	monlam_llm	No dictionary entry; translated by Melong	
+mittens	mittens	clothes	ལག་ཤུབས	monlam_llm	No dictionary entry; translated by Melong	
+overalls	overalls	clothes	གོས་ཐུང་རྐང་པ་རིང་པོ	monlam_llm	No dictionary entry; translated by Melong	
+scarf	scarf	clothes	སྐེ་དཀྲིས	monlam_llm	No dictionary entry; translated by Melong	
+school-bag	school bag	clothes	སློབ་ཁུག	monlam_llm	No dictionary entry; translated by Melong	
+socks	socks	clothes	རྐང་ཤུབས	monlam_llm	No dictionary entry; translated by Melong	
+stockings	stockings	clothes	རྐང་ཤུབས	monlam_llm	No dictionary entry; translated by Melong	
+swimsuit	swimsuit	clothes	ཆུ་རྐྱལ་གོས	monlam_llm	No dictionary entry; translated by Melong	
+tank-top	tank top	clothes	སྟོད་ཐུང་མེད་པའི་གྱོན་ཆས	monlam_llm	No dictionary entry; translated by Melong	
+tights	tights	clothes	རྐང་སུག	monlam_llm	No dictionary entry; translated by Melong	
+vest	vest	clothes	ཕྱུ་པ	monlam_llm	No dictionary entry; translated by Melong	
+zipper	zipper	clothes	སྒྲོག་གུ	monlam_llm	No dictionary entry; translated by Melong	
+dark-blue	dark blue	colors	སྔོ་ནག	monlam_llm	No dictionary entry; translated by Melong	
+dark-green	dark green	colors	ལྗང་ནག	monlam_llm	No dictionary entry; translated by Melong	
+light-green	light green	colors	ལྗང་སྐྱ	monlam_llm	No dictionary entry; translated by Melong	
+sky-blue	sky blue	colors	ནམ་མཁའི་སྔོན་པོ	monlam_llm	No dictionary entry; translated by Melong	
+closed	closed	describing words	བརྒྱབ་ཟིན	monlam_llm	No dictionary entry; translated by Melong	
+scared	scared	describing words	སྐྲག	monlam_llm	No dictionary entry; translated by Melong	
+shy	shy	describing words	འཚེར་སྣང	monlam_llm	No dictionary entry; translated by Melong	
+butter-tea	butter tea	drinks	ཇ་མར	monlam_llm	No dictionary entry; translated by Melong	
+chang	chang	drinks	འོ་མ	monlam_llm	No dictionary entry; translated by Melong	
+hot-chocolate	hot chocolate	drinks	ཇ་ཁོལ་མ་མངར་མོ	monlam_llm	No dictionary entry; translated by Melong	
+ice-water	ice water	drinks	ཆུ་གྲང་མོ	monlam_llm	No dictionary entry; translated by Melong	
+milk-tea	milk tea	drinks	འོ་ཇ	monlam_llm	No dictionary entry; translated by Melong	
+milkshake	milkshake	drinks	འོ་ཇ་འཁྱགས་པ	monlam_llm	No dictionary entry; translated by Melong	
+sweet-tea	sweet tea	drinks	ཇ་མངར་མོ	monlam_llm	No dictionary entry; translated by Melong	
+yak-milk	yak milk	drinks	གཡག་འོ་མ	monlam_llm	No dictionary entry; translated by Melong	
+usb-stick	USB stick	electronics	ཡུ་སི་བྷི་དབྱུག་པ	monlam_llm	No dictionary entry; translated by Melong	
+email	email	electronics	གློག་འཕྲིན	monlam_llm	No dictionary entry; translated by Melong	
+headphones	headphones	electronics	རྣ་ཉན་འཕྲུལ་ཆས	monlam_llm	No dictionary entry; translated by Melong	
+bored	bored	feelings	སྐྱོ་བ	monlam_llm	No dictionary entry; translated by Melong	
+surprised	surprised	feelings	ཧ་ལས	monlam_llm	No dictionary entry; translated by Melong	
+worried	worried	feelings	སེམས་ཁྲལ	monlam_llm	No dictionary entry; translated by Melong	
+boiled-egg	boiled egg	food	སྒོ་ང་བཙོས་མ	monlam_llm	No dictionary entry; translated by Melong	
+buttermilk	buttermilk	food	ཞོ	monlam_llm	No dictionary entry; translated by Melong	
+chapati	chapati	food	ཐེབ་ཆེན	monlam_llm	No dictionary entry; translated by Melong	
+chips	chips	food	ཞིམ་བག	monlam_llm	No dictionary entry; translated by Melong	
+coconut-milk	coconut milk	food	ཀོ་ཀོ་ནཊ་འོ་མ	monlam_llm	No dictionary entry; translated by Melong	
+corn-flakes	corn flakes	food	གྲོ་ཞིབ་ཀྱི་ཟས་ཆས	monlam_llm	No dictionary entry; translated by Melong	
+cupcake	cupcake	food	ཁུ་ཕིང	monlam_llm	No dictionary entry; translated by Melong	
+dried-cheese	dried cheese	food	ཕྱུར་བ	monlam_llm	No dictionary entry; translated by Melong	
+french-fries	french fries	food	ཧྥ་རན་སིའི་ཞོག་ཁོག་བརྔོས་མ	monlam_llm	No dictionary entry; translated by Melong	
+fried-egg	fried egg	food	སྒོ་ང་བརྔོས་མ	monlam_llm	No dictionary entry; translated by Melong	
+gingerbread	gingerbread	food	སྒོག་པའི་བག་ལེབ	monlam_llm	No dictionary entry; translated by Melong	
+marshmallow	marshmallow	food	མངར་ཟས་སྤྲིན་པ	monlam_llm	No dictionary entry; translated by Melong	
+mayonnaise	mayonnaise	food	སྒོ་ང་མར་ཁུ	monlam_llm	No dictionary entry; translated by Melong	
+meatball	meatball	food	ཤ་རིལ	monlam_llm	No dictionary entry; translated by Melong	
+noodles	noodles	food	ཐུག་པ	monlam_llm	No dictionary entry; translated by Melong	
+nuts	nuts	food	བྲ་བོ	monlam_llm	No dictionary entry; translated by Melong	
+omelette	omelette	food	སྒོ་ང་བརྔོས་མ	monlam_llm	No dictionary entry; translated by Melong	
+pasta	pasta	food	སྤགས	monlam_llm	No dictionary entry; translated by Melong	
+pretzel	pretzel	food	སྤྲི་ཀོལ	monlam_llm	No dictionary entry; translated by Melong	
+rice-cake	rice cake	food	མོག་མོག	monlam_llm	No dictionary entry; translated by Melong	
+roti	roti	food	མོག་མོག	monlam_llm	No dictionary entry; translated by Melong	
+steamed-bun	steamed bun	food	མོག་མོག	monlam_llm	No dictionary entry; translated by Melong	
+sushi	sushi	food	ཉ་ཤ་སྲབ་མོ	monlam_llm	No dictionary entry; translated by Melong	
+tortilla	tortilla	food	ལེབ་མོའི་བག་ལེབ	monlam_llm	No dictionary entry; translated by Melong	
+blueberry	blueberry	fruits	རྒུན་འབྲུམ	monlam_llm	No dictionary entry; translated by Melong	
+apple-tree	apple tree	garden	ཀུ་ཤུའི་སྡོང་པོ	monlam_llm	No dictionary entry; translated by Melong	
+bird-bath	bird bath	garden	བྱ་ཆུ་འཐུང་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+birdhouse	birdhouse	garden	བྱ་ཁང	monlam_llm	No dictionary entry; translated by Melong	
+garden-hose	garden hose	garden	ཆུ་སྦུག་ཆུང་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+leaves	leaves	garden	ལོ་མ	monlam_llm	No dictionary entry; translated by Melong	
+pine-tree	pine tree	garden	ཤུག་པ	monlam_llm	No dictionary entry; translated by Melong	
+scarecrow	scarecrow	garden	འཇིགས་སྒྲོག	monlam_llm	No dictionary entry; translated by Melong	
+shrub	shrub	garden	ཤིང་ཕྲན	monlam_llm	No dictionary entry; translated by Melong	
+spade	spade	garden	འཇོར	monlam_llm	No dictionary entry; translated by Melong	
+walnut-tree	walnut tree	garden	སྟར་ཀའི་ཤིང	monlam_llm	No dictionary entry; translated by Melong	
+cardboard-box	cardboard box	home	ཤོག་སྒམ	monlam_llm	No dictionary entry; translated by Melong	
+coat-rack	coat rack	home	གྱོན་ཆས་འགེལ་སྒྲོམ	monlam_llm	No dictionary entry; translated by Melong	
+dustbin	dustbin	home	གད་སྙིགས་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+hallway	hallway	home	ཁྱམས	monlam_llm	No dictionary entry; translated by Melong	
+ironing-board	ironing board	home	ལྕགས་སྒྲོམ	monlam_llm	No dictionary entry; translated by Melong	
+letterbox	letterbox	home	སྒོ་ཡིག་སྒམ	monlam_llm	No dictionary entry; translated by Melong	
+matchbox	matchbox	home	མེ་ཆ་སྒམ་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+recycling-bin	recycling bin	home	གད་སྙིགས་སྣོད་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+stairs	stairs	home	སྐས་འཛེགས	monlam_llm	No dictionary entry; translated by Melong	
+umbrella-stand	umbrella stand	home	ཆར་གདུགས་འཇོག་ས	monlam_llm	No dictionary entry; translated by Melong	
+ladybug	ladybug	insects	འབུ་མེ་ཏོག	monlam_llm	No dictionary entry; translated by Melong	
+tick	tick	insects	གླ་བ	monlam_llm	No dictionary entry; translated by Melong	
+baker	baker	jobs	བག་ལེབ་མཁན	monlam_llm	No dictionary entry; translated by Melong	
+carpet-weaver	carpet weaver	jobs	གདན་འཐག་མཁན	monlam_llm	No dictionary entry; translated by Melong	
+police-officer	police officer	jobs	ཉེན་རྟོག་པ	monlam_llm	No dictionary entry; translated by Melong	
+shopkeeper	shopkeeper	jobs	ཚོང་པ	monlam_llm	No dictionary entry; translated by Melong	
+thangka-painter	thangka painter	jobs	ཐང་ཀ་འབྲི་མཁན	monlam_llm	No dictionary entry; translated by Melong	
+baking-tray	baking tray	kitchen	བག་ལེབ་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+bottle	bottle	kitchen	དམ་བི	monlam_llm	No dictionary entry; translated by Melong	
+bottle-opener	bottle opener	kitchen	ཁ་འབྱེད་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+butter-churn	butter churn	kitchen	མར་གཞོང	monlam_llm	No dictionary entry; translated by Melong	
+can	can	kitchen	ཕོར་པ	monlam_llm	No dictionary entry; translated by Melong	
+chopsticks	chopsticks	kitchen	ཟས་ཐུར	monlam_llm	No dictionary entry; translated by Melong	
+cupboard	cupboard	kitchen	སྒམ་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+cutting-board	cutting board	kitchen	གཏུབ་སྟེགས	monlam_llm	No dictionary entry; translated by Melong	
+dish-soap	dish soap	kitchen	ཕོར་པ་འཁྲུད་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+garbage-bag	garbage bag	kitchen	གད་སྙིགས་ཁུག་མ	monlam_llm	No dictionary entry; translated by Melong	
+ice-cube	ice cube	kitchen	གངས་རིལ	monlam_llm	No dictionary entry; translated by Melong	
+ice-tray	ice tray	kitchen	འཁྱགས་སྒམ	monlam_llm	No dictionary entry; translated by Melong	
+matches	matches	kitchen	མེ་སྤར	monlam_llm	No dictionary entry; translated by Melong	
+paper-bag	paper bag	kitchen	ཤོག་ཁུག	monlam_llm	No dictionary entry; translated by Melong	
+peeler	peeler	kitchen	པགས་པ་བཤུ་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+placemat	placemat	kitchen	ཁ་ཟས་གདན་པང	monlam_llm	No dictionary entry; translated by Melong	
+spice-rack	spice rack	kitchen	སྤོད་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+stove	stove	kitchen	ཐབ་ཀ	monlam_llm	No dictionary entry; translated by Melong	
+sugar-bowl	sugar bowl	kitchen	ཀ་རའི་ཕོར་པ	monlam_llm	No dictionary entry; translated by Melong	
+teacup	teacup	kitchen	ཇ་ཕོར	monlam_llm	No dictionary entry; translated by Melong	
+trash-can	trash can	kitchen	གད་སྙིགས་སྣོད	monlam_llm	No dictionary entry; translated by Melong	
+water-bottle	water bottle	kitchen	ཆུ་དམ་བིན	monlam_llm	No dictionary entry; translated by Melong	
+dranyen	dranyen	music	བྲོ་གཞས	monlam_llm	No dictionary entry; translated by Melong	
+dungchen	dungchen	music	བྱིས་པའི་གླུ་གཞས	monlam_llm	No dictionary entry; translated by Melong	
+long-horn	long horn	music	རིང་དུང	monlam_llm	No dictionary entry; translated by Melong	
+singing-bowl	singing bowl	music	གཤང	monlam_llm	No dictionary entry; translated by Melong	
+fog	fog	nature	སྨུག་པ	monlam_llm	No dictionary entry; translated by Melong	
+grassland	grassland	nature	རྩྭ་ཐང	monlam_llm	No dictionary entry; translated by Melong	
+snow-mountain	snow mountain	nature	གངས་རི	monlam_llm	No dictionary entry; translated by Melong	
+grandfather	grandfather	people	སྤོ་བོ	monlam_llm	No dictionary entry; translated by Melong	
+grandmother	grandmother	people	ཨ་ཡེ	monlam_llm	No dictionary entry; translated by Melong	
+black-tent	black tent	places	ནག་གུར	monlam_llm	No dictionary entry; translated by Melong	
+campsite	campsite	places	སྒར་ས	monlam_llm	No dictionary entry; translated by Melong	
+chorten	chorten	places	མཆོད་རྟེན	monlam_llm	No dictionary entry; translated by Melong	
+fire-station	fire station	places	མེ་གསོད་ཁང	monlam_llm	No dictionary entry; translated by Melong	
+neighborhood	neighborhood	places	སྡེ་ཁུལ	monlam_llm	No dictionary entry; translated by Melong	
+nomad-tent	nomad tent	places	སྦྲ་གུར	monlam_llm	No dictionary entry; translated by Melong	
+rooftop	rooftop	places	ཐོག་ཁ	monlam_llm	No dictionary entry; translated by Melong	
+tea-house	tea house	places	ཇ་ཁང	monlam_llm	No dictionary entry; translated by Melong	
+theater	theater	places	ཟློས་གར་ཁང	monlam_llm	No dictionary entry; translated by Melong	
+toy-shop	toy shop	places	རྩེད་ཆས་ཚོང་ཁང	monlam_llm	No dictionary entry; translated by Melong	
+train-station	train station	places	མེ་འཁོར་འབབ་ཚིགས	monlam_llm	No dictionary entry; translated by Melong	
+warehouse	warehouse	places	མཛོད་ཁང	monlam_llm	No dictionary entry; translated by Melong	
+colored-pencil	colored pencil	school	ཚོན་སྨྱུག	monlam_llm	No dictionary entry; translated by Melong	
+pencil-case	pencil case	school	སྨྱུ་གུའི་ཁུག་མ	monlam_llm	No dictionary entry; translated by Melong	
+prize	prize	school	བྱ་དགའ	monlam_llm	No dictionary entry; translated by Melong	
+fishing-net	fishing net	sea	ཉ་རྒྱ	monlam_llm	No dictionary entry; translated by Melong	
+jellyfish	jellyfish	sea	ཆུ་སྲིན་མགོ་རིལ	monlam_llm	No dictionary entry; translated by Melong	
+sea-turtle	sea turtle	sea	རྒྱ་མཚོའི་རུས་སྦལ	monlam_llm	No dictionary entry; translated by Melong	
+seahorse	seahorse	sea	རྒྱ་མཚོའི་རྟ་ཕོ	monlam_llm	No dictionary entry; translated by Melong	
+seashell	seashell	sea	མཚོ་སྐོགས	monlam_llm	No dictionary entry; translated by Melong	
+stingray	stingray	sea	ཉ་རྔ་མོང	monlam_llm	No dictionary entry; translated by Melong	
+climbing	climbing	sports	འཛེགས་པ	monlam_llm	No dictionary entry; translated by Melong	
+cycling	cycling	sports	རྐང་འཁོར་གཏོང་བ	monlam_llm	No dictionary entry; translated by Melong	
+goalpost	goalpost	sports	སྒོ་ཁུང	monlam_llm	No dictionary entry; translated by Melong	
+hiking	hiking	sports	རྐང་ཐང་འགྲོ་བ	monlam_llm	No dictionary entry; translated by Melong	
+horse-riding	horse riding	sports	རྟ་ཞོན	monlam_llm	No dictionary entry; translated by Melong	
+jumping	jumping	sports	མཆོང་བ	monlam_llm	No dictionary entry; translated by Melong	
+kung-fu	kung fu	sports	རྩལ་སྦྱོང	monlam_llm	No dictionary entry; translated by Melong	
+racket	racket	sports	རྐང་སྤོལ	monlam_llm	No dictionary entry; translated by Melong	
+swimming	swimming	sports	རྐྱལ་རྒྱག	monlam_llm	No dictionary entry; translated by Melong	
+everest	Everest	tibetan culture	ཇོ་མོ་གླང་མ	monlam_llm	No dictionary entry; translated by Melong	
+himalaya	Himalaya	tibetan culture	གངས་རི	monlam_llm	No dictionary entry; translated by Melong	
+jokhang	Jokhang	tibetan culture	སྤྲེལ་ཕྲུག	monlam_llm	No dictionary entry; translated by Melong	
+mount-kailash	Mount Kailash	tibetan culture	གངས་རིན་པོ་ཆེ	monlam_llm	No dictionary entry; translated by Melong	
+saga-dawa	Saga Dawa	tibetan culture	སྒ་དྭ	monlam_llm	No dictionary entry; translated by Melong	
+tibetan-alphabet	Tibetan alphabet	tibetan culture	ཡི་གེ	monlam_llm	No dictionary entry; translated by Melong	
+tibetan-hat	Tibetan hat	tibetan culture	ཞྭ་མོ	monlam_llm	No dictionary entry; translated by Melong	
+cham-dance	cham dance	tibetan culture	གར་འཆམ	monlam_llm	No dictionary entry; translated by Melong	
+churpi	churpi	tibetan culture	ཆུར་པི	monlam_llm	No dictionary entry; translated by Melong	
+horse-festival	horse festival	tibetan culture	རྟ་རྒྱུག་དུས་ཆེན	monlam_llm	No dictionary entry; translated by Melong	
+incense-burner	incense burner	tibetan culture	སྤོས་ཕོར	monlam_llm	No dictionary entry; translated by Melong	
+juniper-incense	juniper incense	tibetan culture	ཤུག་པའི་བདུག་སྤོས	monlam_llm	No dictionary entry; translated by Melong	
+khata	khata	tibetan culture	བྱིས་པ	monlam_llm	No dictionary entry; translated by Melong	
+mala	mala	tibetan culture	ཕྲུ་གུ	monlam_llm	No dictionary entry; translated by Melong	
+mani-stone	mani stone	tibetan culture	མ་ཎི་རྡོ་འབུམ	monlam_llm	No dictionary entry; translated by Melong	
+mask-dance	mask dance	tibetan culture	འཆམ་གར	monlam_llm	No dictionary entry; translated by Melong	
+offering-bowl	offering bowl	tibetan culture	མཆོད་ཀོང	monlam_llm	No dictionary entry; translated by Melong	
+prayer-beads	prayer beads	tibetan culture	ཕྲེང་བ	monlam_llm	No dictionary entry; translated by Melong	
+prayer-flag	prayer flag	tibetan culture	དར་ལྕོག	monlam_llm	No dictionary entry; translated by Melong	
+sand-mandala	sand mandala	tibetan culture	རྡུལ་ཚོན་དཀྱིལ་འཁོར	monlam_llm	No dictionary entry; translated by Melong	
+thangka	thangka	tibetan culture	ཐང་ཀ	monlam_llm	No dictionary entry; translated by Melong	
+thukpa	thukpa	tibetan culture	ཐུག་པ	monlam_llm	No dictionary entry; translated by Melong	
+wheel-of-dharma	wheel of dharma	tibetan culture	ཆོས་ཀྱི་འཁོར་ལོ	monlam_llm	No dictionary entry; translated by Melong	
+white-scarf	white scarf	tibetan culture	ཁ་བཏགས	monlam_llm	No dictionary entry; translated by Melong	
+yak-butter	yak butter	tibetan culture	མར	monlam_llm	No dictionary entry; translated by Melong	
+may	May	time	ཟླ་བ་ལྔ་པ	monlam_llm	No dictionary entry; translated by Melong	
+axe	axe	tools	སྟ་རེ	monlam_llm	No dictionary entry; translated by Melong	
+plow	plow	tools	རྨོ་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+sewing-kit	sewing kit	tools	འཚེམ་སྤྱད	monlam_llm	No dictionary entry; translated by Melong	
+action-figure	action figure	toys	རྩེད་ཆས་མི་གཟུགས	monlam_llm	No dictionary entry; translated by Melong	
+blocks	blocks	toys	རྩེད་ཆས་གྲུ་བཞི	monlam_llm	No dictionary entry; translated by Melong	
+bubbles	bubbles	toys	ལྦུ་བ	monlam_llm	No dictionary entry; translated by Melong	
+building-blocks	building blocks	toys	རྩིག་རྡོ	monlam_llm	No dictionary entry; translated by Melong	
+cards	cards	toys	ཤོག་བྱང	monlam_llm	No dictionary entry; translated by Melong	
+coloring-book	coloring book	toys	ཚོན་ཁྲ་དེབ་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+hide-and-seek	hide and seek	toys	གབ་རེས་འུར་རེས	monlam_llm	No dictionary entry; translated by Melong	
+hula-hoop	hula hoop	toys	འཁོར་ལོ་འཁོར་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+jigsaw	jigsaw	toys	པར་རིས་སྒྲིག་སྦྱོར	monlam_llm	No dictionary entry; translated by Melong	
+jump-rope	jump rope	toys	ཐག་མཆོང	monlam_llm	No dictionary entry; translated by Melong	
+lego	lego	toys	ལེགྷོ	monlam_llm	No dictionary entry; translated by Melong	
+marbles	marbles	toys	རྡོ་རིལ	monlam_llm	No dictionary entry; translated by Melong	
+paper-plane	paper plane	toys	ཤོག་བྱ	monlam_llm	No dictionary entry; translated by Melong	
+pinwheel	pinwheel	toys	འཁོར་ལོ་བསྐོར་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+play-dough	play dough	toys	རྩེད་འཇོའི་འདམ་བག	monlam_llm	No dictionary entry; translated by Melong	
+sandbox	sandbox	toys	བྱེ་མའི་སྒམ་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+seesaw	seesaw	toys	འཁྱོག་འཁྱོག	monlam_llm	No dictionary entry; translated by Melong	
+snowball	snowball	toys	ཁ་བའི་རིལ་བུ	monlam_llm	No dictionary entry; translated by Melong	
+spinning-top	spinning top	toys	འཁོར་ལོ	monlam_llm	No dictionary entry; translated by Melong	
+stuffed-animal	stuffed animal	toys	རྩེད་ཆས་སྲོག་ཆགས	monlam_llm	No dictionary entry; translated by Melong	
+toy-box	toy box	toys	རྩེད་ཆས་སྒམ	monlam_llm	No dictionary entry; translated by Melong	
+toy-plane	toy plane	toys	གནམ་གྲུ་རྩེད་ཆས	monlam_llm	No dictionary entry; translated by Melong	
+toy-train	toy train	toys	རྩེད་མོའི་མེ་འཁོར	monlam_llm	No dictionary entry; translated by Melong	
+water-gun	water gun	toys	ཆུ་མདའ	monlam_llm	No dictionary entry; translated by Melong	
+yo-yo	yo-yo	toys	འཁོར་ལོ་འཕེན་བྱེད	monlam_llm	No dictionary entry; translated by Melong	
+bell-pepper	bell pepper	vegetables	ཚལ་སྒོག་པ	monlam_llm	No dictionary entry; translated by Melong	
+chili-pepper	chili pepper	vegetables	སྒ་སེར	monlam_llm	No dictionary entry; translated by Melong	
+spring-onion	spring onion	vegetables	ལྕམ་པ	monlam_llm	No dictionary entry; translated by Melong	
+squash	squash	vegetables	པད་ཚལ	monlam_llm	No dictionary entry; translated by Melong	
+auto-rickshaw	auto rickshaw	vehicles	འཇིབ་ཆུང	monlam_llm	No dictionary entry; translated by Melong	
+cement-mixer	cement mixer	vehicles	སི་མེནྟ་འདྲེས་འཁོར	monlam_llm	No dictionary entry; translated by Melong	
+crosswalk	crosswalk	vehicles	རྐང་ལམ	monlam_llm	No dictionary entry; translated by Melong	
+fire-truck	fire truck	vehicles	མེ་གསོད་རླངས་འཁོར	monlam_llm	No dictionary entry; translated by Melong	
+hot-air-balloon	hot air balloon	vehicles	མཁའ་དབྱིངས་འཕུར་གྲུ	monlam_llm	No dictionary entry; translated by Melong	

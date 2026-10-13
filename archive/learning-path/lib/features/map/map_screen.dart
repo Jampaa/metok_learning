@@ -101,10 +101,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       _celebrate++;
     });
     _toast.show('Chest opened! A new sticker is in your Backpack.');
-    _yonten.play(
-      const [YontenPose.crouch, YontenPose.cheerJump, YontenPose.cheerLand],
-      frame: const Duration(milliseconds: 240),
-    );
+    _yonten.celebrate();
   }
 
   void _scrollToActive(MapLayout layout, double viewport) {

@@ -3,7 +3,7 @@ import 'progress.dart';
 /// `users/{uid}` (spec §7).
 class UserProfile {
   const UserProfile({
-    this.displayName = 'Explorer',
+    this.displayName = defaultName,
     this.level = 1,
     this.xp = 0,
     this.streak = const Streak(),
@@ -26,6 +26,12 @@ class UserProfile {
   final List<String> activeDates;
 
   static const keepActiveDates = 14;
+
+  /// Shown until the child's name is set (D76).
+  static const defaultName = 'Explorer';
+
+  /// Whether a name was given after sign-in or "play as a guest" (D76).
+  bool get hasName => displayName != defaultName;
 
   static const xpPerLevel = 100;
   static int levelFor(int xp) => 1 + xp ~/ xpPerLevel;
@@ -72,7 +78,7 @@ class UserProfile {
     return UserProfile(
       displayName: (m['displayName'] as String?)?.trim().isNotEmpty == true
           ? m['displayName'] as String
-          : 'Explorer',
+          : defaultName,
       level: levelFor(xp),
       xp: xp,
       streak: Streak.fromMap(sub('streak')),

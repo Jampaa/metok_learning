@@ -22,6 +22,15 @@ class FakeUploader implements PhotoUploader {
     uploaded.add(photoId);
     return 'https://storage.test/$photoId.jpg';
   }
+
+  bool deleted = false;
+
+  @override
+  Future<void> deleteAll() async {
+    if (!online) throw Exception('offline');
+    deleted = true;
+    uploaded.clear();
+  }
 }
 
 void main() {

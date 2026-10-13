@@ -8,7 +8,7 @@ const maxPhotoSide = 1024;
 /// Returns a JPEG no larger than [maxSide] on its long side. Small enough
 /// for the 2 MB Storage limit and quick to send to `identify_object`.
 /// If the bytes can't be decoded, they're returned unchanged.
-Uint8List shrinkJpeg(Uint8List bytes, {int maxSide = maxPhotoSide, int quality = 82}) {
+Uint8List shrinkJpeg(Uint8List bytes, {int maxSide = maxPhotoSide, int quality = 80}) {
   final decoded = img.decodeImage(bytes);
   if (decoded == null) return bytes;
   final oriented = img.bakeOrientation(decoded);

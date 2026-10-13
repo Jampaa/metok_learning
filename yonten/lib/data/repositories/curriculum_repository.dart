@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -94,16 +95,29 @@ class FirestoreCurriculumRepository implements CurriculumRepository {
 
   @override
   Future<List<Chapter>> chapters() async {
+    final col = _db.collection('curriculum');
+    // Cache first, so a cold start with no connection doesn't wait on the
+    // server; refresh the cache in the background for next time.
     try {
-      final q = await _db.collection('curriculum').get().timeout(_timeout);
+      final cached = await col.get(const GetOptions(source: Source.cache));
+      if (cached.docs.isNotEmpty) {
+        unawaited(col.get().then((_) {}, onError: (_) {}));
+        _source = 'firestore (cache)';
+        return _parse(cached.docs);
+      }
+    } catch (_) {}
+    try {
+      final q = await col.get().timeout(_timeout);
       if (q.docs.isEmpty) throw StateError('curriculum is empty');
       _source = 'firestore';
-      return [
-        for (final d in q.docs) Chapter.fromMap(d.id, d.data()),
-      ]..sort((a, b) => a.order.compareTo(b.order));
+      return _parse(q.docs);
     } catch (_) {
       _source = 'local';
       return _fallback.chapters();
     }
   }
+
+  static List<Chapter> _parse(List<QueryDocumentSnapshot<Map<String, dynamic>>> docs) =>
+      [for (final d in docs) Chapter.fromMap(d.id, d.data())]
+        ..sort((a, b) => a.order.compareTo(b.order));
 }

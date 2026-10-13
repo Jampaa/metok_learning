@@ -6,7 +6,9 @@ import 'package:go_router/go_router.dart';
 
 import '../data/curriculum_providers.dart';
 import '../data/day_providers.dart';
+import '../features/welcome/name_screen.dart';
 import '../services/providers.dart';
+import '../services/sample_words.dart';
 
 import '../theme/layout.dart';
 import '../theme/text.dart';
@@ -45,11 +47,28 @@ class _YontenAppState extends State<YontenApp> {
         child: _Precache(
           child: _BackgroundSync(
             child: BlinkClock(
-              child: PaperGrain(child: AppFrame(child: child!)),
+              child: PaperGrain(child: AppFrame(child: _NameGate(child: child!))),
             ),
           ),
         ),
       ),
+    );
+  }
+}
+
+/// Asks the child's name once, before anything else (D76).
+class _NameGate extends ConsumerWidget {
+  const _NameGate({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final profile = ref.watch(profileProvider).value;
+    if (profile == null || profile.hasName) return child;
+    // Its own navigator, so the text field has an overlay to work in.
+    return Navigator(
+      onGenerateRoute: (_) => MaterialPageRoute<void>(builder: (_) => const NameScreen()),
     );
   }
 }
@@ -121,7 +140,10 @@ class _BackgroundSyncState extends ConsumerState<_BackgroundSync> {
     ref.read(todayProvider.notifier).refresh();
     try {
       final chapters = await ref.read(curriculumProvider.future);
-      await ref.read(scanFlowProvider).sync(lessonsInOrder(chapters));
+      final ordered = lessonsInOrder(chapters);
+      await ref.read(localImportProvider)?.run(ordered);
+      await ref.read(sampleWordsProvider)?.removeOnce();
+      await ref.read(scanFlowProvider).sync(ordered);
     } catch (_) {
       // Try again next time.
     } finally {

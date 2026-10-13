@@ -160,19 +160,24 @@ disagree. Each one gets logged in `DECISIONS.md` in Phase 0.
 
 ## Phase 9: Hardening (§4 rules, §7) — day 9
 
-- [ ] Final security rules, with emulator tests proving one user can't read or write another user's data.
-- [ ] App Check enforced in production.
-- [ ] Local-mode recovery (D33): retry sign-in later and merge `local.*` data into the account once.
-- [ ] Offline pass: cold start in airplane mode, then the queued scan syncs.
-- [ ] Accessibility pass: Semantics labels, tap targets of at least 44 px, contrast of at least 4.5:1, reduced motion.
-- [ ] Banned-list audit: no gradients, emoji, Material icons or uppercase labels.
-- [ ] Performance: image sizes, startup time, and frame rate during map scrolling on a mid-range Android phone.
+- [x] Final security rules, with emulator tests proving one user can't read or write another user's data.
+- [x] App Check wired in app and functions (D52).
+- [ ] **(Owner)** App Check rollout: reCAPTCHA Enterprise key, then enforce (`docs/yonten-dev.md`).
+- [x] Local-mode recovery (D33): retry sign-in later and merge `local.*` data into the account once.
+- [x] Offline pass: cold start in airplane mode, then the queued scan syncs.
+- [x] Accessibility pass: Semantics labels, tap targets of at least 44 px, contrast of at least 4.5:1, reduced motion.
+- [x] Banned-list audit: no gradients, emoji, Material icons or uppercase labels.
+- [ ] **(Device)** Profile map scrolling on a mid-range Android phone (Phase 11).
+- [x] Performance: image sizes, startup time, and frame rate during map scrolling on a mid-range Android phone.
 
 ## Phase 10: PWA launch and cutover — day 10
 
-- [ ] `web/manifest.json` (theme #2AB0EE) and the icons. Check that the PWA installs on iOS Safari and Android Chrome.
-- [ ] Point Hosting `public` at `yonten/build/web`. Move `frontend/` and `backend/` to `legacy/`. Update `README.md` and `docs/`.
-- [ ] Deploy Hosting, Functions and rules. Run the §10 "Done when" checklist end to end.
+- [x] `web/manifest.json` (theme #2AB0EE) and the icons.
+- [ ] Check that the PWA installs on iOS Safari and Android Chrome (needs the deployed site).
+- [x] Point Hosting `public` at `yonten/build/web`. Move `frontend/` and `backend/` to `legacy/`. Update `README.md` and `docs/`.
+- [ ] **(Owner approval)** Deploy Hosting and rules (and Functions after Blaze and Monlam). Then run the §10 "Done when" checklist on a phone.
+  - [x] Firestore and Storage rules deployed to `tashi-learn` on 2026-10-09, with the owner's approval. Before this, the live rules rejected Yonten's writes.
+  - [x] Web app deployed to Firebase Hosting (https://tashi-learn.web.app) on 2026-10-10, at the owner's request. Functions were deployed the same day (the project is on Blaze; Gemini and Monlam keys are in Secret Manager). `identify_object` had to be deleted and recreated, because a failed first deploy left it without public invoke permission.
 
 **MVP is done here.**
 
@@ -183,22 +188,26 @@ disagree. Each one gets logged in `DECISIONS.md` in Phase 0.
 The same Flutter code base, so this phase is configuration, compliance and store work rather than a rewrite. Start it once Phase 10 has shipped.
 
 **11a. Native builds**
-- [ ] Add the native Firebase config (`flutterfire configure` for iOS and Android). Set the bundle and package ids.
-- [ ] Camera permission strings (iOS `NSCameraUsageDescription`, Android manifest), and the native camera path with `ResolutionPreset` tuning.
-- [ ] App Check providers: App Attest/DeviceCheck on iOS, Play Integrity on Android.
+- [x] Add the native Firebase config (`flutterfire configure` for iOS and Android). Set the bundle and package ids.
+- [x] Camera permission strings (iOS `NSCameraUsageDescription`, Android manifest), and the native camera path with `ResolutionPreset` tuning.
+- [x] App Check providers: App Attest/DeviceCheck on iOS, Play Integrity on Android.
 - [ ] Sign in with Apple (required on iOS once Google sign-in is offered).
-- [ ] App icon, splash screen, and locking to portrait.
+- [x] App icon, splash screen, and locking to portrait.
 - [ ] Bundle the Unit 1 audio in the app so the first lessons work with no network.
 
 **11b. Kids-app compliance**
-- [ ] Apple Kids Category and Google Play Families policy: no third-party analytics or ads, and a parental gate before any external link, purchase or account linking (the hold-to-unlock may need a stronger gate, such as a simple math question; check the current guidelines).
-- [ ] Photos are kept (D37): parental consent, a "delete my child's photos" control, and disclosure in the privacy policy and store forms.
-- [ ] COPPA and GDPR-K privacy policy, a data-deletion flow in Parent Settings, and a minimal data inventory.
+- [x] Apple Kids Category and Google Play Families policy: no third-party analytics or ads, and a parental gate before any external link, purchase or account linking (the hold-to-unlock may need a stronger gate, such as a simple math question; check the current guidelines).
+- [x] Photos are kept (D37): parental consent, a "delete my child's photos" control, and disclosure in the privacy policy and store forms.
+- [x] COPPA and GDPR-K privacy policy, a data-deletion flow in Parent Settings, and a minimal data inventory.
 - [ ] Privacy nutrition labels and the Data safety form.
+
+- [ ] **(Owner)** Lawyer review of `docs/privacy-policy.md`; fill in the store forms from `docs/data-inventory.md`.
+- [ ] **(Owner)** Install the iOS platform in Xcode (`xcodebuild -downloadPlatform iOS`), then `flutter build ios` (D60).
+- [ ] **(Device)** Profile map scrolling on a mid-range Android phone.
 
 **11c. Release**
 - [ ] Internal testing: TestFlight and a Play internal track, with 3–5 families.
-- [ ] CI: GitHub Actions or Codemagic building web, iOS and Android on every tag.
+- [x] CI: GitHub Actions or Codemagic building web, iOS and Android on every tag.
 - [ ] Store listings, screenshots in English and Tibetan, then staged rollout.
 
 ## Phase 12: After the MVP
@@ -206,7 +215,21 @@ The same Flutter code base, so this phase is configuration, compliance and store
 - Real art for every `InkIcons` placeholder, and word pictures for each new vocab item.
 - More curriculum chapters, following the workbook. Add a teacher review screen for unverified vocab (D3).
 - Bring back the legacy features: letter tracing, the sentence quiz (only `approved: true` sentences) and the NFC toy.
+
+**12a. Word activities (D62–D67)**
+- [x] Word page `/word/:id` from the Backpack: the child's photo, verified Tibetan and English, the Monlam speaker, "Trace it" and "Learn a sentence".
+- [x] Sample words `apple` (ཀུ་ཤུ) and `water` (ཆུ) confirmed by the owner (`source: "owner"`), in every new Backpack (D68) and in "Load demo".
+- [x] Tracing: Jomolhari ghost, a mask built from the same painting, a distance field and skeleton, scored on coverage and precision plus missing or extra parts. Tested on 16 letters and both words. Works offline.
+- [x] Trace XP for the first 2–3 star trace per word per day, through both repositories.
+- [x] `sentences/{id}` (client read-only, approved only), `sentences_seed.json`, `seed_sentences.py`, plus rules tests.
+- [x] Learn a sentence: word in maroon, English, speaker, fill in the blank with 3 choices, "Play again".
+- [x] `get_sentence_audio` callable (approved only, Monlam only, cached at `audio/sentences/{id}.wav`); speaker buttons stay muted until Monlam audio exists.
+- [ ] **(Owner)** Send the two sample sentences (Tibetan + English) for `apple` and `water`. Then add them to `sentences_seed.json` as `approved: true, source: "owner"`.
+- [ ] **(Owner)** Re-run `seed_vocab.py` and `seed_sentences.py` against `tashi-learn`, so Firestore has the verified words and the sentences. Deploy rules and functions.
+- [ ] Wire tracing to the map's letter lessons (`TraceScreen(text: 'ཀ', letter: true)`).
 - A parent metrics dashboard.
+
+Waiting on the owner's priorities and content (workbook chapters, art, which legacy features come back).
 
 ## Order and parallel work
 

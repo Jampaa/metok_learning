@@ -26,11 +26,15 @@ class ResultCard extends StatefulWidget {
     required this.word,
     required this.photo,
     required this.onPlay,
+    this.onOpen,
   });
 
   final ScanWord word;
   final Uint8List photo;
   final VoidCallback onPlay;
+
+  /// Tapping the card opens the word page to learn it (D77).
+  final VoidCallback? onOpen;
 
   @override
   State<ResultCard> createState() => _ResultCardState();
@@ -86,22 +90,26 @@ class _ResultCardState extends State<ResultCard>
             child: Stack(
               clipBehavior: Clip.none,
               children: [
-                ToySurface(
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 14),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      Transform.scale(
-                        scale: pic,
-                        child: WordPhoto(
-                          bytes: widget.photo,
-                          size: 104,
-                          semanticLabel: 'Your photo of the ${w.english}',
+                GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: widget.onOpen,
+                  child: ToySurface(
+                    padding: const EdgeInsets.fromLTRB(16, 16, 16, 14),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        Transform.scale(
+                          scale: pic,
+                          child: WordPhoto(
+                            bytes: widget.photo,
+                            size: 104,
+                            semanticLabel: 'Your photo of the ${w.english}',
+                          ),
                         ),
-                      ),
-                      const SizedBox(width: 14),
-                      Expanded(child: _words(w)),
-                    ],
+                        const SizedBox(width: 14),
+                        Expanded(child: _words(w)),
+                      ],
+                    ),
                   ),
                 ),
                 Positioned(
@@ -172,6 +180,19 @@ class _ResultCardState extends State<ResultCard>
                   Text('Play audio', style: YText.label(16)),
                 ],
               ),
+            ),
+          ),
+        ],
+        if (widget.onOpen != null) ...[
+          const SizedBox(height: 8),
+          ToyButton(
+            semanticLabel: 'Learn this word',
+            color: YColors.yellow,
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            onPressed: widget.onOpen,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text('Learn this word', style: YText.label(16)),
             ),
           ),
         ],

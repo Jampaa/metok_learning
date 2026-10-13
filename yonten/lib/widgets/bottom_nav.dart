@@ -6,6 +6,7 @@ import '../theme/colors.dart';
 import '../theme/layout.dart';
 import '../theme/motion.dart';
 import '../theme/text.dart';
+import 'ink_icons.dart';
 import 'motion_scope.dart';
 import 'squishable.dart';
 import 'toy_button.dart';
@@ -18,7 +19,7 @@ class NavTab {
   final String icon;
 }
 
-/// Bottom nav (spec §5 "Shell"): Map, Backpack, [Scan], Quests, Me.
+/// Bottom nav: Gallery, Backpack, [Scan], Quests, Me (D73).
 ///
 /// The widget is [YLayout.navHeight] + [YLayout.scanRise] tall. The top
 /// band is transparent and only the Scan circle in it takes taps, so the
@@ -136,8 +137,11 @@ class _TabItemState extends State<_TabItem>
         offset: Offset(0, -YMotion.navHopHeight * math.sin(math.pi * _hop.value)),
         child: child,
       ),
-      child: Image.asset('assets/images/${widget.tab.icon}.webp',
-          width: 32, height: 32, excludeFromSemantics: true),
+      // Tabs without image-pack art use the drawn icon of that name.
+      child: widget.tab.icon == InkGlyph.book.fileName
+          ? const InkIcon(InkGlyph.book, size: 32)
+          : Image.asset('assets/images/${widget.tab.icon}.webp',
+              width: 32, height: 32, excludeFromSemantics: true),
     );
 
     return Semantics(
@@ -167,7 +171,7 @@ class _TabItemState extends State<_TabItem>
               Text(
                 widget.tab.label,
                 style: _labelStyle(
-                    active ? YColors.skyDark : YColors.inactiveLabel),
+                    active ? YColors.skyText : YColors.inactiveLabel),
               ),
             ],
           ),
@@ -186,8 +190,11 @@ class _ScanLabel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // The raised Scan button above already carries the "Scan" label for
+    // screen readers; this is just a bigger touch area.
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
+      excludeFromSemantics: true,
       onTap: onTap,
       child: ExcludeSemantics(
         child: Padding(

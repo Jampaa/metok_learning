@@ -1,12 +1,13 @@
 {
-  "_comment": "Starter vocab. Tibetan comes from the spec; every entry stays verified:false until a fluent speaker confirms it (AGENTS.md, DECISIONS.md D4). Phonetics are left empty on purpose: they must come from a speaker, not be invented.",
+  "_comment": "Starter vocab. Tibetan comes from the spec; an entry stays verified:false until a fluent speaker confirms it (AGENTS.md, DECISIONS.md D4, D36). apple and water were confirmed by the owner (source: owner, D62). Phonetics are left empty on purpose: they must come from a speaker, not be invented.",
   "vocab": [
     {
       "id": "apple",
       "english": "apple",
       "tibetan": "ཀུ་ཤུ",
       "phonetic": "",
-      "verified": false
+      "verified": true,
+      "source": "owner"
     },
     {
       "id": "door",
@@ -20,7 +21,8 @@
       "english": "water",
       "tibetan": "ཆུ",
       "phonetic": "",
-      "verified": false
+      "verified": true,
+      "source": "owner"
     },
     {
       "id": "sun",

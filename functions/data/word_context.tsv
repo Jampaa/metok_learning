@@ -1,0 +1,2001 @@
+id	english	category	context
+cup	cup	kitchen	a small cup for drinking tea
+mug	mug	kitchen	a big cup with a handle
+glass	glass	kitchen	a drinking glass
+plate	plate	kitchen	a flat dish for food
+bowl	bowl	kitchen	a deep round dish for food
+spoon	spoon	kitchen	something in the kitchen
+fork	fork	kitchen	something in the kitchen
+knife	knife	kitchen	something in the kitchen
+chopsticks	chopsticks	kitchen	two thin sticks used for eating
+pot	pot	kitchen	a deep pot for cooking
+pan	pan	kitchen	a flat pan for frying
+kettle	kettle	kitchen	a pot for boiling water
+teapot	teapot	kitchen	something in the kitchen
+lid	lid	kitchen	the cover of a pot or box
+ladle	ladle	kitchen	something in the kitchen
+spatula	spatula	kitchen	something in the kitchen
+whisk	whisk	kitchen	something in the kitchen
+grater	grater	kitchen	something in the kitchen
+peeler	peeler	kitchen	something in the kitchen
+cutting-board	cutting board	kitchen	something in the kitchen
+rolling-pin	rolling pin	kitchen	something in the kitchen
+sieve	sieve	kitchen	something in the kitchen
+strainer	strainer	kitchen	something in the kitchen
+colander	colander	kitchen	something in the kitchen
+tray	tray	kitchen	something in the kitchen
+jar	jar	kitchen	something in the kitchen
+bottle	bottle	kitchen	something in the kitchen
+can	can	kitchen	a metal container for food or drink
+can-opener	can opener	kitchen	something in the kitchen
+bottle-opener	bottle opener	kitchen	something in the kitchen
+jug	jug	kitchen	something in the kitchen
+pitcher	pitcher	kitchen	a jug for pouring water
+thermos	thermos	kitchen	something in the kitchen
+flask	flask	kitchen	a bottle that keeps drinks hot
+stove	stove	kitchen	the cooker used for cooking food
+oven	oven	kitchen	something in the kitchen
+microwave	microwave	kitchen	something in the kitchen
+refrigerator	refrigerator	kitchen	something in the kitchen
+freezer	freezer	kitchen	a very cold box for keeping food frozen
+sink	sink	kitchen	the basin with a tap for washing
+tap	tap	kitchen	the tap where water comes out
+dishwasher	dishwasher	kitchen	something in the kitchen
+toaster	toaster	kitchen	something in the kitchen
+blender	blender	kitchen	something in the kitchen
+mixer	mixer	kitchen	something in the kitchen
+rice-cooker	rice cooker	kitchen	something in the kitchen
+pressure-cooker	pressure cooker	kitchen	something in the kitchen
+kitchen	kitchen	kitchen	something in the kitchen
+table	table	kitchen	furniture with a flat top and legs
+chair	chair	kitchen	something in the kitchen
+apron	apron	kitchen	something in the kitchen
+towel	towel	kitchen	something in the kitchen
+napkin	napkin	kitchen	something in the kitchen
+tablecloth	tablecloth	kitchen	something in the kitchen
+placemat	placemat	kitchen	something in the kitchen
+saucer	saucer	kitchen	something in the kitchen
+teacup	teacup	kitchen	something in the kitchen
+wok	wok	kitchen	something in the kitchen
+steamer	steamer	kitchen	something in the kitchen
+frying-pan	frying pan	kitchen	something in the kitchen
+saucepan	saucepan	kitchen	something in the kitchen
+baking-tray	baking tray	kitchen	something in the kitchen
+measuring-cup	measuring cup	kitchen	something in the kitchen
+scale	scale	kitchen	a machine for weighing things
+timer	timer	kitchen	something in the kitchen
+matches	matches	kitchen	something in the kitchen
+lighter	lighter	kitchen	something in the kitchen
+dish-soap	dish soap	kitchen	something in the kitchen
+sponge	sponge	kitchen	something in the kitchen
+dish-rack	dish rack	kitchen	something in the kitchen
+cupboard	cupboard	kitchen	something in the kitchen
+drawer	drawer	kitchen	a box that slides out of a table or cupboard
+shelf	shelf	kitchen	a flat board on a wall for putting things on
+basket	basket	kitchen	something in the kitchen
+bucket	bucket	kitchen	something in the kitchen
+trash-can	trash can	kitchen	something in the kitchen
+garbage-bag	garbage bag	kitchen	something in the kitchen
+plastic-bag	plastic bag	kitchen	something in the kitchen
+paper-bag	paper bag	kitchen	something in the kitchen
+lunch-box	lunch box	kitchen	something in the kitchen
+water-bottle	water bottle	kitchen	something in the kitchen
+straw	straw	kitchen	something in the kitchen
+mortar	mortar	kitchen	something in the kitchen
+pestle	pestle	kitchen	something in the kitchen
+butter-churn	butter churn	kitchen	something in the kitchen
+salt-shaker	salt shaker	kitchen	something in the kitchen
+pepper-shaker	pepper shaker	kitchen	something in the kitchen
+sugar-bowl	sugar bowl	kitchen	something in the kitchen
+ice-cube	ice cube	kitchen	something in the kitchen
+ice-tray	ice tray	kitchen	something in the kitchen
+funnel	funnel	kitchen	something in the kitchen
+tongs	tongs	kitchen	something in the kitchen
+skewer	skewer	kitchen	something in the kitchen
+spice-rack	spice rack	kitchen	something in the kitchen
+coffee-maker	coffee maker	kitchen	something in the kitchen
+tea-bag	tea bag	kitchen	something in the kitchen
+dishcloth	dishcloth	kitchen	something in the kitchen
+mop	mop	kitchen	something in the kitchen
+broom	broom	kitchen	something in the kitchen
+dustpan	dustpan	kitchen	something in the kitchen
+bread	bread	food	something to eat
+rice	rice	food	something to eat
+noodles	noodles	food	something to eat
+pasta	pasta	food	something to eat
+soup	soup	food	something to eat
+egg	egg	food	something to eat
+cheese	cheese	food	something to eat
+butter	butter	food	something to eat
+yogurt	yogurt	food	something to eat
+milk	milk	food	something to eat
+meat	meat	food	something to eat
+chicken	chicken	food	a farm bird that lays eggs
+beef	beef	food	something to eat
+mutton	mutton	food	something to eat
+pork	pork	food	something to eat
+fish	fish	food	something to eat
+sausage	sausage	food	something to eat
+ham	ham	food	something to eat
+flour	flour	food	something to eat
+sugar	sugar	food	something to eat
+salt	salt	food	something to eat
+pepper	pepper	food	something to eat
+honey	honey	food	something to eat
+jam	jam	food	sweet fruit spread for bread
+oil	oil	food	something to eat
+vinegar	vinegar	food	something to eat
+sauce	sauce	food	something to eat
+ketchup	ketchup	food	something to eat
+chili	chili	food	something to eat
+spice	spice	food	something to eat
+curry	curry	food	something to eat
+dumpling	dumpling	food	something to eat
+momo	momo	food	Tibetan dumplings
+tsampa	tsampa	food	roasted barley flour
+porridge	porridge	food	something to eat
+cereal	cereal	food	something to eat
+pancake	pancake	food	something to eat
+biscuit	biscuit	food	something to eat
+cookie	cookie	food	something to eat
+cake	cake	food	something to eat
+pie	pie	food	something to eat
+candy	candy	food	something to eat
+chocolate	chocolate	food	something to eat
+ice-cream	ice cream	food	something to eat
+popcorn	popcorn	food	something to eat
+chips	chips	food	something to eat
+nuts	nuts	food	something to eat
+peanut	peanut	food	something to eat
+almond	almond	food	something to eat
+walnut	walnut	food	something to eat
+cashew	cashew	food	something to eat
+raisin	raisin	food	something to eat
+sandwich	sandwich	food	something to eat
+pizza	pizza	food	something to eat
+burger	burger	food	something to eat
+salad	salad	food	something to eat
+sushi	sushi	food	something to eat
+tofu	tofu	food	something to eat
+beans	beans	food	something to eat
+lentils	lentils	food	something to eat
+dal	dal	food	something to eat
+chapati	chapati	food	something to eat
+roti	roti	food	something to eat
+tortilla	tortilla	food	something to eat
+toast	toast	food	something to eat
+muffin	muffin	food	something to eat
+doughnut	doughnut	food	something to eat
+cracker	cracker	food	something to eat
+pretzel	pretzel	food	something to eat
+jelly	jelly	food	a soft wobbly sweet food
+pudding	pudding	food	something to eat
+lollipop	lollipop	food	something to eat
+gum	gum	food	something to eat
+sweet	sweet	food	something to eat
+snack	snack	food	something to eat
+breakfast	breakfast	food	something to eat
+lunch	lunch	food	something to eat
+dinner	dinner	food	something to eat
+meal	meal	food	something to eat
+dessert	dessert	food	something to eat
+food	food	food	something to eat
+seed	seed	food	something to eat
+sesame	sesame	food	something to eat
+corn-flakes	corn flakes	food	something to eat
+oats	oats	food	something to eat
+wheat	wheat	food	something to eat
+barley	barley	food	something to eat
+millet	millet	food	something to eat
+maize	maize	food	something to eat
+omelette	omelette	food	something to eat
+fried-rice	fried rice	food	something to eat
+stew	stew	food	something to eat
+broth	broth	food	something to eat
+meatball	meatball	food	something to eat
+kebab	kebab	food	something to eat
+cream	cream	food	something to eat
+dried-cheese	dried cheese	food	something to eat
+buttermilk	buttermilk	food	something to eat
+syrup	syrup	food	something to eat
+mustard	mustard	food	something to eat
+mayonnaise	mayonnaise	food	something to eat
+soy-sauce	soy sauce	food	something to eat
+pickle	pickle	food	something to eat
+olive-oil	olive oil	food	something to eat
+coconut-milk	coconut milk	food	something to eat
+steamed-bun	steamed bun	food	something to eat
+rice-cake	rice cake	food	something to eat
+spring-roll	spring roll	food	something to eat
+fried-egg	fried egg	food	something to eat
+boiled-egg	boiled egg	food	something to eat
+french-fries	french fries	food	something to eat
+mashed-potato	mashed potato	food	something to eat
+hot-dog	hot dog	food	something to eat
+waffle	waffle	food	something to eat
+cupcake	cupcake	food	something to eat
+brownie	brownie	food	something to eat
+marshmallow	marshmallow	food	something to eat
+gingerbread	gingerbread	food	something to eat
+apple	apple	fruits	a fruit
+banana	banana	fruits	a fruit
+orange	orange	fruits	a fruit
+mango	mango	fruits	a fruit
+grape	grape	fruits	a fruit
+strawberry	strawberry	fruits	a fruit
+watermelon	watermelon	fruits	a fruit
+melon	melon	fruits	a fruit
+pineapple	pineapple	fruits	a fruit
+pear	pear	fruits	a fruit
+peach	peach	fruits	a fruit
+plum	plum	fruits	a fruit
+cherry	cherry	fruits	a fruit
+lemon	lemon	fruits	a fruit
+lime	lime	fruits	a fruit
+apricot	apricot	fruits	a fruit
+kiwi	kiwi	fruits	a fruit
+papaya	papaya	fruits	a fruit
+guava	guava	fruits	a fruit
+pomegranate	pomegranate	fruits	a fruit
+coconut	coconut	fruits	a fruit
+fig	fig	fruits	a fruit
+date	date	fruits	the sweet brown fruit of a palm tree
+berry	berry	fruits	a fruit
+blueberry	blueberry	fruits	a fruit
+raspberry	raspberry	fruits	a fruit
+blackberry	blackberry	fruits	a fruit
+lychee	lychee	fruits	a fruit
+grapefruit	grapefruit	fruits	a fruit
+tangerine	tangerine	fruits	a fruit
+avocado	avocado	fruits	the green fruit with a big seed
+jackfruit	jackfruit	fruits	a fruit
+persimmon	persimmon	fruits	a fruit
+passion-fruit	passion fruit	fruits	a fruit
+dragon-fruit	dragon fruit	fruits	a fruit
+cranberry	cranberry	fruits	a fruit
+olive	olive	fruits	a fruit
+quince	quince	fruits	a fruit
+mulberry	mulberry	fruits	a fruit
+gooseberry	gooseberry	fruits	a fruit
+fruit	fruit	fruits	a fruit
+peel	peel	fruits	a fruit
+pit	pit	fruits	a fruit
+potato	potato	vegetables	a vegetable
+tomato	tomato	vegetables	a vegetable
+onion	onion	vegetables	a vegetable
+garlic	garlic	vegetables	a vegetable
+ginger	ginger	vegetables	a vegetable
+carrot	carrot	vegetables	a vegetable
+cabbage	cabbage	vegetables	a vegetable
+cauliflower	cauliflower	vegetables	a vegetable
+broccoli	broccoli	vegetables	a vegetable
+spinach	spinach	vegetables	a vegetable
+lettuce	lettuce	vegetables	a vegetable
+cucumber	cucumber	vegetables	a vegetable
+pumpkin	pumpkin	vegetables	a vegetable
+eggplant	eggplant	vegetables	a vegetable
+pea	pea	vegetables	a vegetable
+bean	bean	vegetables	a vegetable
+corn	corn	vegetables	a vegetable
+radish	radish	vegetables	a vegetable
+turnip	turnip	vegetables	a vegetable
+beetroot	beetroot	vegetables	a vegetable
+chili-pepper	chili pepper	vegetables	a vegetable
+bell-pepper	bell pepper	vegetables	a vegetable
+mushroom	mushroom	vegetables	a vegetable
+celery	celery	vegetables	a vegetable
+leek	leek	vegetables	a vegetable
+spring-onion	spring onion	vegetables	a vegetable
+zucchini	zucchini	vegetables	a vegetable
+okra	okra	vegetables	a vegetable
+sweet-potato	sweet potato	vegetables	a vegetable
+yam	yam	vegetables	a vegetable
+asparagus	asparagus	vegetables	a vegetable
+kale	kale	vegetables	a vegetable
+coriander	coriander	vegetables	a vegetable
+mint	mint	vegetables	a vegetable
+parsley	parsley	vegetables	a vegetable
+basil	basil	vegetables	a vegetable
+bitter-gourd	bitter gourd	vegetables	a vegetable
+bottle-gourd	bottle gourd	vegetables	a vegetable
+squash	squash	vegetables	a vegetable
+artichoke	artichoke	vegetables	a vegetable
+vegetable	vegetable	vegetables	a vegetable
+sprout	sprout	vegetables	a vegetable
+chive	chive	vegetables	a vegetable
+fennel	fennel	vegetables	a vegetable
+water	water	drinks	something to drink
+tea	tea	drinks	something to drink
+butter-tea	butter tea	drinks	something to drink
+milk-tea	milk tea	drinks	something to drink
+coffee	coffee	drinks	something to drink
+juice	juice	drinks	something to drink
+orange-juice	orange juice	drinks	something to drink
+apple-juice	apple juice	drinks	something to drink
+soda	soda	drinks	something to drink
+lemonade	lemonade	drinks	something to drink
+hot-chocolate	hot chocolate	drinks	something to drink
+smoothie	smoothie	drinks	something to drink
+milkshake	milkshake	drinks	something to drink
+coconut-water	coconut water	drinks	something to drink
+mineral-water	mineral water	drinks	something to drink
+ice-water	ice water	drinks	something to drink
+green-tea	green tea	drinks	something to drink
+black-tea	black tea	drinks	something to drink
+herbal-tea	herbal tea	drinks	something to drink
+cocoa	cocoa	drinks	something to drink
+drink	drink	drinks	something to drink
+chang	chang	drinks	Tibetan barley beer
+yak-milk	yak milk	drinks	something to drink
+sweet-tea	sweet tea	drinks	something to drink
+house	house	home	something in a house
+home	home	home	something in a house
+room	room	home	something in a house
+door	door	home	something in a house
+window	window	home	something in a house
+wall	wall	home	something in a house
+floor	floor	home	something in a house
+ceiling	ceiling	home	something in a house
+roof	roof	home	something in a house
+stairs	stairs	home	something in a house
+step	step	home	something in a house
+gate	gate	home	something in a house
+fence	fence	home	something in a house
+key	key	home	something in a house
+lock	lock	home	something in a house
+doorbell	doorbell	home	something in a house
+curtain	curtain	home	something in a house
+carpet	carpet	home	a thick cloth covering the floor
+rug	rug	home	something in a house
+mat	mat	home	a small floor mat
+sofa	sofa	home	something in a house
+couch	couch	home	something in a house
+armchair	armchair	home	something in a house
+stool	stool	home	something in a house
+bench	bench	home	a long seat for several people
+desk	desk	home	something in a house
+table-lamp	table lamp	home	something in a house
+lamp	lamp	home	something in a house
+light	light	home	the light from a lamp
+bulb	bulb	home	something in a house
+switch	switch	home	something in a house
+socket	socket	home	something in a house
+plug	plug	home	something in a house
+fan	fan	home	a machine that blows air to cool you
+heater	heater	home	something in a house
+air-conditioner	air conditioner	home	something in a house
+clock	clock	home	something in a house
+wall-clock	wall clock	home	something in a house
+mirror	mirror	home	something in a house
+picture	picture	home	something in a house
+photo	photo	home	something in a house
+frame	frame	home	something in a house
+painting	painting	home	something in a house
+vase	vase	home	something in a house
+flower-pot	flower pot	home	something in a house
+candle	candle	home	something in a house
+bookshelf	bookshelf	home	something in a house
+cabinet	cabinet	home	a cupboard with doors for storing things
+wardrobe	wardrobe	home	something in a house
+closet	closet	home	something in a house
+chest-of-drawers	chest of drawers	home	something in a house
+box	box	home	something in a house
+cardboard-box	cardboard box	home	something in a house
+hook	hook	home	something in a house
+hanger	hanger	home	something in a house
+coat-rack	coat rack	home	something in a house
+umbrella-stand	umbrella stand	home	something in a house
+umbrella	umbrella	home	something in a house
+door-handle	door handle	home	something in a house
+doormat	doormat	home	something in a house
+letterbox	letterbox	home	something in a house
+mailbox	mailbox	home	something in a house
+balcony	balcony	home	something in a house
+garage	garage	home	something in a house
+attic	attic	home	something in a house
+basement	basement	home	something in a house
+hallway	hallway	home	something in a house
+corridor	corridor	home	something in a house
+living-room	living room	home	something in a house
+bedroom	bedroom	home	something in a house
+bathroom	bathroom	home	something in a house
+porch	porch	home	something in a house
+chimney	chimney	home	something in a house
+fireplace	fireplace	home	something in a house
+radiator	radiator	home	something in a house
+pillar	pillar	home	something in a house
+beam	beam	home	something in a house
+brick	brick	home	something in a house
+stone	stone	home	something in a house
+cement	cement	home	something in a house
+tile	tile	home	something in a house
+paint	paint	home	something in a house
+wallpaper	wallpaper	home	something in a house
+nail	nail	home	a small metal pin hammered into wood
+screw	screw	home	something in a house
+rope	rope	home	something in a house
+string	string	home	something in a house
+thread	thread	home	something in a house
+wire	wire	home	something in a house
+chain	chain	home	something in a house
+ladder	ladder	home	something in a house
+bag	bag	home	something in a house
+suitcase	suitcase	home	something in a house
+backpack	backpack	home	something in a house
+purse	purse	home	something in a house
+wallet	wallet	home	something in a house
+newspaper	newspaper	home	something in a house
+magazine	magazine	home	something in a house
+book	book	home	something in a house
+calendar	calendar	home	something in a house
+telephone	telephone	home	something in a house
+remote-control	remote control	home	the control used to change the TV channel
+television	television	home	something in a house
+radio	radio	home	something in a house
+speaker	speaker	home	something in a house
+battery	battery	home	something in a house
+torch	torch	home	something in a house
+flashlight	flashlight	home	something in a house
+matchbox	matchbox	home	something in a house
+ashtray	ashtray	home	something in a house
+cushion	cushion	home	something in a house
+fly-swatter	fly swatter	home	something in a house
+mosquito-net	mosquito net	home	something in a house
+iron	iron	home	a hot tool for smoothing clothes
+ironing-board	ironing board	home	something in a house
+washing-machine	washing machine	home	something in a house
+clothesline	clothesline	home	something in a house
+laundry-basket	laundry basket	home	something in a house
+vacuum-cleaner	vacuum cleaner	home	something in a house
+dustbin	dustbin	home	something in a house
+recycling-bin	recycling bin	home	something in a house
+plant	plant	home	something in a house
+shrine	shrine	home	something in a house
+altar	altar	home	something in a house
+toilet	toilet	bathroom	something in the bathroom
+toilet-paper	toilet paper	bathroom	something in the bathroom
+toothbrush	toothbrush	bathroom	something in the bathroom
+toothpaste	toothpaste	bathroom	something in the bathroom
+soap	soap	bathroom	something in the bathroom
+shampoo	shampoo	bathroom	something in the bathroom
+conditioner	conditioner	bathroom	something in the bathroom
+bath-towel	bath towel	bathroom	something in the bathroom
+bathtub	bathtub	bathroom	something in the bathroom
+shower	shower	bathroom	something in the bathroom
+comb	comb	bathroom	something in the bathroom
+hairbrush	hairbrush	bathroom	something in the bathroom
+razor	razor	bathroom	something in the bathroom
+shaving-cream	shaving cream	bathroom	something in the bathroom
+nail-clipper	nail clipper	bathroom	something in the bathroom
+tissue	tissue	bathroom	something in the bathroom
+cotton-bud	cotton bud	bathroom	something in the bathroom
+cotton-ball	cotton ball	bathroom	something in the bathroom
+bath-mat	bath mat	bathroom	something in the bathroom
+lotion	lotion	bathroom	something in the bathroom
+perfume	perfume	bathroom	something in the bathroom
+deodorant	deodorant	bathroom	something in the bathroom
+hair-dryer	hair dryer	bathroom	something in the bathroom
+drain	drain	bathroom	something in the bathroom
+plunger	plunger	bathroom	something in the bathroom
+toilet-brush	toilet brush	bathroom	something in the bathroom
+washbasin	washbasin	bathroom	something in the bathroom
+soap-dish	soap dish	bathroom	something in the bathroom
+toothbrush-holder	toothbrush holder	bathroom	something in the bathroom
+mouthwash	mouthwash	bathroom	something in the bathroom
+dental-floss	dental floss	bathroom	something in the bathroom
+diaper	diaper	bathroom	something in the bathroom
+wet-wipes	wet wipes	bathroom	something in the bathroom
+bandage	bandage	bathroom	something in the bathroom
+plaster	plaster	bathroom	something in the bathroom
+medicine	medicine	bathroom	something in the bathroom
+pill	pill	bathroom	something in the bathroom
+thermometer	thermometer	bathroom	something in the bathroom
+first-aid-kit	first aid kit	bathroom	something in the bathroom
+scissors	scissors	bathroom	something in the bathroom
+tweezers	tweezers	bathroom	something in the bathroom
+makeup	makeup	bathroom	something in the bathroom
+lipstick	lipstick	bathroom	something in the bathroom
+bed	bed	bedroom	something in the bedroom
+pillow	pillow	bedroom	something in the bedroom
+blanket	blanket	bedroom	something in the bedroom
+quilt	quilt	bedroom	something in the bedroom
+sheet	sheet	bedroom	something in the bedroom
+bedsheet	bedsheet	bedroom	something in the bedroom
+mattress	mattress	bedroom	something in the bedroom
+pillowcase	pillowcase	bedroom	something in the bedroom
+duvet	duvet	bedroom	something in the bedroom
+alarm-clock	alarm clock	bedroom	something in the bedroom
+night-light	night light	bedroom	something in the bedroom
+bedside-table	bedside table	bedroom	something in the bedroom
+crib	crib	bedroom	something in the bedroom
+cradle	cradle	bedroom	something in the bedroom
+dresser	dresser	bedroom	something in the bedroom
+jewelry-box	jewelry box	bedroom	something in the bedroom
+pajamas	pajamas	bedroom	something in the bedroom
+nightgown	nightgown	bedroom	something in the bedroom
+slippers	slippers	bedroom	something in the bedroom
+teddy-bear	teddy bear	bedroom	something in the bedroom
+doll	doll	bedroom	something in the bedroom
+laundry	laundry	bedroom	something in the bedroom
+sleeping-bag	sleeping bag	bedroom	something in the bedroom
+bunk-bed	bunk bed	bedroom	something in the bedroom
+hammock	hammock	bedroom	something in the bedroom
+shirt	shirt	clothes	something to wear
+t-shirt	t-shirt	clothes	something to wear
+pants	pants	clothes	something to wear
+trousers	trousers	clothes	something to wear
+jeans	jeans	clothes	something to wear
+shorts	shorts	clothes	something to wear
+skirt	skirt	clothes	something to wear
+dress	dress	clothes	something to wear
+coat	coat	clothes	something to wear
+jacket	jacket	clothes	a short coat
+sweater	sweater	clothes	something to wear
+hoodie	hoodie	clothes	something to wear
+vest	vest	clothes	something to wear
+cardigan	cardigan	clothes	something to wear
+scarf	scarf	clothes	something to wear
+hat	hat	clothes	something to wear
+cap	cap	clothes	something to wear
+beanie	beanie	clothes	something to wear
+gloves	gloves	clothes	something to wear
+mittens	mittens	clothes	something to wear
+socks	socks	clothes	something to wear
+shoes	shoes	clothes	something to wear
+boots	boots	clothes	strong shoes that cover the ankle
+sandals	sandals	clothes	something to wear
+sneakers	sneakers	clothes	something to wear
+belt	belt	clothes	something to wear
+tie	tie	clothes	a strip of cloth worn around the neck with a shirt
+button	button	clothes	something to wear
+zipper	zipper	clothes	something to wear
+pocket	pocket	clothes	something to wear
+sleeve	sleeve	clothes	something to wear
+collar	collar	clothes	something to wear
+uniform	uniform	clothes	something to wear
+raincoat	raincoat	clothes	something to wear
+swimsuit	swimsuit	clothes	something to wear
+underwear	underwear	clothes	something to wear
+bra	bra	clothes	underwear worn by women
+stockings	stockings	clothes	something to wear
+tights	tights	clothes	something to wear
+robe	robe	clothes	something to wear
+chuba	chuba	clothes	the traditional Tibetan robe
+kimono	kimono	clothes	something to wear
+sari	sari	clothes	something to wear
+kurta	kurta	clothes	something to wear
+shawl	shawl	clothes	something to wear
+poncho	poncho	clothes	something to wear
+overalls	overalls	clothes	something to wear
+suit	suit	clothes	something to wear
+blouse	blouse	clothes	something to wear
+tank-top	tank top	clothes	something to wear
+leggings	leggings	clothes	something to wear
+earmuffs	earmuffs	clothes	something to wear
+headband	headband	clothes	something to wear
+hairband	hairband	clothes	something to wear
+hair-clip	hair clip	clothes	something to wear
+ribbon	ribbon	clothes	something to wear
+bow	bow	clothes	a ribbon tied in loops
+bracelet	bracelet	clothes	something to wear
+necklace	necklace	clothes	something to wear
+earring	earring	clothes	something to wear
+ring	ring	clothes	a small round band worn on a finger
+watch	watch	clothes	a small clock worn on the wrist
+glasses	glasses	clothes	something to wear
+sunglasses	sunglasses	clothes	something to wear
+mask	mask	clothes	something to wear
+helmet	helmet	clothes	something to wear
+crown	crown	clothes	something to wear
+wig	wig	clothes	something to wear
+handbag	handbag	clothes	something to wear
+school-bag	school bag	clothes	something to wear
+shoelace	shoelace	clothes	something to wear
+sole	sole	clothes	something to wear
+heel	heel	clothes	something to wear
+clothes	clothes	clothes	something to wear
+fabric	fabric	clothes	something to wear
+cloth	cloth	clothes	something to wear
+wool	wool	clothes	something to wear
+cotton	cotton	clothes	something to wear
+silk	silk	clothes	something to wear
+leather	leather	clothes	something to wear
+fur	fur	clothes	something to wear
+felt	felt	clothes	something to wear
+denim	denim	clothes	something to wear
+needle	needle	clothes	something to wear
+thimble	thimble	clothes	something to wear
+sewing-machine	sewing machine	clothes	something to wear
+knitting-needle	knitting needle	clothes	something to wear
+yarn	yarn	clothes	something to wear
+embroidery	embroidery	clothes	something to wear
+patch	patch	clothes	something to wear
+hem	hem	clothes	something to wear
+lining	lining	clothes	something to wear
+hood	hood	clothes	the part of a coat that covers the head
+head	head	body	a part of the body
+hair	hair	body	a part of the body
+face	face	body	a part of the body
+forehead	forehead	body	a part of the body
+eye	eye	body	a part of the body
+eyebrow	eyebrow	body	a part of the body
+eyelash	eyelash	body	a part of the body
+ear	ear	body	a part of the body
+nose	nose	body	a part of the body
+mouth	mouth	body	a part of the body
+lip	lip	body	a part of the body
+tooth	tooth	body	a part of the body
+teeth	teeth	body	a part of the body
+tongue	tongue	body	a part of the body
+cheek	cheek	body	a part of the body
+chin	chin	body	a part of the body
+jaw	jaw	body	a part of the body
+neck	neck	body	a part of the body
+throat	throat	body	a part of the body
+shoulder	shoulder	body	a part of the body
+arm	arm	body	a part of the body
+elbow	elbow	body	a part of the body
+wrist	wrist	body	a part of the body
+hand	hand	body	a part of the body
+palm	palm	body	the inside of the hand
+finger	finger	body	a part of the body
+thumb	thumb	body	a part of the body
+chest	chest	body	the front of the body between neck and belly
+stomach	stomach	body	a part of the body
+belly	belly	body	a part of the body
+belly-button	belly button	body	a part of the body
+back	back	body	the back of the body
+waist	waist	body	a part of the body
+hip	hip	body	a part of the body
+leg	leg	body	a part of the body
+knee	knee	body	a part of the body
+ankle	ankle	body	a part of the body
+foot	foot	body	a part of the body
+feet	feet	body	a part of the body
+toe	toe	body	a part of the body
+skin	skin	body	a part of the body
+bone	bone	body	a part of the body
+blood	blood	body	a part of the body
+heart	heart	body	a part of the body
+brain	brain	body	a part of the body
+lung	lung	body	a part of the body
+liver	liver	body	a part of the body
+kidney	kidney	body	a part of the body
+muscle	muscle	body	a part of the body
+vein	vein	body	a part of the body
+beard	beard	body	a part of the body
+mustache	mustache	body	a part of the body
+freckle	freckle	body	a part of the body
+dimple	dimple	body	a part of the body
+body	body	body	a part of the body
+sweat	sweat	body	a part of the body
+tear	tear	body	a part of the body
+breath	breath	body	a part of the body
+voice	voice	body	a part of the body
+smile	smile	body	a part of the body
+fist	fist	body	a part of the body
+lap	lap	body	a part of the body
+thigh	thigh	body	a part of the body
+calf	calf	body	a part of the body
+shin	shin	body	a part of the body
+spine	spine	body	a part of the body
+rib	rib	body	a part of the body
+skull	skull	body	a part of the body
+skeleton	skeleton	body	a part of the body
+joint	joint	body	a part of the body
+armpit	armpit	body	a part of the body
+navel	navel	body	a part of the body
+pupil	pupil	body	the black centre of the eye
+eyelid	eyelid	body	a part of the body
+nostril	nostril	body	a part of the body
+wrinkle	wrinkle	body	a part of the body
+scar	scar	body	a part of the body
+wound	wound	body	a part of the body
+bruise	bruise	body	a part of the body
+pimple	pimple	body	a part of the body
+temple	temple	body	a part of the body
+ponytail	ponytail	body	a part of the body
+braid	braid	body	a part of the body
+toy	toy	toys	a toy or game
+ball	ball	toys	a toy or game
+football	football	toys	the game played by kicking a ball
+basketball	basketball	toys	the game played by throwing a ball through a hoop
+balloon	balloon	toys	a toy or game
+kite	kite	toys	a toy that flies in the wind on a string
+puzzle	puzzle	toys	a toy or game
+blocks	blocks	toys	wooden toy blocks for building
+building-blocks	building blocks	toys	a toy or game
+lego	lego	toys	a toy or game
+toy-car	toy car	toys	a toy or game
+toy-train	toy train	toys	a toy or game
+toy-plane	toy plane	toys	a toy or game
+robot	robot	toys	a toy or game
+yo-yo	yo-yo	toys	a toy or game
+top	top	toys	a spinning top toy
+spinning-top	spinning top	toys	a toy or game
+marbles	marbles	toys	a toy or game
+jump-rope	jump rope	toys	a toy or game
+skipping-rope	skipping rope	toys	a toy or game
+swing	swing	toys	a playground swing
+slide	slide	toys	a playground slide
+seesaw	seesaw	toys	a toy or game
+sandbox	sandbox	toys	a toy or game
+bubbles	bubbles	toys	a toy or game
+crayon	crayon	toys	a toy or game
+coloring-book	coloring book	toys	a toy or game
+play-dough	play dough	toys	a toy or game
+clay	clay	toys	a toy or game
+dice	dice	toys	a toy or game
+cards	cards	toys	playing cards
+board-game	board game	toys	a toy or game
+chess	chess	toys	a toy or game
+chessboard	chessboard	toys	a toy or game
+drum	drum	toys	a toy or game
+whistle	whistle	toys	a toy or game
+rattle	rattle	toys	a toy or game
+rocking-horse	rocking horse	toys	a toy or game
+tricycle	tricycle	toys	a toy or game
+scooter	scooter	toys	a toy or game
+skateboard	skateboard	toys	a toy or game
+roller-skates	roller skates	toys	a toy or game
+frisbee	frisbee	toys	a toy or game
+hula-hoop	hula hoop	toys	a toy or game
+water-gun	water gun	toys	a toy or game
+toy-gun	toy gun	toys	a toy or game
+puppet	puppet	toys	a toy or game
+sticker	sticker	toys	a toy or game
+stuffed-animal	stuffed animal	toys	a toy or game
+dollhouse	dollhouse	toys	a toy or game
+tea-set	tea set	toys	a toy or game
+toy-box	toy box	toys	a toy or game
+kaleidoscope	kaleidoscope	toys	a toy or game
+magnet	magnet	toys	a toy or game
+slinky	slinky	toys	a toy or game
+pinwheel	pinwheel	toys	a toy or game
+trampoline	trampoline	toys	a toy or game
+action-figure	action figure	toys	a toy or game
+race-car	race car	toys	a toy or game
+game	game	toys	a toy or game
+playground	playground	toys	a toy or game
+hide-and-seek	hide and seek	toys	a toy or game
+tag	tag	toys	a toy or game
+hopscotch	hopscotch	toys	a toy or game
+sand	sand	toys	a toy or game
+sandcastle	sandcastle	toys	a toy or game
+snowman	snowman	toys	a toy or game
+snowball	snowball	toys	a toy or game
+paper-plane	paper plane	toys	a toy or game
+origami	origami	toys	a toy or game
+jigsaw	jigsaw	toys	a toy or game
+school	school	school	something at school
+classroom	classroom	school	something at school
+teacher	teacher	school	something at school
+student	student	school	something at school
+blackboard	blackboard	school	something at school
+whiteboard	whiteboard	school	something at school
+chalk	chalk	school	something at school
+marker	marker	school	something at school
+pen	pen	school	a tool for writing with ink
+pencil	pencil	school	something at school
+eraser	eraser	school	something at school
+sharpener	sharpener	school	something at school
+ruler	ruler	school	a straight stick for measuring and drawing lines
+notebook	notebook	school	something at school
+exercise-book	exercise book	school	something at school
+textbook	textbook	school	something at school
+dictionary	dictionary	school	something at school
+paper	paper	school	something at school
+page	page	school	something at school
+pencil-case	pencil case	school	something at school
+colored-pencil	colored pencil	school	something at school
+paintbrush	paintbrush	school	something at school
+glue	glue	school	something at school
+tape	tape	school	something at school
+stapler	stapler	school	something at school
+paper-clip	paper clip	school	something at school
+pin	pin	school	something at school
+folder	folder	school	something at school
+file	file	school	a folder for keeping papers
+envelope	envelope	school	something at school
+stamp	stamp	school	a postage stamp for a letter
+map	map	school	a picture showing places
+globe	globe	school	something at school
+calculator	calculator	school	something at school
+compass	compass	school	a tool that shows north
+protractor	protractor	school	something at school
+alphabet	alphabet	school	something at school
+letter	letter	school	a written message sent to someone
+word	word	school	something at school
+sentence	sentence	school	something at school
+story	story	school	something at school
+picture-book	picture book	school	something at school
+library	library	school	something at school
+homework	homework	school	something at school
+test	test	school	something at school
+exam	exam	school	something at school
+lesson	lesson	school	something at school
+class	class	school	something at school
+bell	bell	school	something at school
+ink	ink	school	something at school
+inkpot	inkpot	school	something at school
+slate	slate	school	something at school
+chart	chart	school	something at school
+poster	poster	school	something at school
+board	board	school	a flat piece of wood
+duster	duster	school	a cloth for wiping a blackboard
+timetable	timetable	school	something at school
+report-card	report card	school	something at school
+certificate	certificate	school	something at school
+prize	prize	school	something at school
+medal	medal	school	something at school
+trophy	trophy	school	something at school
+computer	computer	school	something at school
+tablet	tablet	school	something at school
+printer	printer	school	something at school
+projector	projector	school	something at school
+microscope	microscope	school	something at school
+magnifying-glass	magnifying glass	school	something at school
+telescope	telescope	school	something at school
+laboratory	laboratory	school	something at school
+science	science	school	something at school
+math	math	school	something at school
+art	art	school	something at school
+music	music	school	something at school
+reading	reading	school	something at school
+writing	writing	school	something at school
+drawing	drawing	school	something at school
+counting	counting	school	something at school
+principal	principal	school	something at school
+friend	friend	school	something at school
+garden	garden	garden	something in the garden or outdoors
+flower	flower	garden	something in the garden or outdoors
+rose	rose	garden	something in the garden or outdoors
+tulip	tulip	garden	something in the garden or outdoors
+sunflower	sunflower	garden	something in the garden or outdoors
+lily	lily	garden	something in the garden or outdoors
+daisy	daisy	garden	something in the garden or outdoors
+lotus	lotus	garden	something in the garden or outdoors
+jasmine	jasmine	garden	something in the garden or outdoors
+marigold	marigold	garden	something in the garden or outdoors
+orchid	orchid	garden	something in the garden or outdoors
+lavender	lavender	garden	something in the garden or outdoors
+poppy	poppy	garden	something in the garden or outdoors
+dandelion	dandelion	garden	something in the garden or outdoors
+grass	grass	garden	something in the garden or outdoors
+lawn	lawn	garden	something in the garden or outdoors
+tree	tree	garden	something in the garden or outdoors
+bush	bush	garden	something in the garden or outdoors
+shrub	shrub	garden	something in the garden or outdoors
+hedge	hedge	garden	something in the garden or outdoors
+leaf	leaf	garden	something in the garden or outdoors
+leaves	leaves	garden	something in the garden or outdoors
+branch	branch	garden	something in the garden or outdoors
+twig	twig	garden	something in the garden or outdoors
+trunk	trunk	garden	the long nose of an elephant
+root	root	garden	something in the garden or outdoors
+stem	stem	garden	something in the garden or outdoors
+petal	petal	garden	something in the garden or outdoors
+bud	bud	garden	something in the garden or outdoors
+fruit-tree	fruit tree	garden	something in the garden or outdoors
+apple-tree	apple tree	garden	something in the garden or outdoors
+pine-tree	pine tree	garden	something in the garden or outdoors
+oak	oak	garden	something in the garden or outdoors
+willow	willow	garden	something in the garden or outdoors
+bamboo	bamboo	garden	something in the garden or outdoors
+cactus	cactus	garden	something in the garden or outdoors
+fern	fern	garden	something in the garden or outdoors
+moss	moss	garden	something in the garden or outdoors
+vine	vine	garden	something in the garden or outdoors
+ivy	ivy	garden	something in the garden or outdoors
+weed	weed	garden	something in the garden or outdoors
+soil	soil	garden	something in the garden or outdoors
+mud	mud	garden	something in the garden or outdoors
+dirt	dirt	garden	something in the garden or outdoors
+compost	compost	garden	something in the garden or outdoors
+fertilizer	fertilizer	garden	something in the garden or outdoors
+watering-can	watering can	garden	something in the garden or outdoors
+hose	hose	garden	something in the garden or outdoors
+sprinkler	sprinkler	garden	something in the garden or outdoors
+shovel	shovel	garden	something in the garden or outdoors
+spade	spade	garden	something in the garden or outdoors
+rake	rake	garden	something in the garden or outdoors
+hoe	hoe	garden	something in the garden or outdoors
+trowel	trowel	garden	something in the garden or outdoors
+wheelbarrow	wheelbarrow	garden	something in the garden or outdoors
+pruning-shears	pruning shears	garden	something in the garden or outdoors
+lawn-mower	lawn mower	garden	something in the garden or outdoors
+scarecrow	scarecrow	garden	something in the garden or outdoors
+greenhouse	greenhouse	garden	something in the garden or outdoors
+path	path	garden	something in the garden or outdoors
+pond	pond	garden	something in the garden or outdoors
+fountain	fountain	garden	something in the garden or outdoors
+birdhouse	birdhouse	garden	something in the garden or outdoors
+bird-bath	bird bath	garden	something in the garden or outdoors
+nest	nest	garden	something in the garden or outdoors
+beehive	beehive	garden	something in the garden or outdoors
+garden-hose	garden hose	garden	something in the garden or outdoors
+flower-bed	flower bed	garden	something in the garden or outdoors
+vegetable-garden	vegetable garden	garden	something in the garden or outdoors
+orchard	orchard	garden	something in the garden or outdoors
+field	field	garden	something in the garden or outdoors
+farm	farm	garden	something in the garden or outdoors
+crop	crop	garden	something in the garden or outdoors
+harvest	harvest	garden	something in the garden or outdoors
+hay	hay	garden	something in the garden or outdoors
+log	log	garden	something in the garden or outdoors
+stump	stump	garden	something in the garden or outdoors
+pine-cone	pine cone	garden	something in the garden or outdoors
+acorn	acorn	garden	something in the garden or outdoors
+thorn	thorn	garden	something in the garden or outdoors
+blossom	blossom	garden	something in the garden or outdoors
+pebble	pebble	garden	something in the garden or outdoors
+rock	rock	garden	something in the garden or outdoors
+juniper	juniper	garden	something in the garden or outdoors
+rhododendron	rhododendron	garden	something in the garden or outdoors
+poplar	poplar	garden	something in the garden or outdoors
+apricot-tree	apricot tree	garden	something in the garden or outdoors
+walnut-tree	walnut tree	garden	something in the garden or outdoors
+dog	dog	animals	an animal
+puppy	puppy	animals	an animal
+cat	cat	animals	an animal
+kitten	kitten	animals	an animal
+cow	cow	animals	an animal
+bull	bull	animals	an animal
+ox	ox	animals	an animal
+yak	yak	animals	an animal
+dri	dri	animals	a female yak
+horse	horse	animals	an animal
+pony	pony	animals	an animal
+donkey	donkey	animals	an animal
+mule	mule	animals	an animal
+sheep	sheep	animals	an animal
+lamb	lamb	animals	an animal
+goat	goat	animals	an animal
+pig	pig	animals	an animal
+piglet	piglet	animals	an animal
+rabbit	rabbit	animals	an animal
+mouse	mouse	animals	the small animal with a long tail
+rat	rat	animals	an animal
+hamster	hamster	animals	an animal
+guinea-pig	guinea pig	animals	an animal
+squirrel	squirrel	animals	an animal
+deer	deer	animals	an animal
+elk	elk	animals	an animal
+moose	moose	animals	an animal
+camel	camel	animals	an animal
+llama	llama	animals	an animal
+elephant	elephant	animals	an animal
+lion	lion	animals	an animal
+tiger	tiger	animals	an animal
+leopard	leopard	animals	an animal
+snow-leopard	snow leopard	animals	an animal
+cheetah	cheetah	animals	an animal
+bear	bear	animals	an animal
+panda	panda	animals	an animal
+red-panda	red panda	animals	an animal
+polar-bear	polar bear	animals	an animal
+wolf	wolf	animals	an animal
+fox	fox	animals	an animal
+monkey	monkey	animals	an animal
+gorilla	gorilla	animals	an animal
+chimpanzee	chimpanzee	animals	an animal
+zebra	zebra	animals	an animal
+giraffe	giraffe	animals	an animal
+hippo	hippo	animals	an animal
+rhino	rhino	animals	an animal
+kangaroo	kangaroo	animals	an animal
+koala	koala	animals	an animal
+sloth	sloth	animals	an animal
+otter	otter	animals	an animal
+beaver	beaver	animals	an animal
+raccoon	raccoon	animals	an animal
+skunk	skunk	animals	an animal
+hedgehog	hedgehog	animals	an animal
+porcupine	porcupine	animals	an animal
+bat	bat	animals	the stick used to hit a ball in games
+mole	mole	animals	the small animal that digs underground
+badger	badger	animals	an animal
+wild-ass	wild ass	animals	an animal
+kiang	kiang	animals	an animal
+antelope	antelope	animals	an animal
+tibetan-antelope	Tibetan antelope	animals	an animal
+gazelle	gazelle	animals	an animal
+buffalo	buffalo	animals	an animal
+bison	bison	animals	an animal
+wild-yak	wild yak	animals	an animal
+marmot	marmot	animals	an animal
+pika	pika	animals	an animal
+musk-deer	musk deer	animals	an animal
+blue-sheep	blue sheep	animals	an animal
+ibex	ibex	animals	an animal
+mountain-goat	mountain goat	animals	an animal
+hyena	hyena	animals	an animal
+jackal	jackal	animals	an animal
+crocodile	crocodile	animals	an animal
+alligator	alligator	animals	an animal
+snake	snake	animals	an animal
+lizard	lizard	animals	an animal
+turtle	turtle	animals	an animal
+tortoise	tortoise	animals	an animal
+frog	frog	animals	an animal
+toad	toad	animals	an animal
+chameleon	chameleon	animals	an animal
+gecko	gecko	animals	an animal
+dinosaur	dinosaur	animals	an animal
+dragon	dragon	animals	an animal
+unicorn	unicorn	animals	an animal
+animal	animal	animals	an animal
+pet	pet	animals	an animal
+tail	tail	animals	an animal
+paw	paw	animals	an animal
+claw	claw	animals	an animal
+horn	horn	animals	the hard pointed part on an animal's head
+hoof	hoof	animals	an animal
+mane	mane	animals	an animal
+whisker	whisker	animals	an animal
+wing	wing	animals	an animal
+feather	feather	animals	an animal
+beak	beak	animals	an animal
+tusk	tusk	animals	an animal
+shell	shell	animals	an animal
+fin	fin	animals	an animal
+den	den	animals	an animal
+cave	cave	animals	an animal
+burrow	burrow	animals	an animal
+stable	stable	animals	an animal
+barn	barn	animals	an animal
+cowshed	cowshed	animals	an animal
+kennel	kennel	animals	an animal
+cage	cage	animals	an animal
+zoo	zoo	animals	an animal
+herd	herd	animals	an animal
+flock	flock	animals	an animal
+saddle	saddle	animals	an animal
+bridle	bridle	animals	an animal
+leash	leash	animals	an animal
+bird	bird	birds	a bird
+hen	hen	birds	a bird
+rooster	rooster	birds	a bird
+chick	chick	birds	a bird
+duck	duck	birds	a bird
+duckling	duckling	birds	a bird
+goose	goose	birds	a bird
+swan	swan	birds	a bird
+turkey	turkey	birds	a bird
+pigeon	pigeon	birds	a bird
+dove	dove	birds	a bird
+crow	crow	birds	a bird
+raven	raven	birds	a bird
+sparrow	sparrow	birds	a bird
+parrot	parrot	birds	a bird
+owl	owl	birds	a bird
+eagle	eagle	birds	a bird
+hawk	hawk	birds	a bird
+falcon	falcon	birds	a bird
+vulture	vulture	birds	a bird
+crane	crane	birds	the tall bird with long legs
+black-necked-crane	black-necked crane	birds	a bird
+stork	stork	birds	a bird
+heron	heron	birds	a bird
+flamingo	flamingo	birds	a bird
+peacock	peacock	birds	a bird
+ostrich	ostrich	birds	a bird
+penguin	penguin	birds	a bird
+seagull	seagull	birds	a bird
+kingfisher	kingfisher	birds	a bird
+woodpecker	woodpecker	birds	a bird
+hummingbird	hummingbird	birds	a bird
+robin	robin	birds	a bird
+magpie	magpie	birds	a bird
+cuckoo	cuckoo	birds	a bird
+swallow	swallow	birds	a bird
+nightingale	nightingale	birds	a bird
+canary	canary	birds	a bird
+pheasant	pheasant	birds	a bird
+quail	quail	birds	a bird
+bar-headed-goose	bar-headed goose	birds	a bird
+hoopoe	hoopoe	birds	a bird
+lammergeier	lammergeier	birds	a bird
+insect	insect	insects	an insect or small creature
+bug	bug	insects	an insect or small creature
+ant	ant	insects	an insect or small creature
+bee	bee	insects	an insect or small creature
+honeybee	honeybee	insects	an insect or small creature
+wasp	wasp	insects	an insect or small creature
+butterfly	butterfly	insects	an insect or small creature
+moth	moth	insects	an insect or small creature
+caterpillar	caterpillar	insects	an insect or small creature
+fly	fly	insects	the small flying insect
+mosquito	mosquito	insects	an insect or small creature
+beetle	beetle	insects	an insect or small creature
+ladybug	ladybug	insects	an insect or small creature
+grasshopper	grasshopper	insects	an insect or small creature
+cricket	cricket	insects	the bat-and-ball game (not the insect)
+dragonfly	dragonfly	insects	an insect or small creature
+firefly	firefly	insects	an insect or small creature
+cockroach	cockroach	insects	an insect or small creature
+spider	spider	insects	an insect or small creature
+spider-web	spider web	insects	an insect or small creature
+scorpion	scorpion	insects	an insect or small creature
+centipede	centipede	insects	an insect or small creature
+worm	worm	insects	an insect or small creature
+earthworm	earthworm	insects	an insect or small creature
+snail	snail	insects	an insect or small creature
+slug	slug	insects	an insect or small creature
+flea	flea	insects	an insect or small creature
+louse	louse	insects	an insect or small creature
+termite	termite	insects	an insect or small creature
+tick	tick	insects	an insect or small creature
+cocoon	cocoon	insects	an insect or small creature
+goldfish	goldfish	sea	something from the sea or water
+shark	shark	sea	something from the sea or water
+whale	whale	sea	something from the sea or water
+dolphin	dolphin	sea	something from the sea or water
+octopus	octopus	sea	something from the sea or water
+squid	squid	sea	something from the sea or water
+jellyfish	jellyfish	sea	something from the sea or water
+starfish	starfish	sea	something from the sea or water
+crab	crab	sea	something from the sea or water
+lobster	lobster	sea	something from the sea or water
+shrimp	shrimp	sea	something from the sea or water
+prawn	prawn	sea	something from the sea or water
+oyster	oyster	sea	something from the sea or water
+clam	clam	sea	something from the sea or water
+mussel	mussel	sea	something from the sea or water
+seal	seal	sea	the sea animal with flippers
+sea-lion	sea lion	sea	something from the sea or water
+walrus	walrus	sea	something from the sea or water
+sea-turtle	sea turtle	sea	something from the sea or water
+seahorse	seahorse	sea	something from the sea or water
+coral	coral	sea	something from the sea or water
+seaweed	seaweed	sea	something from the sea or water
+salmon	salmon	sea	something from the sea or water
+tuna	tuna	sea	something from the sea or water
+eel	eel	sea	something from the sea or water
+stingray	stingray	sea	something from the sea or water
+seashell	seashell	sea	something from the sea or water
+pearl	pearl	sea	something from the sea or water
+aquarium	aquarium	sea	something from the sea or water
+fishing-net	fishing net	sea	something from the sea or water
+fishing-rod	fishing rod	sea	something from the sea or water
+boat	boat	sea	something from the sea or water
+beach	beach	sea	something from the sea or water
+wave	wave	sea	something from the sea or water
+ocean	ocean	sea	something from the sea or water
+sea	sea	sea	something from the sea or water
+river	river	sea	something from the sea or water
+car	car	vehicles	a vehicle or something on the road
+bus	bus	vehicles	a vehicle or something on the road
+truck	truck	vehicles	a vehicle or something on the road
+van	van	vehicles	a vehicle or something on the road
+taxi	taxi	vehicles	a vehicle or something on the road
+jeep	jeep	vehicles	a vehicle or something on the road
+motorcycle	motorcycle	vehicles	a vehicle or something on the road
+bicycle	bicycle	vehicles	a vehicle or something on the road
+train	train	vehicles	a vehicle or something on the road
+tram	tram	vehicles	a vehicle or something on the road
+metro	metro	vehicles	a vehicle or something on the road
+airplane	airplane	vehicles	a vehicle or something on the road
+helicopter	helicopter	vehicles	a vehicle or something on the road
+rocket	rocket	vehicles	a vehicle or something on the road
+spaceship	spaceship	vehicles	a vehicle or something on the road
+ship	ship	vehicles	a vehicle or something on the road
+ferry	ferry	vehicles	a vehicle or something on the road
+canoe	canoe	vehicles	a vehicle or something on the road
+kayak	kayak	vehicles	a vehicle or something on the road
+raft	raft	vehicles	a vehicle or something on the road
+submarine	submarine	vehicles	a vehicle or something on the road
+sailboat	sailboat	vehicles	a vehicle or something on the road
+yacht	yacht	vehicles	a vehicle or something on the road
+ambulance	ambulance	vehicles	a vehicle or something on the road
+fire-engine	fire engine	vehicles	a vehicle or something on the road
+fire-truck	fire truck	vehicles	a vehicle or something on the road
+police-car	police car	vehicles	a vehicle or something on the road
+tractor	tractor	vehicles	a vehicle or something on the road
+bulldozer	bulldozer	vehicles	a vehicle or something on the road
+excavator	excavator	vehicles	a vehicle or something on the road
+dump-truck	dump truck	vehicles	a vehicle or something on the road
+cement-mixer	cement mixer	vehicles	a vehicle or something on the road
+school-bus	school bus	vehicles	a vehicle or something on the road
+tank	tank	vehicles	a vehicle or something on the road
+cart	cart	vehicles	a vehicle or something on the road
+wagon	wagon	vehicles	a vehicle or something on the road
+carriage	carriage	vehicles	a vehicle or something on the road
+horse-cart	horse cart	vehicles	a vehicle or something on the road
+sled	sled	vehicles	a vehicle or something on the road
+wheel	wheel	vehicles	a vehicle or something on the road
+tire	tire	vehicles	a vehicle or something on the road
+engine	engine	vehicles	a vehicle or something on the road
+seat	seat	vehicles	a vehicle or something on the road
+seat-belt	seat belt	vehicles	a vehicle or something on the road
+steering-wheel	steering wheel	vehicles	a vehicle or something on the road
+brake	brake	vehicles	a vehicle or something on the road
+headlight	headlight	vehicles	a vehicle or something on the road
+windshield	windshield	vehicles	a vehicle or something on the road
+wiper	wiper	vehicles	a vehicle or something on the road
+license-plate	license plate	vehicles	a vehicle or something on the road
+road	road	vehicles	a vehicle or something on the road
+street	street	vehicles	a vehicle or something on the road
+highway	highway	vehicles	a vehicle or something on the road
+bridge	bridge	vehicles	a vehicle or something on the road
+tunnel	tunnel	vehicles	a vehicle or something on the road
+traffic-light	traffic light	vehicles	a vehicle or something on the road
+crosswalk	crosswalk	vehicles	a vehicle or something on the road
+zebra-crossing	zebra crossing	vehicles	a vehicle or something on the road
+bus-stop	bus stop	vehicles	a vehicle or something on the road
+station	station	vehicles	a vehicle or something on the road
+airport	airport	vehicles	a vehicle or something on the road
+port	port	vehicles	a vehicle or something on the road
+harbor	harbor	vehicles	a vehicle or something on the road
+parking-lot	parking lot	vehicles	a vehicle or something on the road
+gas-station	gas station	vehicles	a vehicle or something on the road
+fuel	fuel	vehicles	a vehicle or something on the road
+ticket	ticket	vehicles	a vehicle or something on the road
+driver	driver	vehicles	a vehicle or something on the road
+pilot	pilot	vehicles	a vehicle or something on the road
+passenger	passenger	vehicles	a vehicle or something on the road
+signpost	signpost	vehicles	a vehicle or something on the road
+rickshaw	rickshaw	vehicles	a vehicle or something on the road
+auto-rickshaw	auto rickshaw	vehicles	a vehicle or something on the road
+cable-car	cable car	vehicles	a vehicle or something on the road
+hot-air-balloon	hot air balloon	vehicles	a vehicle or something on the road
+glider	glider	vehicles	a vehicle or something on the road
+parachute	parachute	vehicles	a vehicle or something on the road
+sun	sun	nature	something in nature or the weather
+moon	moon	nature	something in nature or the weather
+star	star	nature	a star in the night sky
+sky	sky	nature	something in nature or the weather
+cloud	cloud	nature	something in nature or the weather
+rain	rain	nature	something in nature or the weather
+snow	snow	nature	something in nature or the weather
+wind	wind	nature	something in nature or the weather
+storm	storm	nature	something in nature or the weather
+thunder	thunder	nature	something in nature or the weather
+lightning	lightning	nature	something in nature or the weather
+rainbow	rainbow	nature	something in nature or the weather
+fog	fog	nature	something in nature or the weather
+mist	mist	nature	something in nature or the weather
+hail	hail	nature	something in nature or the weather
+ice	ice	nature	something in nature or the weather
+frost	frost	nature	something in nature or the weather
+dew	dew	nature	something in nature or the weather
+weather	weather	nature	something in nature or the weather
+mountain	mountain	nature	something in nature or the weather
+hill	hill	nature	something in nature or the weather
+valley	valley	nature	something in nature or the weather
+stream	stream	nature	something in nature or the weather
+lake	lake	nature	something in nature or the weather
+waterfall	waterfall	nature	something in nature or the weather
+glacier	glacier	nature	something in nature or the weather
+snow-mountain	snow mountain	nature	something in nature or the weather
+island	island	nature	something in nature or the weather
+desert	desert	nature	something in nature or the weather
+forest	forest	nature	something in nature or the weather
+jungle	jungle	nature	something in nature or the weather
+grassland	grassland	nature	something in nature or the weather
+meadow	meadow	nature	something in nature or the weather
+plain	plain	nature	something in nature or the weather
+plateau	plateau	nature	something in nature or the weather
+volcano	volcano	nature	something in nature or the weather
+earth	earth	nature	something in nature or the weather
+world	world	nature	something in nature or the weather
+land	land	nature	something in nature or the weather
+dust	dust	nature	something in nature or the weather
+fire	fire	nature	something in nature or the weather
+smoke	smoke	nature	something in nature or the weather
+flame	flame	nature	something in nature or the weather
+ash	ash	nature	something in nature or the weather
+air	air	nature	something in nature or the weather
+shadow	shadow	nature	something in nature or the weather
+darkness	darkness	nature	something in nature or the weather
+day	day	nature	something in nature or the weather
+night	night	nature	something in nature or the weather
+morning	morning	nature	something in nature or the weather
+evening	evening	nature	something in nature or the weather
+afternoon	afternoon	nature	something in nature or the weather
+sunrise	sunrise	nature	something in nature or the weather
+sunset	sunset	nature	something in nature or the weather
+spring	spring	nature	the season after winter
+summer	summer	nature	something in nature or the weather
+autumn	autumn	nature	something in nature or the weather
+winter	winter	nature	something in nature or the weather
+season	season	nature	something in nature or the weather
+cold	cold	nature	something in nature or the weather
+heat	heat	nature	something in nature or the weather
+tide	tide	nature	something in nature or the weather
+shore	shore	nature	something in nature or the weather
+bank	bank	nature	the place where people keep money
+cliff	cliff	nature	something in nature or the weather
+peak	peak	nature	something in nature or the weather
+slope	slope	nature	something in nature or the weather
+pass	pass	nature	something in nature or the weather
+hot-spring	hot spring	nature	something in nature or the weather
+wood	wood	nature	something in nature or the weather
+firewood	firewood	nature	something in nature or the weather
+coal	coal	nature	something in nature or the weather
+gold	gold	nature	something in nature or the weather
+silver	silver	nature	something in nature or the weather
+copper	copper	nature	something in nature or the weather
+crystal	crystal	nature	something in nature or the weather
+gem	gem	nature	something in nature or the weather
+diamond	diamond	nature	something in nature or the weather
+turquoise	turquoise	nature	something in nature or the weather
+planet	planet	nature	something in nature or the weather
+comet	comet	nature	something in nature or the weather
+galaxy	galaxy	nature	something in nature or the weather
+universe	universe	nature	something in nature or the weather
+space	space	nature	something in nature or the weather
+horizon	horizon	nature	something in nature or the weather
+nature	nature	nature	something in nature or the weather
+environment	environment	nature	something in nature or the weather
+hospital	hospital	places	a place
+clinic	clinic	places	a place
+pharmacy	pharmacy	places	a place
+shop	shop	places	a place
+store	store	places	a place
+market	market	places	a place
+supermarket	supermarket	places	a place
+bakery	bakery	places	a place
+restaurant	restaurant	places	a place
+cafe	cafe	places	a place
+tea-house	tea house	places	a place
+hotel	hotel	places	a place
+post-office	post office	places	a place
+police-station	police station	places	a place
+fire-station	fire station	places	a place
+museum	museum	places	a place
+park	park	places	a place
+factory	factory	places	a place
+office	office	places	a place
+church	church	places	a place
+monastery	monastery	places	a place
+nunnery	nunnery	places	a place
+stupa	stupa	places	a place
+chorten	chorten	places	a place
+mosque	mosque	places	a place
+palace	palace	places	a place
+castle	castle	places	a place
+tower	tower	places	a place
+village	village	places	a place
+town	town	places	a place
+city	city	places	a place
+country	country	places	a place
+square	square	places	a place
+stadium	stadium	places	a place
+gym	gym	places	a place
+swimming-pool	swimming pool	places	a place
+cinema	cinema	places	a place
+theater	theater	places	a place
+bus-station	bus station	places	a place
+train-station	train station	places	a place
+campsite	campsite	places	a place
+tent	tent	places	a place
+hut	hut	places	a place
+cottage	cottage	places	a place
+apartment	apartment	places	a place
+building	building	places	a place
+skyscraper	skyscraper	places	a place
+prison	prison	places	a place
+court	court	places	a place
+university	university	places	a place
+college	college	places	a place
+kindergarten	kindergarten	places	a place
+nursery	nursery	places	a place
+workshop	workshop	places	a place
+warehouse	warehouse	places	a place
+mill	mill	places	a place
+well	well	places	a place
+statue	statue	places	a place
+monument	monument	places	a place
+cemetery	cemetery	places	a place
+nomad-tent	nomad tent	places	a place
+black-tent	black tent	places	a place
+courtyard	courtyard	places	a place
+rooftop	rooftop	places	a place
+public-toilet	public toilet	places	a place
+toy-shop	toy shop	places	a place
+bookshop	bookshop	places	a place
+butcher	butcher	places	a place
+barber	barber	places	a place
+salon	salon	places	a place
+dentist	dentist	places	a place
+crossing	crossing	places	a place
+neighborhood	neighborhood	places	a place
+person	person	people	people or family
+people	people	people	people or family
+man	man	people	people or family
+woman	woman	people	people or family
+boy	boy	people	people or family
+girl	girl	people	people or family
+child	child	people	people or family
+children	children	people	people or family
+baby	baby	people	people or family
+family	family	people	people or family
+mother	mother	people	people or family
+father	father	people	people or family
+parent	parent	people	people or family
+brother	brother	people	people or family
+sister	sister	people	people or family
+grandmother	grandmother	people	people or family
+grandfather	grandfather	people	people or family
+uncle	uncle	people	people or family
+aunt	aunt	people	people or family
+cousin	cousin	people	people or family
+son	son	people	people or family
+daughter	daughter	people	people or family
+husband	husband	people	people or family
+wife	wife	people	people or family
+neighbor	neighbor	people	people or family
+guest	guest	people	people or family
+classmate	classmate	people	people or family
+king	king	people	people or family
+queen	queen	people	people or family
+prince	prince	people	people or family
+princess	princess	people	people or family
+monk	monk	people	people or family
+nun	nun	people	people or family
+lama	lama	people	people or family
+visitor	visitor	people	people or family
+stranger	stranger	people	people or family
+adult	adult	people	a grown-up person
+teenager	teenager	people	people or family
+twin	twin	people	people or family
+name	name	people	people or family
+birthday	birthday	people	people or family
+wedding	wedding	people	people or family
+party	party	people	people or family
+festival	festival	people	people or family
+holiday	holiday	people	people or family
+losar	Losar	people	people or family
+celebration	celebration	people	people or family
+gift	gift	people	people or family
+present	present	people	a gift
+card	card	people	people or family
+song	song	people	people or family
+dance	dance	people	people or family
+joke	joke	people	people or family
+prayer	prayer	people	people or family
+blessing	blessing	people	people or family
+doctor	doctor	jobs	a job or what people do for work
+nurse	nurse	jobs	a job or what people do for work
+farmer	farmer	jobs	a job or what people do for work
+nomad	nomad	jobs	a job or what people do for work
+herder	herder	jobs	a job or what people do for work
+shepherd	shepherd	jobs	a job or what people do for work
+cook	cook	jobs	a job or what people do for work
+chef	chef	jobs	a job or what people do for work
+baker	baker	jobs	a job or what people do for work
+police-officer	police officer	jobs	a job or what people do for work
+firefighter	firefighter	jobs	a job or what people do for work
+soldier	soldier	jobs	a job or what people do for work
+sailor	sailor	jobs	a job or what people do for work
+fisherman	fisherman	jobs	a job or what people do for work
+carpenter	carpenter	jobs	a job or what people do for work
+builder	builder	jobs	a job or what people do for work
+plumber	plumber	jobs	a job or what people do for work
+electrician	electrician	jobs	a job or what people do for work
+mechanic	mechanic	jobs	a job or what people do for work
+painter	painter	jobs	a job or what people do for work
+artist	artist	jobs	a job or what people do for work
+singer	singer	jobs	a job or what people do for work
+dancer	dancer	jobs	a job or what people do for work
+musician	musician	jobs	a job or what people do for work
+actor	actor	jobs	a person who acts in films or plays
+writer	writer	jobs	a job or what people do for work
+poet	poet	jobs	a job or what people do for work
+journalist	journalist	jobs	a job or what people do for work
+photographer	photographer	jobs	a job or what people do for work
+scientist	scientist	jobs	a job or what people do for work
+engineer	engineer	jobs	a job or what people do for work
+astronaut	astronaut	jobs	a job or what people do for work
+lawyer	lawyer	jobs	a job or what people do for work
+judge	judge	jobs	a job or what people do for work
+banker	banker	jobs	a job or what people do for work
+shopkeeper	shopkeeper	jobs	a job or what people do for work
+seller	seller	jobs	a job or what people do for work
+waiter	waiter	jobs	a job or what people do for work
+cleaner	cleaner	jobs	a job or what people do for work
+gardener	gardener	jobs	a job or what people do for work
+postman	postman	jobs	a job or what people do for work
+tailor	tailor	jobs	a job or what people do for work
+hairdresser	hairdresser	jobs	a job or what people do for work
+vet	vet	jobs	a job or what people do for work
+pharmacist	pharmacist	jobs	a job or what people do for work
+librarian	librarian	jobs	a job or what people do for work
+secretary	secretary	jobs	a job or what people do for work
+manager	manager	jobs	a job or what people do for work
+worker	worker	jobs	a job or what people do for work
+boss	boss	jobs	a job or what people do for work
+president	president	jobs	a job or what people do for work
+leader	leader	jobs	a job or what people do for work
+translator	translator	jobs	a job or what people do for work
+guide	guide	jobs	a job or what people do for work
+thangka-painter	thangka painter	jobs	a job or what people do for work
+potter	potter	jobs	a job or what people do for work
+blacksmith	blacksmith	jobs	a job or what people do for work
+weaver	weaver	jobs	a job or what people do for work
+carpet-weaver	carpet weaver	jobs	a job or what people do for work
+hammer	hammer	tools	a tool
+screwdriver	screwdriver	tools	a tool
+wrench	wrench	tools	a tool
+pliers	pliers	tools	a tool
+saw	saw	tools	a tool
+drill	drill	tools	a tool
+axe	axe	tools	a tool
+hatchet	hatchet	tools	a tool
+chisel	chisel	tools	a tool
+sandpaper	sandpaper	tools	a tool
+tape-measure	tape measure	tools	a tool
+level	level	tools	a tool
+toolbox	toolbox	tools	a tool
+pickaxe	pickaxe	tools	a tool
+crowbar	crowbar	tools	a tool
+bolt	bolt	tools	a metal pin with a screw thread
+nut	nut	tools	a tool
+washer	washer	tools	a tool
+roller	roller	tools	a tool
+brush	brush	tools	a tool
+blade	blade	tools	the sharp cutting edge of a knife
+safety-pin	safety pin	tools	a tool
+sewing-kit	sewing kit	tools	a tool
+extension-cord	extension cord	tools	a tool
+padlock	padlock	tools	a tool
+hinge	hinge	tools	a tool
+handle	handle	tools	a tool
+sickle	sickle	tools	a tool
+scythe	scythe	tools	a tool
+plow	plow	tools	a tool
+pitchfork	pitchfork	tools	a tool
+anvil	anvil	tools	a tool
+pump	pump	tools	a tool
+phone	phone	electronics	an electronic thing
+mobile-phone	mobile phone	electronics	an electronic thing
+smartphone	smartphone	electronics	an electronic thing
+laptop	laptop	electronics	an electronic thing
+keyboard	keyboard	electronics	the keys you type on with a computer
+screen	screen	electronics	the screen of a phone or computer
+monitor	monitor	electronics	an electronic thing
+camera	camera	electronics	an electronic thing
+video-camera	video camera	electronics	an electronic thing
+headphones	headphones	electronics	an electronic thing
+earphones	earphones	electronics	an electronic thing
+microphone	microphone	electronics	an electronic thing
+charger	charger	electronics	an electronic thing
+cable	cable	electronics	an electronic thing
+power-bank	power bank	electronics	an electronic thing
+light-bulb	light bulb	electronics	an electronic thing
+smartwatch	smartwatch	electronics	an electronic thing
+game-console	game console	electronics	an electronic thing
+video-game	video game	electronics	an electronic thing
+drone	drone	electronics	an electronic thing
+usb-stick	USB stick	electronics	an electronic thing
+memory-card	memory card	electronics	an electronic thing
+solar-panel	solar panel	electronics	an electronic thing
+generator	generator	electronics	an electronic thing
+antenna	antenna	electronics	an electronic thing
+satellite-dish	satellite dish	electronics	an electronic thing
+internet	internet	electronics	an electronic thing
+email	email	electronics	an electronic thing
+message	message	electronics	an electronic thing
+video	video	electronics	an electronic thing
+damaru	damaru	music	music or a musical instrument
+guitar	guitar	music	music or a musical instrument
+piano	piano	music	music or a musical instrument
+violin	violin	music	music or a musical instrument
+flute	flute	music	music or a musical instrument
+trumpet	trumpet	music	music or a musical instrument
+long-horn	long horn	music	music or a musical instrument
+dungchen	dungchen	music	music or a musical instrument
+cymbals	cymbals	music	music or a musical instrument
+singing-bowl	singing bowl	music	music or a musical instrument
+harmonica	harmonica	music	music or a musical instrument
+xylophone	xylophone	music	music or a musical instrument
+tambourine	tambourine	music	music or a musical instrument
+triangle	triangle	music	music or a musical instrument
+harp	harp	music	music or a musical instrument
+accordion	accordion	music	music or a musical instrument
+saxophone	saxophone	music	music or a musical instrument
+clarinet	clarinet	music	music or a musical instrument
+lute	lute	music	music or a musical instrument
+dranyen	dranyen	music	music or a musical instrument
+conch	conch	music	music or a musical instrument
+conch-shell	conch shell	music	music or a musical instrument
+concert	concert	music	music or a musical instrument
+band	band	music	a group of musicians
+choir	choir	music	music or a musical instrument
+note	note	music	music or a musical instrument
+rhythm	rhythm	music	music or a musical instrument
+melody	melody	music	music or a musical instrument
+volleyball	volleyball	sports	the game where a ball is hit over a net
+tennis	tennis	sports	a sport or something used in sport
+badminton	badminton	sports	a sport or something used in sport
+table-tennis	table tennis	sports	a sport or something used in sport
+baseball	baseball	sports	the game played with a bat and ball
+hockey	hockey	sports	a sport or something used in sport
+golf	golf	sports	a sport or something used in sport
+running	running	sports	a sport or something used in sport
+race	race	sports	a sport or something used in sport
+swimming	swimming	sports	a sport or something used in sport
+cycling	cycling	sports	a sport or something used in sport
+skiing	skiing	sports	a sport or something used in sport
+skating	skating	sports	a sport or something used in sport
+wrestling	wrestling	sports	a sport or something used in sport
+boxing	boxing	sports	a sport or something used in sport
+archery	archery	sports	a sport or something used in sport
+arrow	arrow	sports	a sport or something used in sport
+horse-riding	horse riding	sports	a sport or something used in sport
+horse-race	horse race	sports	a sport or something used in sport
+climbing	climbing	sports	a sport or something used in sport
+hiking	hiking	sports	a sport or something used in sport
+yoga	yoga	sports	a sport or something used in sport
+gymnastics	gymnastics	sports	a sport or something used in sport
+karate	karate	sports	a sport or something used in sport
+judo	judo	sports	a sport or something used in sport
+kung-fu	kung fu	sports	a sport or something used in sport
+jumping	jumping	sports	a sport or something used in sport
+high-jump	high jump	sports	a sport or something used in sport
+long-jump	long jump	sports	a sport or something used in sport
+racket	racket	sports	a sport or something used in sport
+net	net	sports	a sport or something used in sport
+goal	goal	sports	a sport or something used in sport
+goalpost	goalpost	sports	a sport or something used in sport
+team	team	sports	a sport or something used in sport
+player	player	sports	a sport or something used in sport
+coach	coach	sports	a sport or something used in sport
+referee	referee	sports	a sport or something used in sport
+score	score	sports	a sport or something used in sport
+win	win	sports	a sport or something used in sport
+match	match	sports	a small stick that makes fire
+track	track	sports	a sport or something used in sport
+shuttlecock	shuttlecock	sports	a sport or something used in sport
+jersey	jersey	sports	a sport or something used in sport
+red	red	colors	a colour
+blue	blue	colors	a colour
+green	green	colors	a colour
+yellow	yellow	colors	a colour
+purple	purple	colors	a colour
+pink	pink	colors	a colour
+brown	brown	colors	a colour
+black	black	colors	a colour
+white	white	colors	a colour
+gray	gray	colors	a colour
+maroon	maroon	colors	a colour
+violet	violet	colors	a colour
+beige	beige	colors	a colour
+dark-blue	dark blue	colors	a colour
+light-blue	light blue	colors	a colour
+dark-green	dark green	colors	a colour
+light-green	light green	colors	a colour
+sky-blue	sky blue	colors	a colour
+navy	navy	colors	a colour
+color	color	colors	a colour
+circle	circle	shapes	a shape
+rectangle	rectangle	shapes	a shape
+oval	oval	shapes	a shape
+cube	cube	shapes	a shape
+sphere	sphere	shapes	a shape
+cone	cone	shapes	a shape
+cylinder	cylinder	shapes	a shape
+pyramid	pyramid	shapes	a shape
+line	line	shapes	a shape
+dot	dot	shapes	a shape
+curve	curve	shapes	a shape
+spiral	spiral	shapes	a shape
+cross	cross	shapes	a shape like a plus sign (+)
+shape	shape	shapes	a shape
+round	round	shapes	a shape
+flat	flat	shapes	a shape
+corner	corner	shapes	a shape
+edge	edge	shapes	a shape
+side	side	shapes	a shape
+point	point	shapes	a shape
+half	half	shapes	a shape
+whole	whole	shapes	a shape
+pattern	pattern	shapes	a shape
+stripe	stripe	shapes	a shape
+number	number	numbers	a number or amount
+zero	zero	numbers	a number or amount
+one	one	numbers	a number or amount
+two	two	numbers	a number or amount
+three	three	numbers	a number or amount
+four	four	numbers	a number or amount
+five	five	numbers	a number or amount
+six	six	numbers	a number or amount
+seven	seven	numbers	a number or amount
+eight	eight	numbers	a number or amount
+nine	nine	numbers	a number or amount
+ten	ten	numbers	a number or amount
+eleven	eleven	numbers	a number or amount
+twelve	twelve	numbers	a number or amount
+thirteen	thirteen	numbers	a number or amount
+fourteen	fourteen	numbers	a number or amount
+fifteen	fifteen	numbers	a number or amount
+sixteen	sixteen	numbers	a number or amount
+seventeen	seventeen	numbers	a number or amount
+eighteen	eighteen	numbers	a number or amount
+nineteen	nineteen	numbers	a number or amount
+twenty	twenty	numbers	a number or amount
+thirty	thirty	numbers	a number or amount
+forty	forty	numbers	a number or amount
+fifty	fifty	numbers	a number or amount
+sixty	sixty	numbers	a number or amount
+seventy	seventy	numbers	a number or amount
+eighty	eighty	numbers	a number or amount
+ninety	ninety	numbers	a number or amount
+hundred	hundred	numbers	a number or amount
+thousand	thousand	numbers	a number or amount
+first	first	numbers	a number or amount
+second	second	numbers	one sixtieth of a minute
+third	third	numbers	a number or amount
+last	last	numbers	coming at the end
+many	many	numbers	a number or amount
+few	few	numbers	a number or amount
+more	more	numbers	a number or amount
+less	less	numbers	a number or amount
+all	all	numbers	a number or amount
+some	some	numbers	a number or amount
+none	none	numbers	a number or amount
+both	both	numbers	a number or amount
+pair	pair	numbers	a number or amount
+dozen	dozen	numbers	a number or amount
+count	count	numbers	a number or amount
+time	time	time	time, days or months
+noon	noon	time	time, days or months
+midnight	midnight	time	time, days or months
+today	today	time	time, days or months
+tomorrow	tomorrow	time	time, days or months
+yesterday	yesterday	time	time, days or months
+week	week	time	time, days or months
+weekend	weekend	time	time, days or months
+month	month	time	time, days or months
+year	year	time	time, days or months
+hour	hour	time	time, days or months
+minute	minute	time	time, days or months
+moment	moment	time	time, days or months
+now	now	time	time, days or months
+later	later	time	time, days or months
+early	early	time	time, days or months
+late	late	time	time, days or months
+always	always	time	time, days or months
+never	never	time	time, days or months
+sometimes	sometimes	time	time, days or months
+often	often	time	time, days or months
+monday	Monday	time	time, days or months
+tuesday	Tuesday	time	time, days or months
+wednesday	Wednesday	time	time, days or months
+thursday	Thursday	time	time, days or months
+friday	Friday	time	time, days or months
+saturday	Saturday	time	time, days or months
+sunday	Sunday	time	time, days or months
+january	January	time	time, days or months
+february	February	time	time, days or months
+march	March	time	the third month of the year
+april	April	time	time, days or months
+may	May	time	the fifth month of the year
+june	June	time	time, days or months
+july	July	time	time, days or months
+august	August	time	the eighth month of the year
+september	September	time	time, days or months
+october	October	time	time, days or months
+november	November	time	time, days or months
+december	December	time	time, days or months
+age	age	time	time, days or months
+past	past	time	time, days or months
+future	future	time	time, days or months
+before	before	time	time, days or months
+after	after	time	time, days or months
+soon	soon	time	time, days or months
+prayer-flag	prayer flag	tibetan culture	something from Tibetan culture
+prayer-wheel	prayer wheel	tibetan culture	something from Tibetan culture
+butter-lamp	butter lamp	tibetan culture	something from Tibetan culture
+thangka	thangka	tibetan culture	something from Tibetan culture
+mala	mala	tibetan culture	a string of prayer beads
+prayer-beads	prayer beads	tibetan culture	something from Tibetan culture
+khata	khata	tibetan culture	the white scarf offered as a greeting
+white-scarf	white scarf	tibetan culture	something from Tibetan culture
+buddha	Buddha	tibetan culture	something from Tibetan culture
+offering-bowl	offering bowl	tibetan culture	something from Tibetan culture
+incense	incense	tibetan culture	something from Tibetan culture
+incense-burner	incense burner	tibetan culture	something from Tibetan culture
+juniper-incense	juniper incense	tibetan culture	something from Tibetan culture
+mani-stone	mani stone	tibetan culture	something from Tibetan culture
+lungta	lungta	tibetan culture	something from Tibetan culture
+vajra	vajra	tibetan culture	something from Tibetan culture
+pangden	pangden	tibetan culture	something from Tibetan culture
+tibetan-hat	Tibetan hat	tibetan culture	something from Tibetan culture
+thukpa	thukpa	tibetan culture	Tibetan noodle soup
+yak-butter	yak butter	tibetan culture	something from Tibetan culture
+churpi	churpi	tibetan culture	hard dried cheese
+scripture	scripture	tibetan culture	something from Tibetan culture
+pecha	pecha	tibetan culture	a traditional Tibetan book of loose pages
+tibetan-script	Tibetan script	tibetan culture	something from Tibetan culture
+tibetan-alphabet	Tibetan alphabet	tibetan culture	something from Tibetan culture
+mandala	mandala	tibetan culture	something from Tibetan culture
+sand-mandala	sand mandala	tibetan culture	something from Tibetan culture
+mask-dance	mask dance	tibetan culture	something from Tibetan culture
+cham-dance	cham dance	tibetan culture	something from Tibetan culture
+saga-dawa	Saga Dawa	tibetan culture	something from Tibetan culture
+horse-festival	horse festival	tibetan culture	something from Tibetan culture
+potala	Potala	tibetan culture	something from Tibetan culture
+jokhang	Jokhang	tibetan culture	something from Tibetan culture
+lhasa	Lhasa	tibetan culture	something from Tibetan culture
+mount-kailash	Mount Kailash	tibetan culture	something from Tibetan culture
+himalaya	Himalaya	tibetan culture	something from Tibetan culture
+everest	Everest	tibetan culture	something from Tibetan culture
+snow-lion	snow lion	tibetan culture	something from Tibetan culture
+endless-knot	endless knot	tibetan culture	something from Tibetan culture
+wheel-of-dharma	wheel of dharma	tibetan culture	something from Tibetan culture
+dharma	dharma	tibetan culture	something from Tibetan culture
+eat	eat	actions	an action (something you do)
+sleep	sleep	actions	an action (something you do)
+wake-up	wake up	actions	an action (something you do)
+walk	walk	actions	an action (something you do)
+run	run	actions	an action (something you do)
+jump	jump	actions	an action (something you do)
+sit	sit	actions	an action (something you do)
+stand	stand	actions	an action (something you do)
+lie-down	lie down	actions	an action (something you do)
+play	play	actions	an action (something you do)
+read	read	actions	an action (something you do)
+write	write	actions	an action (something you do)
+draw	draw	actions	an action (something you do)
+sing	sing	actions	an action (something you do)
+swim	swim	actions	an action (something you do)
+climb	climb	actions	an action (something you do)
+ride	ride	actions	an action (something you do)
+drive	drive	actions	an action (something you do)
+wash	wash	actions	an action (something you do)
+clean	clean	actions	an action (something you do)
+sweep	sweep	actions	an action (something you do)
+open	open	actions	an action (something you do)
+close	close	actions	an action (something you do)
+push	push	actions	an action (something you do)
+pull	pull	actions	an action (something you do)
+throw	throw	actions	an action (something you do)
+catch	catch	actions	an action (something you do)
+kick	kick	actions	an action (something you do)
+hit	hit	actions	an action (something you do)
+carry	carry	actions	an action (something you do)
+lift	lift	actions	an action (something you do)
+drop	drop	actions	an action (something you do)
+pick-up	pick up	actions	an action (something you do)
+put	put	actions	an action (something you do)
+give	give	actions	an action (something you do)
+take	take	actions	an action (something you do)
+bring	bring	actions	an action (something you do)
+buy	buy	actions	an action (something you do)
+sell	sell	actions	an action (something you do)
+pay	pay	actions	an action (something you do)
+cut	cut	actions	an action (something you do)
+fold	fold	actions	an action (something you do)
+build	build	actions	an action (something you do)
+make	make	actions	an action (something you do)
+fix	fix	actions	an action (something you do)
+break	break	actions	an action (something you do)
+cry	cry	actions	an action (something you do)
+laugh	laugh	actions	an action (something you do)
+talk	talk	actions	an action (something you do)
+speak	speak	actions	an action (something you do)
+say	say	actions	an action (something you do)
+tell	tell	actions	an action (something you do)
+ask	ask	actions	an action (something you do)
+answer	answer	actions	an action (something you do)
+listen	listen	actions	an action (something you do)
+hear	hear	actions	an action (something you do)
+see	see	actions	an action (something you do)
+look	look	actions	an action (something you do)
+smell	smell	actions	an action (something you do)
+taste	taste	actions	an action (something you do)
+touch	touch	actions	an action (something you do)
+feel	feel	actions	an action (something you do)
+think	think	actions	an action (something you do)
+know	know	actions	an action (something you do)
+learn	learn	actions	an action (something you do)
+teach	teach	actions	an action (something you do)
+study	study	actions	an action (something you do)
+help	help	actions	an action (something you do)
+share	share	actions	an action (something you do)
+wait	wait	actions	an action (something you do)
+come	come	actions	an action (something you do)
+go	go	actions	an action (something you do)
+big	big	describing words	a describing word
+small	small	describing words	a describing word
+little	little	describing words	a describing word
+large	large	describing words	a describing word
+tall	tall	describing words	a describing word
+short	short	describing words	a describing word
+long	long	describing words	a describing word
+high	high	describing words	a describing word
+low	low	describing words	a describing word
+wide	wide	describing words	a describing word
+narrow	narrow	describing words	a describing word
+thick	thick	describing words	a describing word
+thin	thin	describing words	a describing word
+fat	fat	describing words	a describing word
+heavy	heavy	describing words	a describing word
+hot	hot	describing words	a describing word
+warm	warm	describing words	a describing word
+cool	cool	describing words	a describing word
+wet	wet	describing words	a describing word
+dry	dry	describing words	a describing word
+dirty	dirty	describing words	a describing word
+new	new	describing words	a describing word
+old	old	describing words	a describing word
+young	young	describing words	a describing word
+fast	fast	describing words	a describing word
+slow	slow	describing words	a describing word
+quick	quick	describing words	a describing word
+loud	loud	describing words	a describing word
+quiet	quiet	describing words	a describing word
+soft	soft	describing words	a describing word
+hard	hard	describing words	a describing word
+smooth	smooth	describing words	a describing word
+rough	rough	describing words	a describing word
+sharp	sharp	describing words	a describing word
+blunt	blunt	describing words	a describing word
+full	full	describing words	a describing word
+empty	empty	describing words	a describing word
+closed	closed	describing words	a describing word
+good	good	describing words	a describing word
+bad	bad	describing words	a describing word
+happy	happy	describing words	a describing word
+sad	sad	describing words	a describing word
+angry	angry	describing words	a describing word
+scared	scared	describing words	a describing word
+tired	tired	describing words	a describing word
+hungry	hungry	describing words	a describing word
+thirsty	thirsty	describing words	a describing word
+sick	sick	describing words	a describing word
+healthy	healthy	describing words	a describing word
+strong	strong	describing words	a describing word
+weak	weak	describing words	a describing word
+beautiful	beautiful	describing words	very pretty to look at
+pretty	pretty	describing words	a describing word
+ugly	ugly	describing words	a describing word
+nice	nice	describing words	a describing word
+kind	kind	describing words	a describing word
+funny	funny	describing words	a describing word
+brave	brave	describing words	a describing word
+shy	shy	describing words	a describing word
+clever	clever	describing words	a describing word
+smart	smart	describing words	a describing word
+sour	sour	describing words	a describing word
+salty	salty	describing words	a describing word
+bitter	bitter	describing words	a describing word
+spicy	spicy	describing words	a describing word
+delicious	delicious	describing words	a describing word
+fresh	fresh	describing words	a describing word
+ripe	ripe	describing words	a describing word
+raw	raw	describing words	a describing word
+cooked	cooked	describing words	a describing word
+bright	bright	describing words	a describing word
+dark	dark	describing words	a describing word
+straight	straight	describing words	a describing word
+curly	curly	describing words	a describing word
+near	near	describing words	a describing word
+far	far	describing words	a describing word
+easy	easy	describing words	a describing word
+difficult	difficult	describing words	a describing word
+right	right	describing words	correct
+wrong	wrong	describing words	a describing word
+same	same	describing words	a describing word
+afraid	afraid	feelings	a feeling
+surprised	surprised	feelings	a feeling
+excited	excited	feelings	a feeling
+proud	proud	feelings	a feeling
+bored	bored	feelings	a feeling
+sleepy	sleepy	feelings	a feeling
+hurt	hurt	feelings	a feeling
+calm	calm	feelings	a feeling
+worried	worried	feelings	a feeling
+lonely	lonely	feelings	a feeling
+joy	joy	feelings	a feeling
+fear	fear	feelings	a feeling
+hope	hope	feelings	a feeling
+pain	pain	feelings	a feeling
+feeling	feeling	feelings	a feeling
+friendly	friendly	feelings	a feeling
+grateful	grateful	feelings	a feeling
+nervous	nervous	feelings	a feeling
+jealous	jealous	feelings	a feeling
+upset	upset	feelings	a feeling

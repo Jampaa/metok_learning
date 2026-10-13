@@ -26,6 +26,7 @@ abstract final class YMotion {
   static const celebrateLand = Duration(milliseconds: 520);
   static const celebrateRest = Duration(milliseconds: 700);
   static const celebrateTransition = Duration(milliseconds: 140);
+  static const celebrateFrame = Duration(milliseconds: 240);
 
   // Confetti
   static const confetti = Duration(milliseconds: 1400);
@@ -55,6 +56,7 @@ abstract final class YMotion {
   static const scanLine = Duration(milliseconds: 2800);
   static const scanLineThinking = Duration(milliseconds: 1200);
   static const scanLineTravel = 260.0;
+  static const prayerWheel = Duration(milliseconds: 1800);
   static const resultCard = Duration(milliseconds: 440);
   static const resultPicture = Duration(milliseconds: 200);
   static const resultSeal = Duration(milliseconds: 250);
@@ -71,6 +73,9 @@ abstract final class YMotion {
   static const claimBreathe = Duration(milliseconds: 2400);
   static const claimBreatheScale = 1.06;
   static const parentHold = Duration(milliseconds: 1500);
+
+  // Word activities
+  static const answerWiggle = Duration(milliseconds: 420);
 
   // Curves
   static const overshoot = Curves.easeOutBack;

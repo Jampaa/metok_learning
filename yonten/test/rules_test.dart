@@ -128,7 +128,7 @@ void main() {
     test('defaults follow the daily goal', () {
       final q = GameRules.defaultQuests(dailyGoal: 5);
       expect(q.first.target, 5);
-      expect(q.first.goal, 'Find 5 things in the kitchen');
+      expect(q.first.goal, 'Find 5 things');
       expect(q.map((e) => e.target).skip(1), [2, 30]);
     });
     test('scans move every quest, and stop at the target', () {

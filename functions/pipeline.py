@@ -3,11 +3,12 @@
     photo -> Gemini (English name, confidence, kid_safe ONLY)
           -> vocab catalog (a word we already know)
           -> Monlam dictionary (authoritative Tibetan, verified)
-          -> Monlam LLM (last resort, unverified, never shown to a child)
-          -> Monlam TTS audio, for verified words only
+          -> Monlam LLM, Melong (last resort; shown, flagged for review)
+          -> Monlam TTS audio for any word with Tibetan
 
-Gemini is never asked for Tibetan (DECISIONS.md D2), and Tibetan from an
-unverified entry never leaves the server (D36).
+Gemini is never asked for Tibetan (DECISIONS.md D2). Tibetan comes only
+from Monlam: its dictionary (verified) or Melong (needsReview), which
+the owner chose to show children (D74, revising D36).
 """
 
 from __future__ import annotations
@@ -47,10 +48,23 @@ def is_verified(doc: dict) -> bool:
     return bool(doc.get("verified") or doc.get("reviewed"))
 
 
+MONLAM_SOURCES = {"monlam_dictionary", "monlam_llm", "owner", "alphabet", "seed"}
+
+
+def can_show(doc: dict) -> bool:
+    """Whether a child may see this word's Tibetan (D74): it came from
+    Monlam (dictionary or Melong), the owner, or the alphabet, or a person
+    verified it. Never anything Gemini said."""
+    if not (doc.get("tibetan") or "").strip():
+        return False
+    return is_verified(doc) or doc.get("source") in MONLAM_SOURCES
+
+
 def public_word(word_id: str, doc: dict, audio_url: str | None) -> dict:
-    """What the app receives. Unverified Tibetan is withheld here, on the
-    server, so no client bug can ever show it to a child."""
-    verified = is_verified(doc) and bool(doc.get("tibetan"))
+    """What the app receives. Tibetan from anywhere but Monlam, the owner
+    or the alphabet is withheld here, on the server. `verified` tells the
+    app it may show the Tibetan; `needsReview` marks a Melong word."""
+    verified = can_show(doc)
     return {
         "id": word_id,
         "english": doc.get("english", word_id),
@@ -59,6 +73,7 @@ def public_word(word_id: str, doc: dict, audio_url: str | None) -> dict:
         "verified": verified,
         "audioUrl": audio_url if verified else None,
         "category": doc.get("category", "other"),
+        "needsReview": verified and not is_verified(doc),
     }
 
 
@@ -77,12 +92,28 @@ def identify(image: bytes, deps: Deps, *, now: Callable[[], object],
         deps.save_vocab(word_id, doc)
 
     audio = doc.get("audioUrl")
-    if is_verified(doc) and doc.get("tibetan") and not audio:
+    if can_show(doc) and not audio:
         try:
             audio = deps.audio_for(word_id, doc["tibetan"])
         except Exception:  # noqa: BLE001 - audio is optional; the word still counts
             audio = None
     return {"status": "found", "word": public_word(word_id, doc, audio)}
+
+
+def ensure_word(word_id: str, english: str, category: str, deps: Deps, *,
+                now: Callable[[], object]) -> dict:
+    """The catalog doc for a word, looking it up in Monlam (dictionary,
+    then Melong) and saving it if the catalog has no Tibetan for it yet.
+    Used when the app opens a word that has no Tibetan (D74)."""
+    doc = deps.get_vocab(word_id)
+    if doc and can_show(doc):
+        return doc
+    fresh = build_entry(Vision(english, category, 1.0, True), deps, now=now)
+    if not fresh["tibetan"]:
+        return doc or fresh
+    merged = {**(doc or {}), **fresh}
+    deps.save_vocab(word_id, merged)
+    return merged
 
 
 def build_entry(v: Vision, deps: Deps, *, now: Callable[[], object]) -> dict:
@@ -104,9 +135,10 @@ def build_entry(v: Vision, deps: Deps, *, now: Callable[[], object]) -> dict:
         "english": english,
         "tibetan": tibetan or "",
         "phonetic": "",
-        # Monlam's dictionary is the authoritative source (docs/architecture.md);
-        # an LLM guess waits for a teacher.
+        # Monlam's dictionary is the authoritative source (docs/architecture.md).
+        # A Melong translation is shown too (D74) but flagged for the owner.
         "verified": source == "monlam_dictionary",
+        "needsReview": source != "monlam_dictionary",
         "source": source or "none",
         "category": v.category,
         "createdAt": now(),

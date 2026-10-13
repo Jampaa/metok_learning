@@ -105,6 +105,29 @@ abstract final class GameRules {
     );
   }
 
+  // ---------- word activities (D67) ----------
+
+  /// XP for the first good trace or right sentence answer of each
+  /// activity per day.
+  static const xpPerActivity = 10;
+
+  /// Activity ids, e.g. `trace:apple` or `sentence:apple-1`.
+  static String traceActivity(String wordId) => 'trace:$wordId';
+  static String sentenceActivity(String sentenceId) => 'sentence:$sentenceId';
+
+  /// Applies a finished activity: XP, and today counts as active (streak
+  /// and lamps), like a scan.
+  static UserProfile recordActivity(UserProfile u, DateTime now) =>
+      markActive(u.copyWith(xp: u.xp + xpPerActivity), now);
+
+  /// An activity's XP counts toward the XP quest, as a scan's does.
+  static List<QuestEntry> questsAfterActivity(List<QuestEntry> qs) => [
+        for (final q in qs)
+          q.id == questXp
+              ? q.copyWith(progress: (q.progress + xpPerActivity).clamp(0, q.target))
+              : q,
+      ];
+
   // ---------- daily quests (spec §5 Quests) ----------
 
   static const questFind = 'find';
@@ -120,7 +143,7 @@ abstract final class GameRules {
   static List<QuestEntry> defaultQuests({int dailyGoal = 3}) => [
         QuestEntry(
           id: questFind,
-          goal: 'Find $dailyGoal things in the kitchen',
+          goal: 'Find $dailyGoal things',
           progress: 0,
           target: dailyGoal.clamp(1, 10),
         ),

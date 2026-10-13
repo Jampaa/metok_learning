@@ -1,0 +1,2001 @@
+english	category
+cup	kitchen
+mug	kitchen
+glass	kitchen
+plate	kitchen
+bowl	kitchen
+spoon	kitchen
+fork	kitchen
+knife	kitchen
+chopsticks	kitchen
+pot	kitchen
+pan	kitchen
+kettle	kitchen
+teapot	kitchen
+lid	kitchen
+ladle	kitchen
+spatula	kitchen
+whisk	kitchen
+grater	kitchen
+peeler	kitchen
+cutting board	kitchen
+rolling pin	kitchen
+sieve	kitchen
+strainer	kitchen
+colander	kitchen
+tray	kitchen
+jar	kitchen
+bottle	kitchen
+can	kitchen
+can opener	kitchen
+bottle opener	kitchen
+jug	kitchen
+pitcher	kitchen
+thermos	kitchen
+flask	kitchen
+stove	kitchen
+oven	kitchen
+microwave	kitchen
+refrigerator	kitchen
+freezer	kitchen
+sink	kitchen
+tap	kitchen
+dishwasher	kitchen
+toaster	kitchen
+blender	kitchen
+mixer	kitchen
+rice cooker	kitchen
+pressure cooker	kitchen
+kitchen	kitchen
+table	kitchen
+chair	kitchen
+apron	kitchen
+towel	kitchen
+napkin	kitchen
+tablecloth	kitchen
+placemat	kitchen
+saucer	kitchen
+teacup	kitchen
+wok	kitchen
+steamer	kitchen
+frying pan	kitchen
+saucepan	kitchen
+baking tray	kitchen
+measuring cup	kitchen
+scale	kitchen
+timer	kitchen
+matches	kitchen
+lighter	kitchen
+dish soap	kitchen
+sponge	kitchen
+dish rack	kitchen
+cupboard	kitchen
+drawer	kitchen
+shelf	kitchen
+basket	kitchen
+bucket	kitchen
+trash can	kitchen
+garbage bag	kitchen
+plastic bag	kitchen
+paper bag	kitchen
+lunch box	kitchen
+water bottle	kitchen
+straw	kitchen
+mortar	kitchen
+pestle	kitchen
+butter churn	kitchen
+salt shaker	kitchen
+pepper shaker	kitchen
+sugar bowl	kitchen
+ice cube	kitchen
+ice tray	kitchen
+funnel	kitchen
+tongs	kitchen
+skewer	kitchen
+spice rack	kitchen
+coffee maker	kitchen
+tea bag	kitchen
+dishcloth	kitchen
+mop	kitchen
+broom	kitchen
+dustpan	kitchen
+bread	food
+rice	food
+noodles	food
+pasta	food
+soup	food
+egg	food
+cheese	food
+butter	food
+yogurt	food
+milk	food
+meat	food
+chicken	food
+beef	food
+mutton	food
+pork	food
+fish	food
+sausage	food
+ham	food
+flour	food
+sugar	food
+salt	food
+pepper	food
+honey	food
+jam	food
+oil	food
+vinegar	food
+sauce	food
+ketchup	food
+chili	food
+spice	food
+curry	food
+dumpling	food
+momo	food
+tsampa	food
+porridge	food
+cereal	food
+pancake	food
+biscuit	food
+cookie	food
+cake	food
+pie	food
+candy	food
+chocolate	food
+ice cream	food
+popcorn	food
+chips	food
+nuts	food
+peanut	food
+almond	food
+walnut	food
+cashew	food
+raisin	food
+sandwich	food
+pizza	food
+burger	food
+salad	food
+sushi	food
+tofu	food
+beans	food
+lentils	food
+dal	food
+chapati	food
+roti	food
+tortilla	food
+toast	food
+muffin	food
+doughnut	food
+cracker	food
+pretzel	food
+jelly	food
+pudding	food
+lollipop	food
+gum	food
+sweet	food
+snack	food
+breakfast	food
+lunch	food
+dinner	food
+meal	food
+dessert	food
+food	food
+seed	food
+sesame	food
+corn flakes	food
+oats	food
+wheat	food
+barley	food
+millet	food
+maize	food
+omelette	food
+fried rice	food
+stew	food
+broth	food
+meatball	food
+kebab	food
+cream	food
+dried cheese	food
+buttermilk	food
+syrup	food
+mustard	food
+mayonnaise	food
+soy sauce	food
+pickle	food
+olive oil	food
+coconut milk	food
+steamed bun	food
+rice cake	food
+spring roll	food
+fried egg	food
+boiled egg	food
+french fries	food
+mashed potato	food
+hot dog	food
+waffle	food
+cupcake	food
+brownie	food
+marshmallow	food
+gingerbread	food
+apple	fruits
+banana	fruits
+orange	fruits
+mango	fruits
+grape	fruits
+strawberry	fruits
+watermelon	fruits
+melon	fruits
+pineapple	fruits
+pear	fruits
+peach	fruits
+plum	fruits
+cherry	fruits
+lemon	fruits
+lime	fruits
+apricot	fruits
+kiwi	fruits
+papaya	fruits
+guava	fruits
+pomegranate	fruits
+coconut	fruits
+fig	fruits
+date	fruits
+berry	fruits
+blueberry	fruits
+raspberry	fruits
+blackberry	fruits
+lychee	fruits
+grapefruit	fruits
+tangerine	fruits
+avocado	fruits
+jackfruit	fruits
+persimmon	fruits
+passion fruit	fruits
+dragon fruit	fruits
+cranberry	fruits
+olive	fruits
+quince	fruits
+mulberry	fruits
+gooseberry	fruits
+fruit	fruits
+peel	fruits
+pit	fruits
+potato	vegetables
+tomato	vegetables
+onion	vegetables
+garlic	vegetables
+ginger	vegetables
+carrot	vegetables
+cabbage	vegetables
+cauliflower	vegetables
+broccoli	vegetables
+spinach	vegetables
+lettuce	vegetables
+cucumber	vegetables
+pumpkin	vegetables
+eggplant	vegetables
+pea	vegetables
+bean	vegetables
+corn	vegetables
+radish	vegetables
+turnip	vegetables
+beetroot	vegetables
+chili pepper	vegetables
+bell pepper	vegetables
+mushroom	vegetables
+celery	vegetables
+leek	vegetables
+spring onion	vegetables
+zucchini	vegetables
+okra	vegetables
+sweet potato	vegetables
+yam	vegetables
+asparagus	vegetables
+kale	vegetables
+coriander	vegetables
+mint	vegetables
+parsley	vegetables
+basil	vegetables
+bitter gourd	vegetables
+bottle gourd	vegetables
+squash	vegetables
+artichoke	vegetables
+vegetable	vegetables
+sprout	vegetables
+chive	vegetables
+fennel	vegetables
+water	drinks
+tea	drinks
+butter tea	drinks
+milk tea	drinks
+coffee	drinks
+juice	drinks
+orange juice	drinks
+apple juice	drinks
+soda	drinks
+lemonade	drinks
+hot chocolate	drinks
+smoothie	drinks
+milkshake	drinks
+coconut water	drinks
+mineral water	drinks
+ice water	drinks
+green tea	drinks
+black tea	drinks
+herbal tea	drinks
+cocoa	drinks
+drink	drinks
+chang	drinks
+yak milk	drinks
+sweet tea	drinks
+house	home
+home	home
+room	home
+door	home
+window	home
+wall	home
+floor	home
+ceiling	home
+roof	home
+stairs	home
+step	home
+gate	home
+fence	home
+key	home
+lock	home
+doorbell	home
+curtain	home
+carpet	home
+rug	home
+mat	home
+sofa	home
+couch	home
+armchair	home
+stool	home
+bench	home
+desk	home
+table lamp	home
+lamp	home
+light	home
+bulb	home
+switch	home
+socket	home
+plug	home
+fan	home
+heater	home
+air conditioner	home
+clock	home
+wall clock	home
+mirror	home
+picture	home
+photo	home
+frame	home
+painting	home
+vase	home
+flower pot	home
+candle	home
+bookshelf	home
+cabinet	home
+wardrobe	home
+closet	home
+chest of drawers	home
+box	home
+cardboard box	home
+hook	home
+hanger	home
+coat rack	home
+umbrella stand	home
+umbrella	home
+door handle	home
+doormat	home
+letterbox	home
+mailbox	home
+balcony	home
+garage	home
+attic	home
+basement	home
+hallway	home
+corridor	home
+living room	home
+bedroom	home
+bathroom	home
+porch	home
+chimney	home
+fireplace	home
+radiator	home
+pillar	home
+beam	home
+brick	home
+stone	home
+cement	home
+tile	home
+paint	home
+wallpaper	home
+nail	home
+screw	home
+rope	home
+string	home
+thread	home
+wire	home
+chain	home
+ladder	home
+bag	home
+suitcase	home
+backpack	home
+purse	home
+wallet	home
+newspaper	home
+magazine	home
+book	home
+calendar	home
+telephone	home
+remote control	home
+television	home
+radio	home
+speaker	home
+battery	home
+torch	home
+flashlight	home
+matchbox	home
+ashtray	home
+cushion	home
+fly swatter	home
+mosquito net	home
+iron	home
+ironing board	home
+washing machine	home
+clothesline	home
+laundry basket	home
+vacuum cleaner	home
+dustbin	home
+recycling bin	home
+plant	home
+shrine	home
+altar	home
+toilet	bathroom
+toilet paper	bathroom
+toothbrush	bathroom
+toothpaste	bathroom
+soap	bathroom
+shampoo	bathroom
+conditioner	bathroom
+bath towel	bathroom
+bathtub	bathroom
+shower	bathroom
+comb	bathroom
+hairbrush	bathroom
+razor	bathroom
+shaving cream	bathroom
+nail clipper	bathroom
+tissue	bathroom
+cotton bud	bathroom
+cotton ball	bathroom
+bath mat	bathroom
+lotion	bathroom
+perfume	bathroom
+deodorant	bathroom
+hair dryer	bathroom
+drain	bathroom
+plunger	bathroom
+toilet brush	bathroom
+washbasin	bathroom
+soap dish	bathroom
+toothbrush holder	bathroom
+mouthwash	bathroom
+dental floss	bathroom
+diaper	bathroom
+wet wipes	bathroom
+bandage	bathroom
+plaster	bathroom
+medicine	bathroom
+pill	bathroom
+thermometer	bathroom
+first aid kit	bathroom
+scissors	bathroom
+tweezers	bathroom
+makeup	bathroom
+lipstick	bathroom
+bed	bedroom
+pillow	bedroom
+blanket	bedroom
+quilt	bedroom
+sheet	bedroom
+bedsheet	bedroom
+mattress	bedroom
+pillowcase	bedroom
+duvet	bedroom
+alarm clock	bedroom
+night light	bedroom
+bedside table	bedroom
+crib	bedroom
+cradle	bedroom
+dresser	bedroom
+jewelry box	bedroom
+pajamas	bedroom
+nightgown	bedroom
+slippers	bedroom
+teddy bear	bedroom
+doll	bedroom
+laundry	bedroom
+sleeping bag	bedroom
+bunk bed	bedroom
+hammock	bedroom
+shirt	clothes
+t-shirt	clothes
+pants	clothes
+trousers	clothes
+jeans	clothes
+shorts	clothes
+skirt	clothes
+dress	clothes
+coat	clothes
+jacket	clothes
+sweater	clothes
+hoodie	clothes
+vest	clothes
+cardigan	clothes
+scarf	clothes
+hat	clothes
+cap	clothes
+beanie	clothes
+gloves	clothes
+mittens	clothes
+socks	clothes
+shoes	clothes
+boots	clothes
+sandals	clothes
+sneakers	clothes
+belt	clothes
+tie	clothes
+button	clothes
+zipper	clothes
+pocket	clothes
+sleeve	clothes
+collar	clothes
+uniform	clothes
+raincoat	clothes
+swimsuit	clothes
+underwear	clothes
+bra	clothes
+stockings	clothes
+tights	clothes
+robe	clothes
+chuba	clothes
+kimono	clothes
+sari	clothes
+kurta	clothes
+shawl	clothes
+poncho	clothes
+overalls	clothes
+suit	clothes
+blouse	clothes
+tank top	clothes
+leggings	clothes
+earmuffs	clothes
+headband	clothes
+hairband	clothes
+hair clip	clothes
+ribbon	clothes
+bow	clothes
+bracelet	clothes
+necklace	clothes
+earring	clothes
+ring	clothes
+watch	clothes
+glasses	clothes
+sunglasses	clothes
+mask	clothes
+helmet	clothes
+crown	clothes
+wig	clothes
+handbag	clothes
+school bag	clothes
+shoelace	clothes
+sole	clothes
+heel	clothes
+clothes	clothes
+fabric	clothes
+cloth	clothes
+wool	clothes
+cotton	clothes
+silk	clothes
+leather	clothes
+fur	clothes
+felt	clothes
+denim	clothes
+needle	clothes
+thimble	clothes
+sewing machine	clothes
+knitting needle	clothes
+yarn	clothes
+embroidery	clothes
+patch	clothes
+hem	clothes
+lining	clothes
+hood	clothes
+head	body
+hair	body
+face	body
+forehead	body
+eye	body
+eyebrow	body
+eyelash	body
+ear	body
+nose	body
+mouth	body
+lip	body
+tooth	body
+teeth	body
+tongue	body
+cheek	body
+chin	body
+jaw	body
+neck	body
+throat	body
+shoulder	body
+arm	body
+elbow	body
+wrist	body
+hand	body
+palm	body
+finger	body
+thumb	body
+chest	body
+stomach	body
+belly	body
+belly button	body
+back	body
+waist	body
+hip	body
+leg	body
+knee	body
+ankle	body
+foot	body
+feet	body
+toe	body
+skin	body
+bone	body
+blood	body
+heart	body
+brain	body
+lung	body
+liver	body
+kidney	body
+muscle	body
+vein	body
+beard	body
+mustache	body
+freckle	body
+dimple	body
+body	body
+sweat	body
+tear	body
+breath	body
+voice	body
+smile	body
+fist	body
+lap	body
+thigh	body
+calf	body
+shin	body
+spine	body
+rib	body
+skull	body
+skeleton	body
+joint	body
+armpit	body
+navel	body
+pupil	body
+eyelid	body
+nostril	body
+wrinkle	body
+scar	body
+wound	body
+bruise	body
+pimple	body
+temple	body
+ponytail	body
+braid	body
+toy	toys
+ball	toys
+football	toys
+basketball	toys
+balloon	toys
+kite	toys
+puzzle	toys
+blocks	toys
+building blocks	toys
+lego	toys
+toy car	toys
+toy train	toys
+toy plane	toys
+robot	toys
+yo-yo	toys
+top	toys
+spinning top	toys
+marbles	toys
+jump rope	toys
+skipping rope	toys
+swing	toys
+slide	toys
+seesaw	toys
+sandbox	toys
+bubbles	toys
+crayon	toys
+coloring book	toys
+play dough	toys
+clay	toys
+dice	toys
+cards	toys
+board game	toys
+chess	toys
+chessboard	toys
+drum	toys
+whistle	toys
+rattle	toys
+rocking horse	toys
+tricycle	toys
+scooter	toys
+skateboard	toys
+roller skates	toys
+frisbee	toys
+hula hoop	toys
+water gun	toys
+toy gun	toys
+puppet	toys
+sticker	toys
+stuffed animal	toys
+dollhouse	toys
+tea set	toys
+toy box	toys
+kaleidoscope	toys
+magnet	toys
+slinky	toys
+pinwheel	toys
+trampoline	toys
+action figure	toys
+race car	toys
+game	toys
+playground	toys
+hide and seek	toys
+tag	toys
+hopscotch	toys
+sand	toys
+sandcastle	toys
+snowman	toys
+snowball	toys
+paper plane	toys
+origami	toys
+jigsaw	toys
+school	school
+classroom	school
+teacher	school
+student	school
+blackboard	school
+whiteboard	school
+chalk	school
+marker	school
+pen	school
+pencil	school
+eraser	school
+sharpener	school
+ruler	school
+notebook	school
+exercise book	school
+textbook	school
+dictionary	school
+paper	school
+page	school
+pencil case	school
+colored pencil	school
+paintbrush	school
+glue	school
+tape	school
+stapler	school
+paper clip	school
+pin	school
+folder	school
+file	school
+envelope	school
+stamp	school
+map	school
+globe	school
+calculator	school
+compass	school
+protractor	school
+alphabet	school
+letter	school
+word	school
+sentence	school
+story	school
+picture book	school
+library	school
+homework	school
+test	school
+exam	school
+lesson	school
+class	school
+bell	school
+ink	school
+inkpot	school
+slate	school
+chart	school
+poster	school
+board	school
+duster	school
+timetable	school
+report card	school
+certificate	school
+prize	school
+medal	school
+trophy	school
+computer	school
+tablet	school
+printer	school
+projector	school
+microscope	school
+magnifying glass	school
+telescope	school
+laboratory	school
+science	school
+math	school
+art	school
+music	school
+reading	school
+writing	school
+drawing	school
+counting	school
+principal	school
+friend	school
+garden	garden
+flower	garden
+rose	garden
+tulip	garden
+sunflower	garden
+lily	garden
+daisy	garden
+lotus	garden
+jasmine	garden
+marigold	garden
+orchid	garden
+lavender	garden
+poppy	garden
+dandelion	garden
+grass	garden
+lawn	garden
+tree	garden
+bush	garden
+shrub	garden
+hedge	garden
+leaf	garden
+leaves	garden
+branch	garden
+twig	garden
+trunk	garden
+root	garden
+stem	garden
+petal	garden
+bud	garden
+fruit tree	garden
+apple tree	garden
+pine tree	garden
+oak	garden
+willow	garden
+bamboo	garden
+cactus	garden
+fern	garden
+moss	garden
+vine	garden
+ivy	garden
+weed	garden
+soil	garden
+mud	garden
+dirt	garden
+compost	garden
+fertilizer	garden
+watering can	garden
+hose	garden
+sprinkler	garden
+shovel	garden
+spade	garden
+rake	garden
+hoe	garden
+trowel	garden
+wheelbarrow	garden
+pruning shears	garden
+lawn mower	garden
+scarecrow	garden
+greenhouse	garden
+path	garden
+pond	garden
+fountain	garden
+birdhouse	garden
+bird bath	garden
+nest	garden
+beehive	garden
+garden hose	garden
+flower bed	garden
+vegetable garden	garden
+orchard	garden
+field	garden
+farm	garden
+crop	garden
+harvest	garden
+hay	garden
+log	garden
+stump	garden
+pine cone	garden
+acorn	garden
+thorn	garden
+blossom	garden
+pebble	garden
+rock	garden
+juniper	garden
+rhododendron	garden
+poplar	garden
+apricot tree	garden
+walnut tree	garden
+dog	animals
+puppy	animals
+cat	animals
+kitten	animals
+cow	animals
+bull	animals
+ox	animals
+yak	animals
+dri	animals
+horse	animals
+pony	animals
+donkey	animals
+mule	animals
+sheep	animals
+lamb	animals
+goat	animals
+pig	animals
+piglet	animals
+rabbit	animals
+mouse	animals
+rat	animals
+hamster	animals
+guinea pig	animals
+squirrel	animals
+deer	animals
+elk	animals
+moose	animals
+camel	animals
+llama	animals
+elephant	animals
+lion	animals
+tiger	animals
+leopard	animals
+snow leopard	animals
+cheetah	animals
+bear	animals
+panda	animals
+red panda	animals
+polar bear	animals
+wolf	animals
+fox	animals
+monkey	animals
+gorilla	animals
+chimpanzee	animals
+zebra	animals
+giraffe	animals
+hippo	animals
+rhino	animals
+kangaroo	animals
+koala	animals
+sloth	animals
+otter	animals
+beaver	animals
+raccoon	animals
+skunk	animals
+hedgehog	animals
+porcupine	animals
+bat	animals
+mole	animals
+badger	animals
+wild ass	animals
+kiang	animals
+antelope	animals
+Tibetan antelope	animals
+gazelle	animals
+buffalo	animals
+bison	animals
+wild yak	animals
+marmot	animals
+pika	animals
+musk deer	animals
+blue sheep	animals
+ibex	animals
+mountain goat	animals
+hyena	animals
+jackal	animals
+crocodile	animals
+alligator	animals
+snake	animals
+lizard	animals
+turtle	animals
+tortoise	animals
+frog	animals
+toad	animals
+chameleon	animals
+gecko	animals
+dinosaur	animals
+dragon	animals
+unicorn	animals
+animal	animals
+pet	animals
+tail	animals
+paw	animals
+claw	animals
+horn	animals
+hoof	animals
+mane	animals
+whisker	animals
+wing	animals
+feather	animals
+beak	animals
+tusk	animals
+shell	animals
+fin	animals
+den	animals
+cave	animals
+burrow	animals
+stable	animals
+barn	animals
+cowshed	animals
+kennel	animals
+cage	animals
+zoo	animals
+herd	animals
+flock	animals
+saddle	animals
+bridle	animals
+leash	animals
+bird	birds
+hen	birds
+rooster	birds
+chick	birds
+duck	birds
+duckling	birds
+goose	birds
+swan	birds
+turkey	birds
+pigeon	birds
+dove	birds
+crow	birds
+raven	birds
+sparrow	birds
+parrot	birds
+owl	birds
+eagle	birds
+hawk	birds
+falcon	birds
+vulture	birds
+crane	birds
+black-necked crane	birds
+stork	birds
+heron	birds
+flamingo	birds
+peacock	birds
+ostrich	birds
+penguin	birds
+seagull	birds
+kingfisher	birds
+woodpecker	birds
+hummingbird	birds
+robin	birds
+magpie	birds
+cuckoo	birds
+swallow	birds
+nightingale	birds
+canary	birds
+pheasant	birds
+quail	birds
+bar-headed goose	birds
+hoopoe	birds
+lammergeier	birds
+insect	insects
+bug	insects
+ant	insects
+bee	insects
+honeybee	insects
+wasp	insects
+butterfly	insects
+moth	insects
+caterpillar	insects
+fly	insects
+mosquito	insects
+beetle	insects
+ladybug	insects
+grasshopper	insects
+cricket	insects
+dragonfly	insects
+firefly	insects
+cockroach	insects
+spider	insects
+spider web	insects
+scorpion	insects
+centipede	insects
+worm	insects
+earthworm	insects
+snail	insects
+slug	insects
+flea	insects
+louse	insects
+termite	insects
+tick	insects
+cocoon	insects
+goldfish	sea
+shark	sea
+whale	sea
+dolphin	sea
+octopus	sea
+squid	sea
+jellyfish	sea
+starfish	sea
+crab	sea
+lobster	sea
+shrimp	sea
+prawn	sea
+oyster	sea
+clam	sea
+mussel	sea
+seal	sea
+sea lion	sea
+walrus	sea
+sea turtle	sea
+seahorse	sea
+coral	sea
+seaweed	sea
+salmon	sea
+tuna	sea
+eel	sea
+stingray	sea
+seashell	sea
+pearl	sea
+aquarium	sea
+fishing net	sea
+fishing rod	sea
+boat	sea
+beach	sea
+wave	sea
+ocean	sea
+sea	sea
+river	sea
+car	vehicles
+bus	vehicles
+truck	vehicles
+van	vehicles
+taxi	vehicles
+jeep	vehicles
+motorcycle	vehicles
+bicycle	vehicles
+train	vehicles
+tram	vehicles
+metro	vehicles
+airplane	vehicles
+helicopter	vehicles
+rocket	vehicles
+spaceship	vehicles
+ship	vehicles
+ferry	vehicles
+canoe	vehicles
+kayak	vehicles
+raft	vehicles
+submarine	vehicles
+sailboat	vehicles
+yacht	vehicles
+ambulance	vehicles
+fire engine	vehicles
+fire truck	vehicles
+police car	vehicles
+tractor	vehicles
+bulldozer	vehicles
+excavator	vehicles
+dump truck	vehicles
+cement mixer	vehicles
+school bus	vehicles
+tank	vehicles
+cart	vehicles
+wagon	vehicles
+carriage	vehicles
+horse cart	vehicles
+sled	vehicles
+wheel	vehicles
+tire	vehicles
+engine	vehicles
+seat	vehicles
+seat belt	vehicles
+steering wheel	vehicles
+brake	vehicles
+headlight	vehicles
+windshield	vehicles
+wiper	vehicles
+license plate	vehicles
+road	vehicles
+street	vehicles
+highway	vehicles
+bridge	vehicles
+tunnel	vehicles
+traffic light	vehicles
+crosswalk	vehicles
+zebra crossing	vehicles
+bus stop	vehicles
+station	vehicles
+airport	vehicles
+port	vehicles
+harbor	vehicles
+parking lot	vehicles
+gas station	vehicles
+fuel	vehicles
+ticket	vehicles
+driver	vehicles
+pilot	vehicles
+passenger	vehicles
+signpost	vehicles
+rickshaw	vehicles
+auto rickshaw	vehicles
+cable car	vehicles
+hot air balloon	vehicles
+glider	vehicles
+parachute	vehicles
+sun	nature
+moon	nature
+star	nature
+sky	nature
+cloud	nature
+rain	nature
+snow	nature
+wind	nature
+storm	nature
+thunder	nature
+lightning	nature
+rainbow	nature
+fog	nature
+mist	nature
+hail	nature
+ice	nature
+frost	nature
+dew	nature
+weather	nature
+mountain	nature
+hill	nature
+valley	nature
+stream	nature
+lake	nature
+waterfall	nature
+glacier	nature
+snow mountain	nature
+island	nature
+desert	nature
+forest	nature
+jungle	nature
+grassland	nature
+meadow	nature
+plain	nature
+plateau	nature
+volcano	nature
+earth	nature
+world	nature
+land	nature
+dust	nature
+fire	nature
+smoke	nature
+flame	nature
+ash	nature
+air	nature
+shadow	nature
+darkness	nature
+day	nature
+night	nature
+morning	nature
+evening	nature
+afternoon	nature
+sunrise	nature
+sunset	nature
+spring	nature
+summer	nature
+autumn	nature
+winter	nature
+season	nature
+cold	nature
+heat	nature
+tide	nature
+shore	nature
+bank	nature
+cliff	nature
+peak	nature
+slope	nature
+pass	nature
+hot spring	nature
+wood	nature
+firewood	nature
+coal	nature
+gold	nature
+silver	nature
+copper	nature
+crystal	nature
+gem	nature
+diamond	nature
+turquoise	nature
+planet	nature
+comet	nature
+galaxy	nature
+universe	nature
+space	nature
+horizon	nature
+nature	nature
+environment	nature
+hospital	places
+clinic	places
+pharmacy	places
+shop	places
+store	places
+market	places
+supermarket	places
+bakery	places
+restaurant	places
+cafe	places
+tea house	places
+hotel	places
+post office	places
+police station	places
+fire station	places
+museum	places
+park	places
+factory	places
+office	places
+church	places
+monastery	places
+nunnery	places
+stupa	places
+chorten	places
+mosque	places
+palace	places
+castle	places
+tower	places
+village	places
+town	places
+city	places
+country	places
+square	places
+stadium	places
+gym	places
+swimming pool	places
+cinema	places
+theater	places
+bus station	places
+train station	places
+campsite	places
+tent	places
+hut	places
+cottage	places
+apartment	places
+building	places
+skyscraper	places
+prison	places
+court	places
+university	places
+college	places
+kindergarten	places
+nursery	places
+workshop	places
+warehouse	places
+mill	places
+well	places
+statue	places
+monument	places
+cemetery	places
+nomad tent	places
+black tent	places
+courtyard	places
+rooftop	places
+public toilet	places
+toy shop	places
+bookshop	places
+butcher	places
+barber	places
+salon	places
+dentist	places
+crossing	places
+neighborhood	places
+person	people
+people	people
+man	people
+woman	people
+boy	people
+girl	people
+child	people
+children	people
+baby	people
+family	people
+mother	people
+father	people
+parent	people
+brother	people
+sister	people
+grandmother	people
+grandfather	people
+uncle	people
+aunt	people
+cousin	people
+son	people
+daughter	people
+husband	people
+wife	people
+neighbor	people
+guest	people
+classmate	people
+king	people
+queen	people
+prince	people
+princess	people
+monk	people
+nun	people
+lama	people
+visitor	people
+stranger	people
+adult	people
+teenager	people
+twin	people
+name	people
+birthday	people
+wedding	people
+party	people
+festival	people
+holiday	people
+Losar	people
+celebration	people
+gift	people
+present	people
+card	people
+song	people
+dance	people
+joke	people
+prayer	people
+blessing	people
+doctor	jobs
+nurse	jobs
+farmer	jobs
+nomad	jobs
+herder	jobs
+shepherd	jobs
+cook	jobs
+chef	jobs
+baker	jobs
+police officer	jobs
+firefighter	jobs
+soldier	jobs
+sailor	jobs
+fisherman	jobs
+carpenter	jobs
+builder	jobs
+plumber	jobs
+electrician	jobs
+mechanic	jobs
+painter	jobs
+artist	jobs
+singer	jobs
+dancer	jobs
+musician	jobs
+actor	jobs
+writer	jobs
+poet	jobs
+journalist	jobs
+photographer	jobs
+scientist	jobs
+engineer	jobs
+astronaut	jobs
+lawyer	jobs
+judge	jobs
+banker	jobs
+shopkeeper	jobs
+seller	jobs
+waiter	jobs
+cleaner	jobs
+gardener	jobs
+postman	jobs
+tailor	jobs
+hairdresser	jobs
+vet	jobs
+pharmacist	jobs
+librarian	jobs
+secretary	jobs
+manager	jobs
+worker	jobs
+boss	jobs
+president	jobs
+leader	jobs
+translator	jobs
+guide	jobs
+thangka painter	jobs
+potter	jobs
+blacksmith	jobs
+weaver	jobs
+carpet weaver	jobs
+hammer	tools
+screwdriver	tools
+wrench	tools
+pliers	tools
+saw	tools
+drill	tools
+axe	tools
+hatchet	tools
+chisel	tools
+sandpaper	tools
+tape measure	tools
+level	tools
+toolbox	tools
+pickaxe	tools
+crowbar	tools
+bolt	tools
+nut	tools
+washer	tools
+roller	tools
+brush	tools
+blade	tools
+safety pin	tools
+sewing kit	tools
+extension cord	tools
+padlock	tools
+hinge	tools
+handle	tools
+sickle	tools
+scythe	tools
+plow	tools
+pitchfork	tools
+anvil	tools
+pump	tools
+phone	electronics
+mobile phone	electronics
+smartphone	electronics
+laptop	electronics
+keyboard	electronics
+screen	electronics
+monitor	electronics
+camera	electronics
+video camera	electronics
+headphones	electronics
+earphones	electronics
+microphone	electronics
+charger	electronics
+cable	electronics
+power bank	electronics
+light bulb	electronics
+smartwatch	electronics
+game console	electronics
+video game	electronics
+drone	electronics
+USB stick	electronics
+memory card	electronics
+solar panel	electronics
+generator	electronics
+antenna	electronics
+satellite dish	electronics
+internet	electronics
+email	electronics
+message	electronics
+video	electronics
+damaru	music
+guitar	music
+piano	music
+violin	music
+flute	music
+trumpet	music
+long horn	music
+dungchen	music
+cymbals	music
+singing bowl	music
+harmonica	music
+xylophone	music
+tambourine	music
+triangle	music
+harp	music
+accordion	music
+saxophone	music
+clarinet	music
+lute	music
+dranyen	music
+conch	music
+conch shell	music
+concert	music
+band	music
+choir	music
+note	music
+rhythm	music
+melody	music
+volleyball	sports
+tennis	sports
+badminton	sports
+table tennis	sports
+baseball	sports
+hockey	sports
+golf	sports
+running	sports
+race	sports
+swimming	sports
+cycling	sports
+skiing	sports
+skating	sports
+wrestling	sports
+boxing	sports
+archery	sports
+arrow	sports
+horse riding	sports
+horse race	sports
+climbing	sports
+hiking	sports
+yoga	sports
+gymnastics	sports
+karate	sports
+judo	sports
+kung fu	sports
+jumping	sports
+high jump	sports
+long jump	sports
+racket	sports
+net	sports
+goal	sports
+goalpost	sports
+team	sports
+player	sports
+coach	sports
+referee	sports
+score	sports
+win	sports
+match	sports
+track	sports
+shuttlecock	sports
+jersey	sports
+red	colors
+blue	colors
+green	colors
+yellow	colors
+purple	colors
+pink	colors
+brown	colors
+black	colors
+white	colors
+gray	colors
+maroon	colors
+violet	colors
+beige	colors
+dark blue	colors
+light blue	colors
+dark green	colors
+light green	colors
+sky blue	colors
+navy	colors
+color	colors
+circle	shapes
+rectangle	shapes
+oval	shapes
+cube	shapes
+sphere	shapes
+cone	shapes
+cylinder	shapes
+pyramid	shapes
+line	shapes
+dot	shapes
+curve	shapes
+spiral	shapes
+cross	shapes
+shape	shapes
+round	shapes
+flat	shapes
+corner	shapes
+edge	shapes
+side	shapes
+point	shapes
+half	shapes
+whole	shapes
+pattern	shapes
+stripe	shapes
+number	numbers
+zero	numbers
+one	numbers
+two	numbers
+three	numbers
+four	numbers
+five	numbers
+six	numbers
+seven	numbers
+eight	numbers
+nine	numbers
+ten	numbers
+eleven	numbers
+twelve	numbers
+thirteen	numbers
+fourteen	numbers
+fifteen	numbers
+sixteen	numbers
+seventeen	numbers
+eighteen	numbers
+nineteen	numbers
+twenty	numbers
+thirty	numbers
+forty	numbers
+fifty	numbers
+sixty	numbers
+seventy	numbers
+eighty	numbers
+ninety	numbers
+hundred	numbers
+thousand	numbers
+first	numbers
+second	numbers
+third	numbers
+last	numbers
+many	numbers
+few	numbers
+more	numbers
+less	numbers
+all	numbers
+some	numbers
+none	numbers
+both	numbers
+pair	numbers
+dozen	numbers
+count	numbers
+time	time
+noon	time
+midnight	time
+today	time
+tomorrow	time
+yesterday	time
+week	time
+weekend	time
+month	time
+year	time
+hour	time
+minute	time
+moment	time
+now	time
+later	time
+early	time
+late	time
+always	time
+never	time
+sometimes	time
+often	time
+Monday	time
+Tuesday	time
+Wednesday	time
+Thursday	time
+Friday	time
+Saturday	time
+Sunday	time
+January	time
+February	time
+March	time
+April	time
+May	time
+June	time
+July	time
+August	time
+September	time
+October	time
+November	time
+December	time
+age	time
+past	time
+future	time
+before	time
+after	time
+soon	time
+prayer flag	tibetan culture
+prayer wheel	tibetan culture
+butter lamp	tibetan culture
+thangka	tibetan culture
+mala	tibetan culture
+prayer beads	tibetan culture
+khata	tibetan culture
+white scarf	tibetan culture
+Buddha	tibetan culture
+offering bowl	tibetan culture
+incense	tibetan culture
+incense burner	tibetan culture
+juniper incense	tibetan culture
+mani stone	tibetan culture
+lungta	tibetan culture
+vajra	tibetan culture
+pangden	tibetan culture
+Tibetan hat	tibetan culture
+thukpa	tibetan culture
+yak butter	tibetan culture
+churpi	tibetan culture
+scripture	tibetan culture
+pecha	tibetan culture
+Tibetan script	tibetan culture
+Tibetan alphabet	tibetan culture
+mandala	tibetan culture
+sand mandala	tibetan culture
+mask dance	tibetan culture
+cham dance	tibetan culture
+Saga Dawa	tibetan culture
+horse festival	tibetan culture
+Potala	tibetan culture
+Jokhang	tibetan culture
+Lhasa	tibetan culture
+Mount Kailash	tibetan culture
+Himalaya	tibetan culture
+Everest	tibetan culture
+snow lion	tibetan culture
+endless knot	tibetan culture
+wheel of dharma	tibetan culture
+dharma	tibetan culture
+eat	actions
+sleep	actions
+wake up	actions
+walk	actions
+run	actions
+jump	actions
+sit	actions
+stand	actions
+lie down	actions
+play	actions
+read	actions
+write	actions
+draw	actions
+sing	actions
+swim	actions
+climb	actions
+ride	actions
+drive	actions
+wash	actions
+clean	actions
+sweep	actions
+open	actions
+close	actions
+push	actions
+pull	actions
+throw	actions
+catch	actions
+kick	actions
+hit	actions
+carry	actions
+lift	actions
+drop	actions
+pick up	actions
+put	actions
+give	actions
+take	actions
+bring	actions
+buy	actions
+sell	actions
+pay	actions
+cut	actions
+fold	actions
+build	actions
+make	actions
+fix	actions
+break	actions
+cry	actions
+laugh	actions
+talk	actions
+speak	actions
+say	actions
+tell	actions
+ask	actions
+answer	actions
+listen	actions
+hear	actions
+see	actions
+look	actions
+smell	actions
+taste	actions
+touch	actions
+feel	actions
+think	actions
+know	actions
+learn	actions
+teach	actions
+study	actions
+help	actions
+share	actions
+wait	actions
+come	actions
+go	actions
+big	describing words
+small	describing words
+little	describing words
+large	describing words
+tall	describing words
+short	describing words
+long	describing words
+high	describing words
+low	describing words
+wide	describing words
+narrow	describing words
+thick	describing words
+thin	describing words
+fat	describing words
+heavy	describing words
+hot	describing words
+warm	describing words
+cool	describing words
+wet	describing words
+dry	describing words
+dirty	describing words
+new	describing words
+old	describing words
+young	describing words
+fast	describing words
+slow	describing words
+quick	describing words
+loud	describing words
+quiet	describing words
+soft	describing words
+hard	describing words
+smooth	describing words
+rough	describing words
+sharp	describing words
+blunt	describing words
+full	describing words
+empty	describing words
+closed	describing words
+good	describing words
+bad	describing words
+happy	describing words
+sad	describing words
+angry	describing words
+scared	describing words
+tired	describing words
+hungry	describing words
+thirsty	describing words
+sick	describing words
+healthy	describing words
+strong	describing words
+weak	describing words
+beautiful	describing words
+pretty	describing words
+ugly	describing words
+nice	describing words
+kind	describing words
+funny	describing words
+brave	describing words
+shy	describing words
+clever	describing words
+smart	describing words
+sour	describing words
+salty	describing words
+bitter	describing words
+spicy	describing words
+delicious	describing words
+fresh	describing words
+ripe	describing words
+raw	describing words
+cooked	describing words
+bright	describing words
+dark	describing words
+straight	describing words
+curly	describing words
+near	describing words
+far	describing words
+easy	describing words
+difficult	describing words
+right	describing words
+wrong	describing words
+same	describing words
+afraid	feelings
+surprised	feelings
+excited	feelings
+proud	feelings
+bored	feelings
+sleepy	feelings
+hurt	feelings
+calm	feelings
+worried	feelings
+lonely	feelings
+joy	feelings
+fear	feelings
+hope	feelings
+pain	feelings
+feeling	feelings
+friendly	feelings
+grateful	feelings
+nervous	feelings
+jealous	feelings
+upset	feelings

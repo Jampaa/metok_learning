@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-/// How many times each tab (Map, Backpack, Quests, Me) has been switched
+/// How many times each tab (Gallery, Backpack, Quests, Me) has been switched
 /// to. Screens watch their count to replay "when this opens" animations
 /// (Yonten waves, word cards pop in, Yonten peeks, today's lamp lights).
 class TabVisits extends Notifier<List<int>> {
