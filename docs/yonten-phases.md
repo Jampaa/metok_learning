@@ -201,7 +201,7 @@ The same Flutter code base, so this phase is configuration, compliance and store
 - [x] COPPA and GDPR-K privacy policy, a data-deletion flow in Parent Settings, and a minimal data inventory.
 - [ ] Privacy nutrition labels and the Data safety form.
 
-- [ ] **(Owner)** Lawyer review of `docs/privacy-policy.md`; fill in the store forms from `docs/data-inventory.md`.
+- [ ] **(Owner)** Lawyer review of `yonten/assets/legal/privacy.md` and `terms.md`; fill in the store forms from `docs/data-inventory.md`.
 - [ ] **(Owner)** Install the iOS platform in Xcode (`xcodebuild -downloadPlatform iOS`), then `flutter build ios` (D60).
 - [ ] **(Device)** Profile map scrolling on a mid-range Android phone.
 

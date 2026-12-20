@@ -21,6 +21,12 @@ abstract final class Routes {
   static String wordTrace(String id) => '${wordPage(id)}/trace';
   static String wordSentence(String id) => '${wordPage(id)}/sentence';
 
+  /// Legal pages and the beta notice (D79). /terms and /privacy are also
+  /// public web addresses, shown before sign-in.
+  static const terms = '/terms';
+  static const privacy = '/privacy';
+  static const beta = '/beta';
+
   /// Hidden developer screen (tokens, images, data debug); URL only.
   static const dev = '/dev';
 }

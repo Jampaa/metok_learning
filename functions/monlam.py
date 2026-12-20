@@ -29,9 +29,10 @@ BASE = "https://api-v1.monlamai.studio/api/v1"
 DICT_URL = f"{BASE}/dictionary"
 CHAT_URL = f"{BASE}/ai/chat"
 TTS_URL = f"{BASE}/text-to-speech/stream"
-# Monlam's chat model. "melong" stopped answering on 2026-10-10; "melong-2.5"
-# works. Override with MONLAM_CHAT_MODEL.
-CHAT_MODEL = os.environ.get("MONLAM_CHAT_MODEL", "melong-2.5")
+# Monlam's chat model. Monlam retires old ones with a 404 that names the
+# replacement: "melong-2.5" went by 2026-12-21 (D80). Override with
+# MONLAM_CHAT_MODEL.
+CHAT_MODEL = os.environ.get("MONLAM_CHAT_MODEL", "melong-2.8")
 MAX_CANDIDATES = 6
 
 _TIBETAN_RUN = re.compile(r"[ༀ-࿿][ༀ-࿿\s]*")

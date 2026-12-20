@@ -47,7 +47,9 @@ class _YontenAppState extends State<YontenApp> {
         child: _Precache(
           child: _BackgroundSync(
             child: BlinkClock(
-              child: PaperGrain(child: AppFrame(child: _NameGate(child: child!))),
+              child: PaperGrain(
+                child: AppFrame(child: _NameGate(child: child!)),
+              ),
             ),
           ),
         ),
@@ -68,7 +70,8 @@ class _NameGate extends ConsumerWidget {
     if (profile == null || profile.hasName) return child;
     // Its own navigator, so the text field has an overlay to work in.
     return Navigator(
-      onGenerateRoute: (_) => MaterialPageRoute<void>(builder: (_) => const NameScreen()),
+      onGenerateRoute: (_) =>
+          MaterialPageRoute<void>(builder: (_) => const NameScreen()),
     );
   }
 }

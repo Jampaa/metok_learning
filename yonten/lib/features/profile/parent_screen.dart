@@ -76,8 +76,12 @@ class _ParentScreenState extends ConsumerState<ParentScreen> {
     });
   }
 
-  Future<void> _confirmThen(String title, String body, String action,
-      Future<String> Function() run) async {
+  Future<void> _confirmThen(
+    String title,
+    String body,
+    String action,
+    Future<String> Function() run,
+  ) async {
     final ok = await showDialog<bool>(
       context: context,
       builder: (context) => Dialog(
@@ -127,21 +131,27 @@ class _ParentScreenState extends ConsumerState<ParentScreen> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 32),
           children: [
-            Row(children: [
-              SizedBox.square(
-                dimension: 52,
-                child: ToyButton(
-                  semanticLabel: 'Close parent settings',
-                  color: YColors.white,
-                  circle: true,
-                  padding: EdgeInsets.zero,
-                  onPressed: () => context.canPop() ? context.pop() : context.go(Routes.me),
-                  child: const InkIcon(InkGlyph.close, size: 28),
+            Row(
+              children: [
+                SizedBox.square(
+                  dimension: 52,
+                  child: ToyButton(
+                    semanticLabel: 'Close parent settings',
+                    color: YColors.white,
+                    circle: true,
+                    padding: EdgeInsets.zero,
+                    onPressed: () => context.canPop()
+                        ? context.pop()
+                        : context.go(Routes.me),
+                    child: const InkIcon(InkGlyph.close, size: 28),
+                  ),
                 ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(child: Text('Grown-ups only', style: YText.heading(28))),
-            ]),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text('Grown-ups only', style: YText.heading(28)),
+                ),
+              ],
+            ),
             const SizedBox(height: 24),
             _Section(
               title: 'What is $a × $b?',
@@ -165,7 +175,10 @@ class _ParentScreenState extends ConsumerState<ParentScreen> {
                   ),
                   if (_gateHint != null) ...[
                     const SizedBox(height: 10),
-                    Text(_gateHint!, style: YText.text(15, color: YColors.mutedStrong)),
+                    Text(
+                      _gateHint!,
+                      style: YText.text(15, color: YColors.mutedStrong),
+                    ),
                   ],
                 ],
               ),
@@ -388,12 +401,12 @@ class _ParentScreenState extends ConsumerState<ParentScreen> {
                     onPressed: _busy
                         ? null
                         : () => _confirmThen(
-                              'Delete all photos?',
-                              'Every photo is removed from this device and the cloud. '
-                                  'Words stay in the Backpack without pictures.',
-                              'Delete photos',
-                              ref.read(dataDeletionProvider).deletePhotos,
-                            ),
+                            'Delete all photos?',
+                            'Every photo is removed from this device and the cloud. '
+                                'Words stay in the Backpack without pictures.',
+                            'Delete photos',
+                            ref.read(dataDeletionProvider).deletePhotos,
+                          ),
                   ),
                   const SizedBox(height: 10),
                   ToyButton(
@@ -404,12 +417,12 @@ class _ParentScreenState extends ConsumerState<ParentScreen> {
                     onPressed: _busy
                         ? null
                         : () => _confirmThen(
-                              'Delete everything?',
-                              'All progress, words, stickers, photos and the account '
-                                  'are deleted. This cannot be undone.',
-                              'Delete everything',
-                              ref.read(dataDeletionProvider).deleteEverything,
-                            ),
+                            'Delete everything?',
+                            'All progress, words, stickers, photos and the account '
+                                'are deleted. This cannot be undone.',
+                            'Delete everything',
+                            ref.read(dataDeletionProvider).deleteEverything,
+                          ),
                   ),
                 ],
               ),
@@ -496,7 +509,6 @@ class _Step extends StatelessWidget {
   );
 }
 
-
 /// Who is signed in, and signing out (D76). After signing out the app
 /// shows the welcome screen.
 class _AccountSection extends ConsumerStatefulWidget {
@@ -531,7 +543,7 @@ class _AccountSectionState extends ConsumerState<_AccountSection> {
             Text(
               session.isGuest
                   ? 'This is a guest account. Signing out loses its words and progress. '
-                      'Link an account below first to keep them.'
+                        'Link an account below first to keep them.'
                   : 'Sign out on this device? Your words stay in your account.',
               style: YText.text(16),
             ),

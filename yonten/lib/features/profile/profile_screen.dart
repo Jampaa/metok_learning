@@ -58,6 +58,8 @@ class ProfileScreen extends ConsumerWidget {
             label: 'Parent Settings (Hold to unlock)',
             onUnlocked: () => context.push(Routes.parents),
           ),
+          const SizedBox(height: 14),
+          const _LegalLinks(),
         ],
       ),
     );
@@ -204,7 +206,11 @@ class _StatsGrid extends StatelessWidget {
           runSpacing: gap,
           children: [
             for (final (i, t) in tiles.indexed)
-              SizedBox(width: !three && i == 2 ? c.maxWidth : w, height: 112, child: t),
+              SizedBox(
+                width: !three && i == 2 ? c.maxWidth : w,
+                height: 112,
+                child: t,
+              ),
           ],
         );
       },
@@ -599,23 +605,28 @@ class _HoldToUnlockState extends State<HoldToUnlock>
   }
 }
 
-
 /// How to put Yonten on the home screen like an app (D76). The web app is
 /// a PWA: added to the home screen it opens full screen, with its icon.
 class _InstallGuide extends StatelessWidget {
   const _InstallGuide();
 
   static const _steps = [
-    ('iPad or iPhone (Safari)', [
-      'Open yonten.web.app in Safari.',
-      'Tap the Share button (the square with an arrow pointing up).',
-      'Choose "Add to Home Screen", then tap Add.',
-    ]),
-    ('Android (Chrome)', [
-      'Open yonten.web.app in Chrome.',
-      'Tap the menu (three dots) at the top right.',
-      'Choose "Add to Home screen" or "Install app".',
-    ]),
+    (
+      'iPad or iPhone (Safari)',
+      [
+        'Open yonten.web.app in Safari.',
+        'Tap the Share button (the square with an arrow pointing up).',
+        'Choose "Add to Home Screen", then tap Add.',
+      ],
+    ),
+    (
+      'Android (Chrome)',
+      [
+        'Open yonten.web.app in Chrome.',
+        'Tap the menu (three dots) at the top right.',
+        'Choose "Add to Home screen" or "Install app".',
+      ],
+    ),
   ];
 
   @override
@@ -627,8 +638,10 @@ class _InstallGuide extends StatelessWidget {
         children: [
           Text('Put Yonten on your home screen', style: YText.heading(22)),
           const SizedBox(height: 4),
-          Text('Then it opens like an app, full screen, with its own icon.',
-              style: YText.text(15, color: YColors.mutedStrong)),
+          Text(
+            'Then it opens like an app, full screen, with its own icon.',
+            style: YText.text(15, color: YColors.mutedStrong),
+          ),
           for (final (device, steps) in _steps) ...[
             const SizedBox(height: 12),
             Text(device, style: YText.label(17)),
@@ -640,6 +653,34 @@ class _InstallGuide extends StatelessWidget {
           ],
         ],
       ),
+    );
+  }
+}
+
+/// About this beta, Terms and Privacy (D79), small, under Parent Settings.
+class _LegalLinks extends StatelessWidget {
+  const _LegalLinks();
+
+  static const links = [
+    ('About this beta', Routes.beta),
+    ('Terms', Routes.terms),
+    ('Privacy', Routes.privacy),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return Wrap(
+      alignment: WrapAlignment.center,
+      children: [
+        for (final (label, path) in links)
+          TextButton(
+            onPressed: () => context.push(path),
+            child: Text(
+              label,
+              style: YText.text(14, color: YColors.mutedStrong, bold: true),
+            ),
+          ),
+      ],
     );
   }
 }

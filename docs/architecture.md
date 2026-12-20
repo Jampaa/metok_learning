@@ -69,7 +69,7 @@ device, at `users/{uid}/photos/{photoId}.jpg` (owner-only, images up to
 2 MB), and as a record in `users/{uid}/photos`. A word's card shows only the
 child's own photo. Gemini sees a photo only during `identify_object`, and
 the function doesn't store it. Parents can delete the photos, or all the
-child's data, from Parent Settings (Phase 11). See `docs/privacy-policy.md`.
+child's data, from Parent Settings (Phase 11). See `yonten/assets/legal/privacy.md`.
 
 ## Security
 

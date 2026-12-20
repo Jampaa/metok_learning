@@ -767,3 +767,27 @@ the `tashi-learn` project on 2026-10-10 at the owner's request.
 - **Google sign-in:** Firebase Auth only allows sign-in from listed
   domains. `yonten.web.app` must be added under Authentication → Settings
   → Authorized domains (an owner step in the console).
+
+**D79. Terms, Privacy Policy and a beta notice.** Added on 2026-10-14 at
+the owner's request.
+- **The text:** `yonten/assets/legal/terms.md` and `privacy.md` are the
+  one copy, shown in the app and at yonten.web.app/terms and /privacy
+  (public, no sign-in, for the store listings). `docs/privacy-policy.md`
+  moved there. The operator is Tenzin Jampa, an individual, until a
+  nonprofit takes over. Contact: jampa2and22@gmail.com. Still needs a
+  lawyer's review (Phase 11).
+- **Beta notice for grown-ups:** before sign-in on a device's first open.
+  It says the app is a test version, that Gemini can name objects wrongly,
+  and that Melong words may be wrong until a fluent speaker checks them.
+  "I understand" accepts the Terms and Privacy Policy. It shows again when
+  `betaNoticeVersion` goes up. Reopen it from Me: "About this beta".
+- **Not claimed yet:** the 60-scans-an-hour cap isn't built, so neither
+  document mentions it. Add it when it ships.
+
+**D80. Chat model is `melong-2.8` (revises D69).** On 2026-12-21 Monlam
+answered 404 for `melong-2.5` ("no longer available, please use
+melong-2.8"), so scans could no longer pick between dictionary meanings or
+translate a word the dictionary doesn't have. `melong-2.8` answers in the
+same format. The local Monlam key was also replaced, because the old one
+had no dictionary credits left. Production needs the new key in Secret
+Manager and a functions deploy.

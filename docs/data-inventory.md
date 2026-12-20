@@ -1,6 +1,6 @@
 # Data inventory
 
-The source of truth for the privacy policy (`docs/privacy-policy.md`),
+The source of truth for the privacy policy (`yonten/assets/legal/privacy.md`, shown in the app and at yonten.web.app/privacy),
 Apple's App Privacy details and Google Play's Data safety form. Update it
 whenever the app starts storing something new.
 
@@ -42,4 +42,4 @@ whenever the app starts storing something new.
 |---|---|
 | Google Firebase / Cloud | All of the above |
 | Google Gemini API | One photo per scan, via Cloud Functions; not stored by us |
-| Monlam AI | Tibetan words only (TTS, dictionary) |
+| Monlam AI | English and Tibetan words only (dictionary, Melong, TTS) |
