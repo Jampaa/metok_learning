@@ -40,11 +40,13 @@ class FirebasePhotoUploader implements PhotoUploader {
   }
 }
 
-/// Every photo the child takes is kept (D37).
+/// Every photo the child takes is kept (D37), except unsafe ones (D83).
 ///
 /// Each photo is saved on the device first, so it shows instantly and works
-/// offline, then uploaded. Uploads that fail (offline) wait in a queue and
-/// are retried by [drainUploads]. The device keeps the newest [keepOnDevice]
+/// offline. It's uploaded only after the scan has checked it ([approve]);
+/// a photo that isn't kid-safe is dropped without ever leaving the device
+/// ([discard], D83). Uploads that fail (offline) wait in a queue and are
+/// retried by [drainUploads]. The device keeps the newest [keepOnDevice]
 /// photos; older ones are dropped locally once they're safely uploaded.
 class PhotoStore {
   PhotoStore(this._store, {this.uploader, this.keepOnDevice = 80});
@@ -66,30 +68,40 @@ class PhotoStore {
     return v is String ? base64Decode(v) : null;
   }
 
-  /// Saves [jpeg] on the device and queues it for upload. In local mode
+  /// Saves [jpeg] on the device and queues it for upload once the scan has
+  /// checked it. In local mode
   /// (no uploader) the device copy is the only copy and is never pruned.
   Future<void> keep(String photoId, Uint8List jpeg, {String? wordId}) async {
     await _store.write(StoreKeys.photoBytes(photoId), base64Encode(jpeg));
     if (uploader != null) {
       await _setPending([..._pending.where((p) => p['id'] != photoId),
-        {'id': photoId, 'wordId': wordId}]);
+        {'id': photoId, 'wordId': wordId, 'checked': false}]);
     }
     await _prune();
   }
 
   /// Queues a photo that's already on the device (e.g. taken in local
-  /// mode) for upload.
-  Future<void> queueUpload(String photoId, {String? wordId}) async {
+  /// mode) for upload. [checked] is false while its scan is still waiting.
+  Future<void> queueUpload(String photoId, {String? wordId, bool checked = true}) async {
     if (uploader == null || local(photoId) == null) return;
     if (_pending.any((p) => p['id'] == photoId)) return;
-    await _setPending([..._pending, {'id': photoId, 'wordId': wordId}]);
+    await _setPending(
+        [..._pending, {'id': photoId, 'wordId': wordId, 'checked': checked}]);
   }
 
-  /// Remembers which word a queued photo belongs to (known after the scan).
-  Future<void> linkWord(String photoId, String wordId) => _setPending([
+  /// The scan has checked this photo, so it may be uploaded. [wordId] is
+  /// the word it shows, if one was found.
+  Future<void> approve(String photoId, {String? wordId}) => _setPending([
         for (final p in _pending)
-          p['id'] == photoId ? {...p, 'wordId': wordId} : p,
+          p['id'] == photoId ? {...p, 'wordId': wordId, 'checked': true} : p,
       ]);
+
+  /// Drops a photo that must not be kept. It was never uploaded, because
+  /// only [approve]d photos are.
+  Future<void> discard(String photoId) async {
+    await _setPending(_pending.where((p) => p['id'] != photoId).toList());
+    await _store.remove(StoreKeys.photoBytes(photoId));
+  }
 
   List<Map<String, dynamic>> get _pending {
     final v = _store.read(StoreKeys.photoUploads);
@@ -122,6 +134,7 @@ class PhotoStore {
       Future<void> Function(String photoId, String url, String? wordId) onUploaded) async {
     var done = 0;
     for (final p in List.of(_pending)) {
+      if (p['checked'] == false) continue; // its scan is still waiting
       final id = p['id'] as String;
       final url = await upload(id);
       if (url == null) break; // still offline; try again later

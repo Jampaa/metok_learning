@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
 
@@ -100,10 +101,12 @@ GoRouter buildRouter({String? status}) => GoRouter(
         onClose: () => _closeToMe(context),
       ),
     ),
-    GoRoute(
-      path: Routes.dev,
-      builder: (_, _) => DevScreen(status: status),
-    ),
+    // It can wipe a child's data, so it isn't in the published app (D81).
+    if (!kReleaseMode)
+      GoRoute(
+        path: Routes.dev,
+        builder: (_, _) => DevScreen(status: status),
+      ),
   ],
 );
 

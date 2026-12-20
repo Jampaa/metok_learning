@@ -328,6 +328,11 @@ class FirestoreUserData implements UserDataRepository {
   }
 
   @override
+  Future<void> removePhotoRecord(String photoId) async {
+    unawaited(_photos.doc(photoId).delete());
+  }
+
+  @override
   Stream<List<PhotoRecord>> watchPhotos() => _photos
       .orderBy('takenAt', descending: true)
       .snapshots()

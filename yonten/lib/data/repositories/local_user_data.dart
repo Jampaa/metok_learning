@@ -173,6 +173,15 @@ class LocalUserData implements UserDataRepository {
   }
 
   @override
+  Future<void> removePhotoRecord(String photoId) async {
+    await _store.write(StoreKeys.localPhotos, [
+      for (final e in _list(StoreKeys.localPhotos))
+        if (e['id'] != photoId) e,
+    ]);
+    _changes.add(null);
+  }
+
+  @override
   Stream<List<PhotoRecord>> watchPhotos() => _watch(() => [
         for (final e in _list(StoreKeys.localPhotos))
           PhotoRecord.fromMap(e['id'] as String, e),

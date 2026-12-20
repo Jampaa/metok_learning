@@ -44,7 +44,7 @@ class LocalImport {
     }
     for (final p in photoRecords) {
       await target.recordPhoto(p);
-      await photos.queueUpload(p.id, wordId: p.wordId);
+      await photos.queueUpload(p.id, wordId: p.wordId, checked: p.status != 'queued');
     }
     if (profile.displayName != const UserProfile().displayName) {
       await target.updateName(profile.displayName);

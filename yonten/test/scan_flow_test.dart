@@ -138,6 +138,44 @@ void main() {
     expect((await repo.watchProfile().first).progress.isDone('unit1-ka'), isTrue);
   });
 
+  test('an unsafe photo is dropped and never uploaded (D83)', () async {
+    final r = await flow([const ScanRetry('not_kid_safe')]).scan(photo);
+    await settle();
+    expect(photos.local(r.photoId), isNull);
+    expect(photos.pendingCount, 0);
+    expect(uploader.uploaded, isEmpty);
+    expect(await repo.watchPhotos().first, isEmpty);
+  });
+
+  test('a photo waiting to be checked is not uploaded before its check', () async {
+    final r = await flow([const ScanQueued()]).scan(photo);
+    // Storage works, but the scan still can't be reached.
+    final still = flow([const ScanQueued()]);
+    await still.sync(ordered);
+    await settle();
+    expect(uploader.uploaded, isEmpty);
+    expect(photos.local(r.photoId), isNotNull);
+
+    // The check says it's unsafe: gone, with its record.
+    await flow([const ScanRetry('not_kid_safe')]).sync(ordered);
+    await settle();
+    expect(uploader.uploaded, isEmpty);
+    expect(photos.local(r.photoId), isNull);
+    expect(await repo.watchPhotos().first, isEmpty);
+  });
+
+  test('while Yonten rests, a new photo is dropped and the queue waits', () async {
+    final r = await flow([const ScanResting()]).scan(photo);
+    expect(photos.local(r.photoId), isNull);
+    expect(await repo.watchPhotos().first, isEmpty);
+
+    final waiting = await flow([const ScanQueued()]).scan(photo);
+    final f = flow([const ScanResting()]);
+    expect(await f.drainQueue(ordered), 0);
+    expect(f.queuedCount, 1);
+    expect(photos.local(waiting.photoId), isNotNull);
+  });
+
   test('a queued scan still offline stays queued', () async {
     final f = flow([const ScanQueued()]);
     await f.scan(photo);

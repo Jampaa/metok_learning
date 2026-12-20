@@ -109,6 +109,16 @@ void main() {
     expect(speech(tester), "Find something to snap!");
   });
 
+  testWidgets('at the daily limit Yonten rests, kindly (D82)', (tester) async {
+    await pumpYonten(tester, scans: [const ScanResting()]);
+    await openScanner(tester);
+    await shoot(tester);
+    expect(find.text('Yonten needs a rest. Come back tomorrow!'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 6));
+    await tester.pumpAndSettle();
+    expect(speech(tester), "Find something to snap!");
+  });
+
   testWidgets('the shutter after a find starts a new scan', (tester) async {
     await pumpYonten(tester, scans: [verifiedApple]);
     await openScanner(tester);

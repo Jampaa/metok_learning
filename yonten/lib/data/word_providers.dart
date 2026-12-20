@@ -59,10 +59,7 @@ final catalogEntryProvider = FutureProvider.family<CatalogEntry?, String>(
 final remoteWordProvider = FutureProvider.family<CatalogEntry?, String>((ref, id) async {
   final lookup = ref.watch(wordLookupProvider);
   if (lookup == null) return null;
-  final local = ref.read(foundWordProvider(id)) ??
-      (await ref.read(catalogEntryProvider(id).future))?.toWord();
-  final category = (await ref.read(catalogEntryProvider(id).future))?.category;
-  return lookup(id, english: local?.english ?? id, category: category);
+  return lookup(id);
 });
 
 /// What a word page shows: the child's own Backpack word (with their
@@ -87,17 +84,17 @@ final wordViewProvider = Provider.family<FoundWord?, String>((ref, id) {
   );
 });
 
-/// Calls the `lookup_word` function. Null when there's no backend.
-typedef WordLookup = Future<CatalogEntry?> Function(String id,
-    {required String english, String? category});
+/// Calls the `lookup_word` function. Null when there's no backend. Only the
+/// id is sent: the server never takes a word's text from the app (D81).
+typedef WordLookup = Future<CatalogEntry?> Function(String id);
 
 final wordLookupProvider = Provider<WordLookup?>((ref) {
   if (!ref.watch(backendProvider).online) return null;
-  return (id, {required english, category}) async {
+  return (id) async {
     try {
       final r = await FirebaseFunctions.instanceFor(region: 'us-central1')
           .httpsCallable('lookup_word')
-          .call<Map<String, dynamic>>({'wordId': id, 'english': english, 'category': ?category})
+          .call<Map<String, dynamic>>({'wordId': id})
           .timeout(const Duration(seconds: 30));
       final w = Map<String, dynamic>.from(r.data['word'] as Map);
       // The server already decided what may be shown (`verified`).

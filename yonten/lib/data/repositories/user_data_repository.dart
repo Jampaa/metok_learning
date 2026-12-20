@@ -47,6 +47,9 @@ abstract interface class UserDataRepository {
   /// Keeps a record of every photo the child takes (D37).
   Future<void> recordPhoto(PhotoRecord photo);
 
+  /// Forgets a photo that isn't kept (D83).
+  Future<void> removePhotoRecord(String photoId);
+
   /// Newest first.
   Stream<List<PhotoRecord>> watchPhotos();
 

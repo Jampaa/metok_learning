@@ -288,6 +288,7 @@ class StubTts:
     """Placeholder clip (0.4 s of silence) for when no Monlam key is set,
     e.g. a fresh emulator. Lets the whole flow run end to end."""
 
+    placeholder = True  # silent on purpose, so it isn't cleaned
     content_type = "audio/wav"
     extension = "wav"
 

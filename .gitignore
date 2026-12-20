@@ -32,5 +32,6 @@ ui-debug.log
 
 # Python functions venv
 functions/venv/
-functions/__pycache__/
+functions/**/__pycache__/
+functions/.pytest_cache/
 functions/.secret.local

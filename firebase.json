@@ -40,6 +40,24 @@
           ]
         },
         {
+          "source": "assets/@(AssetManifest.bin|AssetManifest.bin.json|FontManifest.json)",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        {
+          "source": "assets/assets/@(data|legal)/**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        {
           "source": "canvaskit/**",
           "headers": [
             {
@@ -115,6 +133,24 @@
             {
               "key": "Cache-Control",
               "value": "public, max-age=2592000, immutable"
+            }
+          ]
+        },
+        {
+          "source": "assets/@(AssetManifest.bin|AssetManifest.bin.json|FontManifest.json)",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        },
+        {
+          "source": "assets/assets/@(data|legal)/**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
             }
           ]
         },
@@ -197,7 +233,8 @@
         "__pycache__",
         "*.log",
         ".pytest_cache",
-        "data",
+        "*.tsv",
+        "sentences_generated.json",
         "service-account*.json",
         "*.tmp"
       ]

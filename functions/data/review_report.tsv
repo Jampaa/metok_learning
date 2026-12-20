@@ -10,6 +10,700 @@ thunder	thunder	nature	བྲུག	monlam_dictionary	Several meanings; Melong's
 principal	principal	school	གཙོ་བོ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	གཙོ་བོ / གཙོ / ཙོ་བོ / མ་དངུལ
 starfish	starfish	sea	མཚོ་འབུ་སྐར་མ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	མཚོ་འབུ་སྐར་མ / སྐར་ཉ
 puppet	puppet	toys	གསང་ཐག་ལྷ་མོ	monlam_dictionary	Several meanings; Melong's pick wasn't one of them, first meaning used	གསང་ཐག་ལྷ་མོ / ཤིང་བརྙན
+answer	answer	actions	ལན་རྒྱག	monlam_llm	Melong replaced the dictionary's word	ལན་བྱེད / ལན་འདེབས་པ / ལན
+ask	ask	actions	འདྲི	monlam_llm	Melong replaced the dictionary's word	ཀུན་ནས་བསླང་བ / ཀུན་ནས་སློང / ཀུན་ནས་སློང་བ / ཀུན་སློང / གསོལ་བ / གསོལ
+break	break	actions	ཆགས	monlam_llm	Melong replaced the dictionary's word	ཆག / གཅོག་པ
+clean	clean	actions	གཙང་མ་བྱེད	monlam_llm	Melong replaced the dictionary's word	གཙང / གཙང་པ / གཙང་བ / གཙང་བྱས / དག
+close	close	actions	སྒོ་རྒྱག	monlam_llm	Melong replaced the dictionary's word	ཁ་རྒྱག / མཛའ་པོ / མཛའ / ཚུར་རོལ / ཁ་ཟུམ
+cry	cry	actions	ངུ	monlam_llm	Melong replaced the dictionary's word	ངུ་འབོད / ངུ་སྐད
+draw	draw	actions	འབྲི་བ	monlam_llm	Melong replaced the dictionary's word	གཟུགས་སུ་བརྐོད་པར་རྐོ་བ / དྲངས / དྲེན་པ / དྲེན / བྲིས་བ / ཡོངས་སུ་འདྲེན་པ
+drive	drive	actions	སྐོར་བ	monlam_llm	Melong replaced the dictionary's word	སྐུལ་ཆས / སྐུལ་འདེད / མོ་ཊར་གཏོང་བ / འབུད་པ
+drop	drop	actions	གཏོར	monlam_llm	Melong replaced the dictionary's word	ཅམ་བཞག / ཐིག / ཐིག་པ / ཐིག་ལེ / ཐིགས་པ
+feel	feel	actions	ཚོར	monlam_llm	Melong replaced the dictionary's word	མྱོང / རེག་པས་ཚོར་བ
+fix	fix	actions	བཟོ་བཅོས	monlam_llm	Melong replaced the dictionary's word	བརྟན་པོར་འཇོག་པ
+give	give	actions	སྤྲོད	monlam_llm	Melong replaced the dictionary's word	གཏང / གཏང་བ / གཏང་བར་བྱ / གཏོང / གཏོང་བ / གཏོང་བར་བགྱིད
+go	go	actions	འགྲོ	monlam_llm	Melong replaced the dictionary's word	ཀུན་ཏུ་རྒྱུ་སྟེ / གཤེགས་པ / གཤེགས / གྲོ་བར་བྱེད་པ / གྲོ་བར་འགྱུར / ཐེག་དོ
+hear	hear	actions	ཐོས	monlam_llm	Melong replaced the dictionary's word	ཁུམ / ཁུམས / གསན་པ / གསན / ཉན་པ
+hit	hit	actions	གཞུས་པ	monlam_llm	Melong replaced the dictionary's word	བརྡབ་པ / གཞུ་བ
+know	know	actions	ཤེས་པ	monlam_llm	Melong replaced the dictionary's word	ཐུགས་སུ་ཆུད་པ / མཁྱེན / ཡོངས་སུ་ཤེས་གྱུར་པ / རབ་ཏུ་རིག་པ / རབ་ཏུ་རིག་པར་བྱེད་པ / རབ་ཏུ་ཤེས་པ
+lift	lift	actions	བཏེགས	monlam_llm	Melong replaced the dictionary's word	བཏེག་པ / འདེགས་པ / ལིཔྚ / འགྱོག་འབེབས
+make	make	actions	བཟོ	monlam_llm	Melong replaced the dictionary's word	གནང / གནང་བ / ཆའ་བར་མཛད་པ / ཆའ / དུ་བྱེད / བགྱི་བ
+pay	pay	actions	སྤྲོད་པ	monlam_llm	Melong replaced the dictionary's word	འཇལ་བ
+play	play	actions	རྩེད་མོ	monlam_llm	Melong replaced the dictionary's word	གཏོང་བ / གཞས / གཏང / གཏང་བ / གཏང་བར་བྱ / གཏོང
+push	push	actions	འབུད་པ	monlam_llm	Melong replaced the dictionary's word	འཕུལ་བ
+put	put	actions	འཇོག	monlam_llm	Melong replaced the dictionary's word	གདབ / གདེབས / གནས་པར་བྱེད / གོད་པ / གོད་པར་བྱེད / གོད
+say	say	actions	བཤད་པ	monlam_llm	Melong replaced the dictionary's word	གསུང / གསུང་བ / གསུངས་པ / གསུངས / གླེངས་པ / གླེངས
+sing	sing	actions	གཞས་ལེན་པ	monlam_llm	Melong replaced the dictionary's word	གཞས་གཏོང་བ
+sit	sit	actions	སྡོད	monlam_llm	Melong replaced the dictionary's word	སིཏ / ཁོད་པ / ཁོད / བཞུགས་པ / བཞུགས / བསྡད
+speak	speak	actions	བཤད་པ	monlam_llm	Melong replaced the dictionary's word	གསུང / གསུང་བ / གསུངས་པ / གསུངས / ངག་སྨྲ / བཀའ་སྩལ་བ
+sweep	sweep	actions	ཕྱགས་པ	monlam_llm	Melong replaced the dictionary's word	ཕྱག / ཕྱག་བདར / ཕྱགས / ཕྱོགས / བྱི་དོར་བྱས / འཕྱག་པ
+take	take	actions	ལེན	monlam_llm	Melong replaced the dictionary's word	གླངས / བཞེད་པ / བཞེད / བླང / བླང་བ / བླངས
+teach	teach	actions	སློབ་པ	monlam_llm	Melong replaced the dictionary's word	ཉེ་བར་བསྟན་པར་བགྱི / བཀའ་སྩལ་བ / བཀའ་སྩལ / བསྟན་པ / བསྟན་པར་བྱ་བ / བསྟན་པར་བྱ
+think	think	actions	བསམ་བློ་གཏོང་བ	monlam_llm	Melong replaced the dictionary's word	བསམ་པར་བྱ་བ / བསམ་པར་བྱ་སྟེ / ཡོངས་རྟོག / ཡོངས་རྟོག་པ / ཡོངས་སུ་བརྟོག་པ / ཡོངས་སུ་བསམས་པ
+throw	throw	actions	གཡུག་པ	monlam_llm	Melong replaced the dictionary's word	ཕེན་པ / བཏབ་པ / བཏབ / འཕེན་པ
+wake-up	wake up	actions	ལངས	monlam_llm	Melong replaced the dictionary's word	
+animal	animal	animals	སེམས་ཅན	monlam_llm	Melong replaced the dictionary's word	ཡི་དནགས / ཐད་ཀར / དུད་འགྲོ / སྲོག་ཆགས
+barn	barn	animals	ཕྱུགས་ཁང	monlam_llm	Melong replaced the dictionary's word	འབྲུ་ཁང
+bat	bat	animals	རྒྱུག་པ	monlam_llm	Melong replaced the dictionary's word	ཕ་ཝང / དབྱུག་པ / རྩེད་རྒྱུག
+bear	bear	animals	དོམ་ཆེན	monlam_llm	Melong replaced the dictionary's word	ཁྱེར་བ / ཁྱེར / གཟུང / དོམ / བཙའ་བ / བཙའ
+burrow	burrow	animals	ས་ཁུང	monlam_llm	Melong replaced the dictionary's word	ཁུང
+cage	cage	animals	བྱ་ཁང	monlam_llm	Melong replaced the dictionary's word	ལྕགས་དྲའི་ནང་དུ་འཛུལ་བའམ་འཇུག་པ / རླུང་ཙི
+cave	cave	animals	སྲོག་ཆགས	monlam_llm	Melong replaced the dictionary's word	ཁུང / བྲག་ཕུགས
+chimpanzee	chimpanzee	animals	སྤྲེའུ	monlam_llm	Melong replaced the dictionary's word	ཅིམ་པན་ཛི
+den	den	animals	ཚང	monlam_llm	Melong replaced the dictionary's word	གཅན་གཟན་གྱི་ཚང
+dri	dri	animals	མོ	monlam_llm	Melong replaced the dictionary's word	བྲི
+elk	elk	animals	ཤ་བ	monlam_llm	Melong replaced the dictionary's word	ཡུ་རོབ་བྱང་ཕྱོགས་དང་ཨ་རི་བཅས་སུ་གནས་པའི་ཤ་བ་ཆེན་པོ་ཞིག
+giraffe	giraffe	animals	རྐྱང་སྐེ་རིང	monlam_llm	Melong replaced the dictionary's word	ཤྭ་ཁྲ་སྐེ་རིང / ཤྭ་སྐེ་རིང
+goat	goat	animals	ར་མ	monlam_llm	Melong replaced the dictionary's word	ར་ཕོ / ར
+gorilla	gorilla	animals	གོརིལ	monlam_llm	Melong replaced the dictionary's word	མི་རྒོད
+guinea-pig	guinea pig	animals	ཙིག་གུ	monlam_llm	Melong replaced the dictionary's word	ཕག་ཙིག
+hamster	hamster	animals	ཙི་ཙི	monlam_llm	Melong replaced the dictionary's word	ཕྱི་བ་འདྲ་བའི་སྲོག་ཆགས་ཁ་ཟས་འགྲམ་ཁུག་ཏུ་གསོག་མཁན་ཞིག / མཛོད་བྱི / མཛོད་ཕྱི
+kitten	kitten	animals	བྱི་ལའི་ཕྲུག	monlam_llm	Melong replaced the dictionary's word	ཞིམ་ཕྲུག
+leash	leash	animals	ཁྱི་ཐག	monlam_llm	Melong replaced the dictionary's word	འདོགས་ཐག
+mane	mane	animals	རྟ	monlam_llm	Melong replaced the dictionary's word	ཟེ་བ / རལ་པའི་ཚོགས / རྔོག་མ / ཟེ
+mole	mole	animals	ས་འབྲུག	monlam_llm	Melong replaced the dictionary's word	སྨེ་བ
+moose	moose	animals	ཤྭ་བ	monlam_llm	Melong replaced the dictionary's word	མུའུ་སེ
+panda	panda	animals	དོམ་དཀར	monlam_llm	Melong replaced the dictionary's word	དོམ་ཁྲ
+paw	paw	animals	རྐང་ལག	monlam_llm	Melong replaced the dictionary's word	སྦར་མོ
+pet	pet	animals	གཅེས་ཉར་སྲོག་ཆགས	monlam_llm	Melong replaced the dictionary's word	གཅེས་ཉར་བྱས་པའི་ཁྱི་སོགས་སྲོག་ཆགས / གཅེས་རྟེན / གཅེས་ཉར་སྲོག་ཆགས
+polar-bear	polar bear	animals	སྣེ་གཉིས་ཀྱི་དོམ་དཀར	monlam_llm	Melong replaced the dictionary's word	བྱང་སྣེའི་དོམ་དཀར / བྱང་སྣེའི་དྲེད་དཀར
+pony	pony	animals	རྟེའུ	monlam_llm	Melong replaced the dictionary's word	ཡུལ་རྟ
+puppy	puppy	animals	ཁྱི་ཕྲུག	monlam_llm	Melong replaced the dictionary's word	ཨ་ཡོ
+rhino	rhino	animals	གླང་ཆེན	monlam_llm	Melong replaced the dictionary's word	ཟེར་བའི་བསྡུས་མིང
+shell	shell	animals	སྦྲུལ	monlam_llm	Melong replaced the dictionary's word	དུང / ཕྱི་སྐོགས / གྲོན་བུ / མགྲོན་བུ / ཉ་སོག
+skunk	skunk	animals	སྲེ་མོང	monlam_llm	Melong replaced the dictionary's word	སྲེ་མོང་སྐང་ཀ / རྟེའུ་ལོ
+sloth	sloth	animals	ལེ་ལོ་ཅན	monlam_llm	Melong replaced the dictionary's word	ལེ་ལོ / གཉིད / སྡོང་འཕྱི
+squirrel	squirrel	animals	སྤྲེའུ་མཇུག་རིང	monlam_llm	Melong replaced the dictionary's word	ཐང་ལི / ནགས་བྱི
+stable	stable	animals	རྟ་ར	monlam_llm	Melong replaced the dictionary's word	བརྟན་པ / བརྟན་པོ / རྟག་བརྟན་ཐེར་ཟུག་གཡུང་དྲུང་མི་འགྱུར་བ / བརྟན་པོར་བཟོ་བ
+whisker	whisker	animals	སྨ་ར	monlam_llm	Melong replaced the dictionary's word	རྒྱ
+wolf	wolf	animals	སྤྱང་ཀི	monlam_llm	Melong replaced the dictionary's word	ཝ / སྤྱང་ཀི
+zebra	zebra	animals	རྐྱང	monlam_llm	Melong replaced the dictionary's word	རྐྱང་ཁྲ
+zoo	zoo	animals	སྲོག་ཆགས་གླིང་ཁ	monlam_llm	Melong replaced the dictionary's word	སྤྱན་གཟིགས་ཁང / སྲོག་ཆགས་གླིང་ག
+cotton-ball	cotton ball	bathroom	གཙང་ཤོག	monlam_llm	Melong replaced the dictionary's word	བལ་རིལ / སྤྲིན་རིལ
+diaper	diaper	bathroom	གཅིན་སྟན	monlam_llm	Melong replaced the dictionary's word	ཕྲུ་གུའི་གཅིན་གདན / ཆུ་སྟན
+drain	drain	bathroom	ཆུ་འགྲོ	monlam_llm	Melong replaced the dictionary's word	ཆུ་འཐེན་པ
+first-aid-kit	first aid kit	bathroom	སྨན་སྒམ	monlam_llm	Melong replaced the dictionary's word	ཐོག་མའི་བཅོས་ཀའི་ཡོ་ཆས
+hair-dryer	hair dryer	bathroom	སྐྲ་སྐེམ	monlam_llm	Melong replaced the dictionary's word	སྐྲ་སྦུད
+medicine	medicine	bathroom	སྨན་ཁང	monlam_llm	Melong replaced the dictionary's word	གསོ་པ / སྨན / གསོ་རིག་སྨན་རྫས
+pill	pill	bathroom	སྨན་རིལ	monlam_llm	Melong replaced the dictionary's word	སྨན་གྱི་རིལ་བུ / སྨན་རིལ
+plaster	plaster	bathroom	གྱང་ལྡེབས	monlam_llm	Melong replaced the dictionary's word	ཞལ་བ / སྦྱིལ་མོ / སྦྱར་སྨན / ཞལ་འདམ
+plunger	plunger	bathroom	གསང་སྤྱོད་འཇིབ	monlam_llm	Melong replaced the dictionary's word	ཕུ་མདའི་སྲུབ་ཤིང / འགྱིག་འཇིབ
+razor	razor	bathroom	སྐྲ་གྲི	monlam_llm	Melong replaced the dictionary's word	སྤུ་གྲི / སྐྲ་གྲི / སྨར་གྲི
+shampoo	shampoo	bathroom	སྐྲ་འཁྲུད་བྱེད	monlam_llm	Melong replaced the dictionary's word	སྐྲ་འཁྲུད་ལྡེ་གུ / སྐྲ་འཁྲུད་ཆུ / སྐྲ་འཁྲུད་ཟིལ་ཆུ / ཤམ་པུ
+shower	shower	bathroom	ཁྲུས་ཆས	monlam_llm	Melong replaced the dictionary's word	སྦྲང་ཆར / ཐོལ་ཆར / ཁྲུས་ཟེགས
+tissue	tissue	bathroom	གཙང་ཤོག	monlam_llm	Melong replaced the dictionary's word	སྒྲིག་འཛུགས / ཕུང་གྲུབ
+toilet	toilet	bathroom	གསང་སྤྱོད	monlam_llm	Melong replaced the dictionary's word	ཁྲུས་ཀྱི་ཡོ་ཆས / ཆབ་གཞོང / འདུག་སྟབས་ཆབ་གཞོང
+toilet-paper	toilet paper	bathroom	གཙང་ཤོག	monlam_llm	Melong replaced the dictionary's word	དྲིལ་ཤོག / བཙོག་ཕྱིས་ཤོག་བུ / འབྱིད་ཤོག / གཙང་ཤོག
+tweezers	tweezers	bathroom	སྐམ་པ	monlam_llm	Melong replaced the dictionary's word	སྐམ་ཆུང / ཆ་སྟ
+washbasin	washbasin	bathroom	གདོང་འཁྲུད་སྣོད	monlam_llm	Melong replaced the dictionary's word	ངོ་གཞོང / ངོ་བཀྲུ་གཞོང / ཆུ་འབབ་ངོ་གཞོང / ཁྲུས་གཞོང
+cradle	cradle	bedroom	ཕྲུ་གུ་སྙལ་ཁྲི	monlam_llm	Melong replaced the dictionary's word	ཕྲུ་གུ་སྙལ་ས / ཁྱོགས་སྒྲོམ
+crib	crib	bedroom	ཉལ་ཁྲི	monlam_llm	Melong replaced the dictionary's word	ཁ་ར / བྱིས་སྒྲོམ
+dresser	dresser	bedroom	གྱོན་ཆས་སྒམ	monlam_llm	Melong replaced the dictionary's word	རྨ་དཀྲིས་རྒྱག་མཁན
+hammock	hammock	bedroom	བར་དཔྱང་མལ་ཁྲི	monlam_llm	Melong replaced the dictionary's word	བར་དཔྱང་མལ་སྟེགས
+laundry	laundry	bedroom	གོས་བཀྲུ་ས	monlam_llm	Melong replaced the dictionary's word	གོས་བཀྲུ་ཁང
+quilt	quilt	bedroom	ཉལ་གདན	monlam_llm	Melong replaced the dictionary's word	ཕོ་ཁེབས / ཉལ་ཁེབས
+sheet	sheet	bedroom	ཉལ་གདན	monlam_llm	Melong replaced the dictionary's word	རེའུ་མིག / བྲེ་ཁ
+sleeping-bag	sleeping bag	bedroom	ཉལ་ཆས	monlam_llm	Melong replaced the dictionary's word	ཉལ་ཁུགཉལ་ཕད / ཉལ་ཕད / ཉལ་ཁུག
+slippers	slippers	bedroom	ཉལ་ལྷམ	monlam_llm	Melong replaced the dictionary's word	འདྲུད་ལྷམ
+teddy-bear	teddy bear	bedroom	ཀྲེ་ཀྲི	monlam_llm	Melong replaced the dictionary's word	ཀྲེ་ཀྲི་དོམ་ཕྲུག
+canary	canary	birds	བྱ་སེར་ཆུང	monlam_llm	Melong replaced the dictionary's word	སེར་ཆུང
+duckling	duckling	birds	ངང་ཕྲུག	monlam_llm	Melong replaced the dictionary's word	ཆུ་བྱའི་བྱ་ཕྲུག
+falcon	falcon	birds	བྱ་ཁྲ	monlam_llm	Melong replaced the dictionary's word	ཁྲ
+hawk	hawk	birds	བྱ་རྒོད	monlam_llm	Melong replaced the dictionary's word	
+hummingbird	hummingbird	birds	བྱིའུ་སྦྲང་མ	monlam_llm	Melong replaced the dictionary's word	སྦྲང་བྱེའུ
+nightingale	nightingale	birds	ཁུ་བྱུག	monlam_llm	Melong replaced the dictionary's word	སྐད་སྙན་བྱེའུ
+ostrich	ostrich	birds	རྔ་མོང་བྱ	monlam_llm	Melong replaced the dictionary's word	བྱ་ཨོ་སི་ཏྲི་ཅི / རྔ་མོང་བྱ་ཆེན / བྱ་རྔ་མོང
+penguin	penguin	birds	པེང་གྱུན	monlam_llm	Melong replaced the dictionary's word	བྱ་ཆེན་པེང་གྱུན / བྱ་ཁྱེའུ / མཚོ་བྱ་པེང་གུན
+raven	raven	birds	ཁྭ་ཏ	monlam_llm	Melong replaced the dictionary's word	རྔམ་ཟ་བྱེད་པ
+sparrow	sparrow	birds	བྱིའུ	monlam_llm	Melong replaced the dictionary's word	མཆིལ་པ / མཆིལ་བ
+stork	stork	birds	ཆུ་བྱ་དཀར་པོ	monlam_llm	Melong replaced the dictionary's word	རྐང་ཤིང / མཚོ་བྱ་དཀར་མོ
+back	back	body	རྒྱབ	monlam_llm	Melong replaced the dictionary's word	ཕྱིར་སྣུར / སླར / ཕྱིར / རྒྱབ་སྐྱོར་བྱེད་པ / ཚོས་མདོག་ནག་པོ
+bruise	bruise	body	རྨ་ཁ	monlam_llm	Melong replaced the dictionary's word	སྐྱི་གཤུད / སྨུག་ཐིག
+chest	chest	body	བྲང་ཁོག	monlam_llm	Melong replaced the dictionary's word	ཆ་སྒམ / དངུལ་སྒམ / བྲང་ཁ
+chin	chin	body	མ་ནེ	monlam_llm	Melong replaced the dictionary's word	མས་ལེ / མ་ལེ
+dimple	dimple	body	འཛུམ་མོ	monlam_llm	Melong replaced the dictionary's word	འཛུམ་ཀྱོང / མཛེས་ཀོང
+feet	feet	body	རྐང་པ	monlam_llm	Melong replaced the dictionary's word	ཞབས / རྐང་པའི་མང་ཚིག
+mustache	mustache	body	ཁ་སྤུ	monlam_llm	Melong replaced the dictionary's word	ཨ་ར
+ponytail	ponytail	body	སྐྲ་ལྟག་པ	monlam_llm	Melong replaced the dictionary's word	སྐྲ་ལྟག་འཆིང༌
+shin	shin	body	རྐང་པའི་ངར་གདོང	monlam_llm	Melong replaced the dictionary's word	ངར་གདོང
+smile	smile	body	ཛུམ་མདངས	monlam_llm	Melong replaced the dictionary's word	གད་མོ་དགོད / དགོད་པར་བྱ / དགོད་པར་བྱའོ / དགོད / བགད / ཛུམ་པར་བྱེད
+tear	tear	body	མིག་ཆུ	monlam_llm	Melong replaced the dictionary's word	མཆི་མ
+teeth	teeth	body	སོ	monlam_llm	Melong replaced the dictionary's word	ཡི་མང་ཚིག
+wound	wound	body	རྨ	monlam_llm	Melong replaced the dictionary's word	རྨ་ཁ
+blouse	blouse	clothes	སྟོད་ཐུང	monlam_llm	Melong replaced the dictionary's word	འོག་འཇུག
+boots	boots	clothes	ལྷམ	monlam_llm	Melong replaced the dictionary's word	མགྲོན་ཁང་གི་སྟང་ལྟུང་རྒྱུག་མཁན
+bow	bow	clothes	སྐྲ་གཞུ	monlam_llm	Melong replaced the dictionary's word	བཏུད / གཞུ
+bra	bra	clothes	ནང་འོག་འཇུག	monlam_llm	Melong replaced the dictionary's word	ལ་ལྟོས / ནུ་ཁེབས / བྲང་ཁེབས / ནུ་ཤུབ
+button	button	clothes	གློག་མཐེབ	monlam_llm	Melong replaced the dictionary's word	མཐེབ་གཅུས / མཐེབ་ཅུ / སྒྲོག་གུ
+denim	denim	clothes	གོས་ཐུང	monlam_llm	Melong replaced the dictionary's word	ཌི་ནིམ་རས་ཆ
+dress	dress	clothes	གྱོན་ཆས	monlam_llm	Melong replaced the dictionary's word	ན་བཟའ / གསོལ་བ / གསོལ / གྱོན་བྱེད / གྱོན
+embroidery	embroidery	clothes	འཚེམ་དྲུབས་གྱོན་ཆས	monlam_llm	Melong replaced the dictionary's word	འཚེམ་དྲུབས
+fabric	fabric	clothes	གྱོན་ཆས	monlam_llm	Melong replaced the dictionary's word	རས་ཆ / བཏགས་མ
+fur	fur	clothes	སྤུ	monlam_llm	Melong replaced the dictionary's word	གྲ་རྒྱན
+hairband	hairband	clothes	སྐྲ་འཆིང་ཞྭ་མོ	monlam_llm	Melong replaced the dictionary's word	སྐྲ་འཆིང
+heel	heel	clothes	ལྷམ	monlam_llm	Melong replaced the dictionary's word	རྟིང་པ
+hem	hem	clothes	གོས་ཀྱི་མཐའ	monlam_llm	Melong replaced the dictionary's word	གོས་ཀྱི་མཐའ་ལྕགས
+hood	hood	clothes	གོས་ཀྱི་མགོ་ཁེབས	monlam_llm	Melong replaced the dictionary's word	མོ་གསར་གྱི་དུས་སྐབས / གདེངས་ཞྭ / འཕྲུལ་ཁེབས
+hoodie	hoodie	clothes	སྟོད་གོས	monlam_llm	Melong replaced the dictionary's word	ཞྭ་སྦྱར་སྟོད་གོས
+jacket	jacket	clothes	སྟོད་ཐུང	monlam_llm	Melong replaced the dictionary's word	སྟོད་གོས / རྫེམས་སྟོད
+kimono	kimono	clothes	གྱོན་ཆས	monlam_llm	Melong replaced the dictionary's word	ཀི་མོ་ནོ / ལྗར་གོས
+knitting-needle	knitting needle	clothes	སྐུད་པའི་མདའ	monlam_llm	Melong replaced the dictionary's word	ལྕགས་མདའ
+leather	leather	clothes	ཀོ་བ	monlam_llm	Melong replaced the dictionary's word	མཉེད་ཀོ
+lining	lining	clothes	ནང་གོས	monlam_llm	Melong replaced the dictionary's word	ནང་ཤ
+pocket	pocket	clothes	ཁུག་མ	monlam_llm	Melong replaced the dictionary's word	ཁཱ་སྒྲོམ / སྦ་ཁུག
+poncho	poncho	clothes	པོན་ཆོ	monlam_llm	Melong replaced the dictionary's word	པོན་ཅོ
+ribbon	ribbon	clothes	སྐྲ་གདན	monlam_llm	Melong replaced the dictionary's word	བ་དན / ཆིངས
+ring	ring	clothes	མཛུབ་དཀྲིས	monlam_llm	Melong replaced the dictionary's word	གདུབ་བུ / དྲིལ་གྲགས / སོར་གདུབ
+sari	sari	clothes	གྱོན་ཆས	monlam_llm	Melong replaced the dictionary's word	སཱ་རི
+shoelace	shoelace	clothes	ལྷམ་ཐག	monlam_llm	Melong replaced the dictionary's word	ལྷམ་སྒྲོག
+shoes	shoes	clothes	ལྷམ	monlam_llm	Melong replaced the dictionary's word	ལྷམ་གོག
+shorts	shorts	clothes	གོས་ཐུང	monlam_llm	Melong replaced the dictionary's word	
+sneakers	sneakers	clothes	ལྷམ	monlam_llm	Melong replaced the dictionary's word	འཇབ་ལྷམ
+sole	sole	clothes	ལྷམ	monlam_llm	Melong replaced the dictionary's word	གཅིག་པུ / གཅིག་པུར / ཁོ་ན / བའ་ཞིག
+sweater	sweater	clothes	སྟོད་ཐུང	monlam_llm	Melong replaced the dictionary's word	ཨུ་སུའི་སྟོད་ཐུང / སྦ་ལན
+t-shirt	t-shirt	clothes	སྟོད་ཐུང	monlam_llm	Melong replaced the dictionary's word	དབྱིབས་སྟོད་ཐུང
+thimble	thimble	clothes	མཛུབ་མོའི་རྟེན་ཆས	monlam_llm	Melong replaced the dictionary's word	མཛུབ་རྟེན
+tie	tie	clothes	སྐེ་རགས	monlam_llm	Melong replaced the dictionary's word	བསྡམས / སྡོམ་པ / སྡོམ / སྡོམས་པ / སྡོམས / འཆིང་བ
+uniform	uniform	clothes	ལས་གོས	monlam_llm	Melong replaced the dictionary's word	ལས་ཞྭ་ལས་གོས / སྒྲིག་ཆས / སྒྲིགས་གོས / ལས་གོས
+yarn	yarn	clothes	སྐུད་པ	monlam_llm	Melong replaced the dictionary's word	སྣལ་མ
+beige	beige	colors	སྣམ་བུ་སྐྱ་བོ	monlam_llm	Melong replaced the dictionary's word	སྣམ་བུ་དཀར་པོ
+light-blue	light blue	colors	སྔོ་སྐྱ	monlam_llm	Melong replaced the dictionary's word	སྔོ་སི
+navy	navy	colors	མཚོ་སྔོན་པོ	monlam_llm	Melong replaced the dictionary's word	མཚོ་དམག
+pink	pink	colors	ཟིང་སྐྱ	monlam_llm	Melong replaced the dictionary's word	
+violet	violet	colors	མུ་མེན་མདོག	monlam_llm	Melong replaced the dictionary's word	མུ་མེན་མེ་ཏོག
+beautiful	beautiful	describing words	མཛེས་པོ	monlam_llm	Melong replaced the dictionary's word	བཀྲ་བ / མཛོད / ལྷུན་པོ / སྡུག་པ / མཛེས་པ་བཟང་པོ
+bitter	bitter	describing words	ཁ་བ	monlam_llm	Melong replaced the dictionary's word	ཁྭ་བ / ཁ་བ / མཁོན་འཛིན་གྱི / ཁ་ཏིག
+curly	curly	describing words	སྒོར་མོ	monlam_llm	Melong replaced the dictionary's word	སུ་ལུ
+dark	dark	describing words	མུན	monlam_llm	Melong replaced the dictionary's word	སྨག / སྨག་རུམ / མུན་པ་ཅན / ནག་ཁུང
+fast	fast	describing words	མགྱོགས་པོ	monlam_llm	Melong replaced the dictionary's word	གསོ་སྦྱོང / མགྱོགས་མྱུར / མགྱོགས་པོར / མྱུར་བ / མགྱོགས་པོ / སྨྱུང་གནས་ལེན་པ
+full	full	describing words	ཁེངས་པ	monlam_llm	Melong replaced the dictionary's word	ཆ་ཚང / ཚང / ཚང་བ / རྒྱས་པ / རྒྱས / ཆ་ཚང་གི
+funny	funny	describing words	དགོད་བྲོ	monlam_llm	Melong replaced the dictionary's word	ལ་ལྟོས
+healthy	healthy	describing words	བདེ་ཐང	monlam_llm	Melong replaced the dictionary's word	གནོད་མེད / བདེ་པོ་ཐང་པོ
+little	little	describing words	ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	ཉུང / ཅུང་ཟད་མི / ཉི་ཚེ་བ / ཉུང་ངུ / ཉུང་བ
+loud	loud	describing words	སྐད་ཆེན་པོ	monlam_llm	Melong replaced the dictionary's word	སྐད་སྒྲ་ཆེན་པོ
+old	old	describing words	རྒས་པ	monlam_llm	Melong replaced the dictionary's word	རྙིང་བ / རྒན་པ / རྒན / རྙིང་པ / རྒན་གོག
+pretty	pretty	describing words	མཛེས་པོ	monlam_llm	Melong replaced the dictionary's word	སྙིང་རྗེ་པོ
+right	right	describing words	འགྲིག	monlam_llm	Melong replaced the dictionary's word	གཡས / ཕྱིན་ཅི་མ་ལོག / ཕྱིན་ཅི་མ་ལོག་པ / བཟང / བཟང་པོ / བཟང་བ
+ripe	ripe	describing words	སྨིན་པོ	monlam_llm	Melong replaced the dictionary's word	སྨིན་པའི
+sad	sad	describing words	སེམས་སྐྱོ	monlam_llm	Melong replaced the dictionary's word	ཡིད་སྐྱོའི
+salty	salty	describing words	ཚྭ་བ	monlam_llm	Melong replaced the dictionary's word	ལན་ཚ་བ / ལན་ཚྭ་བ / ཚྭ་ཁུ / མགྲེ
+sick	sick	describing words	ན་བ	monlam_llm	Melong replaced the dictionary's word	ནད་པ
+smart	smart	describing words	གྲུང་པོ	monlam_llm	Melong replaced the dictionary's word	དྲག་པོ
+spicy	spicy	describing words	ཚ་བ	monlam_llm	Melong replaced the dictionary's word	སྨན་སྣ་ཅན
+strong	strong	describing words	སྟོབས་ཆེན	monlam_llm	Melong replaced the dictionary's word	ཆེས་སྦོམ / ཤུགས་དྲག / ཐུག་པོ / དྲག་པོ / ཤེད་ཤུགས་ཅན
+thirsty	thirsty	describing words	སྐོམ་པ	monlam_llm	Melong replaced the dictionary's word	སྐོམ་དད་ཅན
+tired	tired	describing words	ཐང་ཆད་པ	monlam_llm	Melong replaced the dictionary's word	ངལ་ཞིང་དུབ་པའི
+ugly	ugly	describing words	མདོག་མི་སྡུག་པ	monlam_llm	Melong replaced the dictionary's word	མདོག་ཉེས་པོ
+young	young	describing words	གཞོན་པ	monlam_llm	Melong replaced the dictionary's word	གཞོན་ནུ / གཞོན / གཞོན་ནུར་གྱུར་པ / གཞོན་པ
+cocoa	cocoa	drinks	ཀོ་ཀོ	monlam_llm	Melong replaced the dictionary's word	ཀོ་ཀོའི་འབྲས་བུའི་ཕྱེ་མ / ཀོ་ཁོ
+drink	drink	drinks	བཏུང་བྱ	monlam_llm	Melong replaced the dictionary's word	ཐུང / བཏུང་བ / འཐུང་བ / འཐུང་པ
+juice	juice	drinks	ཁུ་བ	monlam_llm	Melong replaced the dictionary's word	ཤིང་ཏོག་གི་ཁུ་བ / སིལ་ཁུ
+lemonade	lemonade	drinks	ལིམ་བུའི་ཁུ་བ	monlam_llm	Melong replaced the dictionary's word	སྐྱུར་འབྲས་ཀྱི་བཏུང་བ / ལིམ་བུའི་བཏུང་བ
+smoothie	smoothie	drinks	ཤིང་ཏོག་བཏུང་བ	monlam_llm	Melong replaced the dictionary's word	ཤིང་ཏོག་ལྡེ་གུའི་བཏུང་བ
+soda	soda	drinks	ཆུ་བུལ	monlam_llm	Melong replaced the dictionary's word	བུལ་ཏོག
+drone	drone	electronics	ཌོ་རོན་གནམ་གྲུ་ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	སྦྲང་མ་ཕོ / ཌོ་རོན་གནམ་གྲུ
+game-console	game console	electronics	བརྙན་རྩེད་འཕྲུལ་ཆས	monlam_llm	Melong replaced the dictionary's word	བརྙན་རྩེད་ཡོ་ཆས
+generator	generator	electronics	གློག་སྐྲུན་འཕྲུལ་འཁོར	monlam_llm	Melong replaced the dictionary's word	བསྐྱེད་པར་བྱེད་པ / བསྐྱེད་པར་མཛད་པ / སྐྱེད་བྱེད / སྐྱེད་མཁན / གློག་འདོན་འཕྲུལ / སྐམ་གློག་འཕྲུལ་འཁོར
+light-bulb	light bulb	electronics	གློག་བཞུ	monlam_llm	Melong replaced the dictionary's word	ཤེལ་རྡོག
+memory-card	memory card	electronics	དྲན་ཤེས་བྱང་བུ	monlam_llm	Melong replaced the dictionary's word	གསོག་འཇོག་བྱང་བུ
+microphone	microphone	electronics	སྐད་སྒྲ་འཛིན་ཆས	monlam_llm	Melong replaced the dictionary's word	སྒྲ་སྐྱེད་གློག་རླབས / སྐད་སྦུག
+mobile-phone	mobile phone	electronics	ཁ་པར	monlam_llm	Melong replaced the dictionary's word	འགྲུལ་འཁྱེར་ཁ་པར
+monitor	monitor	electronics	གློག་ཀླད	monlam_llm	Melong replaced the dictionary's word	བྱ་ར་བྱ་རིམ / མངོན་ཆས / ལྟ་ཆས / ཉེན་བརྡ་གཏོང་མཁན / བྱ་རའི་མེ་ལོང
+satellite-dish	satellite dish	electronics	འཕྲིན་གཏོང་སྡེར	monlam_llm	Melong replaced the dictionary's word	འཁོར་སྡེར / འཕྲིན་སླང
+smartphone	smartphone	electronics	ཁ་པར	monlam_llm	Melong replaced the dictionary's word	སྤྱོད་བདེའི་ཁ་པར
+video-camera	video camera	electronics	བརྙན་ལེན་ཆས	monlam_llm	Melong replaced the dictionary's word	བརྙན་འཕྲིན་ལེན་ཆས / བརྙན་ལེན་པར་ཆས
+excited	excited	feelings	དགའ་པོ	monlam_llm	Melong replaced the dictionary's word	རྒོད་ཅིང / རྒོད
+fear	fear	feelings	སྐྲག	monlam_llm	Melong replaced the dictionary's word	ཇིགས / ཉམ་ང་བ / དངང / དོགས་པ / དོགས / སྐྲག
+feeling	feeling	feelings	ཚོར་སྣང	monlam_llm	Melong replaced the dictionary's word	ཚོར་བ / ཚོར་བའི་ཕུང་པོ
+friendly	friendly	feelings	མཛའ་མཐུན	monlam_llm	Melong replaced the dictionary's word	མཛའ་པོ / མཛའ་བ / མཛའ / གྲོགས་འབྲེལ་ཅན / གྲོགས་པོ་ལྟ་བུ་མཛའ་པོ
+grateful	grateful	feelings	བཀའ་དྲིན་ཚོར་བ	monlam_llm	Melong replaced the dictionary's word	བྱས་པ་བཟོ་བ / བཀའ་དྲིན་གཟོ་བ / བཀའ་དྲིན་དྲན་ཤེས་ཅན
+hurt	hurt	feelings	ན་ཟུག	monlam_llm	Melong replaced the dictionary's word	རྨས་སྐྱོན
+jealous	jealous	feelings	ཕྲག་དོག	monlam_llm	Melong replaced the dictionary's word	བཀའ་གཉན་ཅན / ཕྲག་དོག་ཅན
+lonely	lonely	feelings	ཁེར་རྐྱང	monlam_llm	Melong replaced the dictionary's word	གྲོགས་མེད་གཅིག་པུ
+nervous	nervous	feelings	འཚབ་པ	monlam_llm	Melong replaced the dictionary's word	དབང་རྩའི
+pain	pain	feelings	ན་ཟུག	monlam_llm	Melong replaced the dictionary's word	སྡུག་བསྔལ / གཟེར / ཉམས་པ / ཟུག་རྔུ / ན་བ་ཚ་ཅན / ན་ཚ
+proud	proud	feelings	ང་རྒྱལ	monlam_llm	Melong replaced the dictionary's word	ང་རྒྱལ་དང་བཅས་པ / ང་རྒྱལ་དུ་འགྱུར་བ / རློམ་སེམས་སུ་བྱེད་བརྙས་པར་བྱེད / རློམ་སེམས་སུ་བྱེད / ང་རྒྱལ་ཅན / ཁེངས་དྲེགས་ཅན
+upset	upset	feelings	སེམས་སྐྱོ་བ	monlam_llm	Melong replaced the dictionary's word	ཁ་སྦུབ་སློག་པ
+almond	almond	food	བད་མ	monlam_llm	Melong replaced the dictionary's word	བད་དམ / ཨལ་མོན
+beef	beef	food	ཤ	monlam_llm	Melong replaced the dictionary's word	བ་གླང་གི་ཤ
+biscuit	biscuit	food	བག་ལེབ	monlam_llm	Melong replaced the dictionary's word	ཏན་ཤིང
+brownie	brownie	food	བག་ལེབ	monlam_llm	Melong replaced the dictionary's word	འགོ་བའི་ལྷ
+burger	burger	food	བྷར་གྷར	monlam_llm	Melong replaced the dictionary's word	བར་གྷར
+candy	candy	food	ཀ་ར	monlam_llm	Melong replaced the dictionary's word	ཁན་ཌ
+cashew	cashew	food	ཀཱ་ཇུ	monlam_llm	Melong replaced the dictionary's word	ཀཱ་ཇུ་སྡོང་པོ
+cereal	cereal	food	འབྲུ་རིགས	monlam_llm	Melong replaced the dictionary's word	འབྲུ
+chicken	chicken	food	བྱ་མོ	monlam_llm	Melong replaced the dictionary's word	བྱིའུ་ཕྲུག / ཁྱིམ་བྱ
+cookie	cookie	food	བག་ལེབ	monlam_llm	Melong replaced the dictionary's word	ཏན་ཤིང་བག་ལེབ
+cracker	cracker	food	བག་ལེབ	monlam_llm	Melong replaced the dictionary's word	ཤོག་པག
+curry	curry	food	ཁ་རི	monlam_llm	Melong replaced the dictionary's word	སྨན་སྣ་དང་སྒ་སེར་བརྒྱབ་པའི་ཚོད་མ་ཁུ་བ་ཅན་གྱི་སྤྱི་མིང
+dal	dal	food	ཟས	monlam_llm	Melong replaced the dictionary's word	གཞི་གྲངས་མཛོད་ཀྱི་དོ་དམ་སྐད་རིགས
+dessert	dessert	food	མངར་ཟས	monlam_llm	Melong replaced the dictionary's word	འཇུ་ཟས
+doughnut	doughnut	food	བག་སྒོར	monlam_llm	Melong replaced the dictionary's word	བག་སྒོར་ཌོ་ནཊ
+fried-rice	fried rice	food	བརྔོས་མ	monlam_llm	Melong replaced the dictionary's word	
+gum	gum	food	ལྕེ་ལྡག	monlam_llm	Melong replaced the dictionary's word	སོ་རྙིལ
+ham	ham	food	ཤ	monlam_llm	Melong replaced the dictionary's word	རྐང་ཤ / བརླ་ཀྲུམ
+jam	jam	food	སིལ་ལྡག	monlam_llm	Melong replaced the dictionary's word	སིལ་འདག / སིལ་ལྡག
+kebab	kebab	food	ཤ་ཀ་བབ	monlam_llm	Melong replaced the dictionary's word	ཀ་བབ
+ketchup	ketchup	food	ཀེ་ཅབ྄	monlam_llm	Melong replaced the dictionary's word	ཅབ / ཀེ་ཅབ
+lollipop	lollipop	food	ལྕེ་ལྡག	monlam_llm	Melong replaced the dictionary's word	ཐུར་སྦྲང / ལོ་ལི་པོབ
+mashed-potato	mashed potato	food	ཞོག་ཁོག	monlam_llm	Melong replaced the dictionary's word	ཞོག་ཁོག་སྣུར་མ / ཞོག་འདག
+meal	meal	food	ཟས	monlam_llm	Melong replaced the dictionary's word	བག
+momo	momo	food	མོག་མོག	monlam_llm	Melong replaced the dictionary's word	མོ་མོག
+pancake	pancake	food	ཁུ་རམ་བག་ལེབ	monlam_llm	Melong replaced the dictionary's word	ཁུར་བའི་རིགས་ཤིག / ཁུ་ར
+peanut	peanut	food	སྲན་མ	monlam_llm	Melong replaced the dictionary's word	རྒྱ་གྲོ་མ / བ་དམ
+pickle	pickle	food	སྐྱུར་ཚལ	monlam_llm	Melong replaced the dictionary's word	སྙལ་ཚལ
+pie	pie	food	བག་ལེབ	monlam_llm	Melong replaced the dictionary's word	བེ་རེག
+salad	salad	food	ཚལ་ལེབ	monlam_llm	Melong replaced the dictionary's word	གྲང་ཚལ
+sauce	sauce	food	སྤོད	monlam_llm	Melong replaced the dictionary's word	སྤོད་སྨན
+snack	snack	food	ཁ་ཟས་ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	ཁ་ཟས་སྟབས་བདེ / ཞལ་ཏོག
+soy-sauce	soy sauce	food	སྲན་མའི་ཁུ་བ	monlam_llm	Melong replaced the dictionary's word	སྲན་སྣུམ
+spring-roll	spring roll	food	གོ་རེ་ལྟེབ་མ	monlam_llm	Melong replaced the dictionary's word	ལྟེབ་གོར
+stew	stew	food	ཐུག་པ	monlam_llm	Melong replaced the dictionary's word	དལ་བུས་འཚོད་པ
+toast	toast	food	བག་ལེབ	monlam_llm	Melong replaced the dictionary's word	མེ་བཤུར་བཏང་བའི་བག་ལེབ / གོར་སོབ་བསྲེགས་མ / བཀྲ་ཤིས་མཉེས་དག
+vinegar	vinegar	food	སྐྱུར	monlam_llm	Melong replaced the dictionary's word	ཚུའུ / བྲོ་སྐྱུར
+walnut	walnut	food	སྟར་ཀ	monlam_llm	Melong replaced the dictionary's word	སྟར་སྡོང / སྟར་ག
+apricot	apricot	fruits	སེའུ	monlam_llm	Melong replaced the dictionary's word	ཅུ་ལི / མངར་ཁམ
+avocado	avocado	fruits	ཤིང་ཏོག་ཨ་བོ་ཁ་ཌོ	monlam_llm	Melong replaced the dictionary's word	ཤིང་ཏོག་ཨེ་ཝོ་་ཌོ / ཤིང་ཏོག་ཨ་ཝོ་ཁ་བྲོ
+berry	berry	fruits	ཤིང་ཏོག	monlam_llm	Melong replaced the dictionary's word	ལུམ་འབྲས
+coconut	coconut	fruits	ཀོ་ཀོ་ནཊ	monlam_llm	Melong replaced the dictionary's word	བེ་ཏའི་འབྲས་བུ / བེ་ཏ
+date	date	fruits	རྒུན་འབྲུམ	monlam_llm	Melong replaced the dictionary's word	ཚེས་གྲངས
+grapefruit	grapefruit	fruits	གམ་བུ་ར	monlam_llm	Melong replaced the dictionary's word	གམ་བུ་རའི་རིགས་ཀྱི་ཤིང་འབྲས་ཤིག
+lemon	lemon	fruits	སྐྱུར་འབྲས	monlam_llm	Melong replaced the dictionary's word	གམ་བུ་ར / ཀུ་ཤུ
+lime	lime	fruits	སྐྱུར་རྩི	monlam_llm	Melong replaced the dictionary's word	ལྗང་སྐྱ / རྡོ་ཐལ / སྐྱུར་སིལ
+mulberry	mulberry	fruits	འོ་སེའུ	monlam_llm	Melong replaced the dictionary's word	འོ་སེ / སྲིན་ཤིང / དར་ཤིང
+passion-fruit	passion fruit	fruits	སེར་ཤིང་འབྲས	monlam_llm	Melong replaced the dictionary's word	མྱ་ངན་ཤིང་འབྲས
+pear	pear	fruits	ཀུ་ཤུ	monlam_llm	Melong replaced the dictionary's word	ལི / ཆང་བ་ལི
+persimmon	persimmon	fruits	ཁམ་བུ	monlam_llm	Melong replaced the dictionary's word	པར་སི་མོན་ཤིང་འབྲས / ཨ་མྲ་འབྲ་གོ
+pit	pit	fruits	རྡོག་པོ	monlam_llm	Melong replaced the dictionary's word	ཁུང / རླུབས / ས་དོང
+plum	plum	fruits	ལི	monlam_llm	Melong replaced the dictionary's word	པ་ལམ / ཅུ་ལི / པ་ལུམ / པཱ་ལམ
+strawberry	strawberry	fruits	སྟར་ཀ	monlam_llm	Melong replaced the dictionary's word	འབྲི་ཏ་ས་འཛིན
+tangerine	tangerine	fruits	ཚ་ལུམ	monlam_llm	Melong replaced the dictionary's word	ཊཻན་ཇི་རིན་ཚ་ལུམ
+watermelon	watermelon	fruits	ཆུ་མེལ	monlam_llm	Melong replaced the dictionary's word	ཆུ་ཀུ་བ / ཆུ་ག་གོན
+apricot-tree	apricot tree	garden	ཁམ་བུའི་སྡོང་པོ	monlam_llm	Melong replaced the dictionary's word	
+blossom	blossom	garden	མེ་ཏོག	monlam_llm	Melong replaced the dictionary's word	ཁ་བྱེ་བ / ཁ་བྱེ / ཁ་འབྱེ / ཁ་འབྱེད / ཁ་འབྱེས / བཞད་པ
+bud	bud	garden	མེ་ཏོག	monlam_llm	Melong replaced the dictionary's word	ཐེའུ
+bush	bush	garden	ཤིང་ཕྲན་ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	ཤིང་ཕྲན
+daisy	daisy	garden	མེ་ཏོག	monlam_llm	Melong replaced the dictionary's word	ལུག་མིག
+farm	farm	garden	ཞིང་ཁ	monlam_llm	Melong replaced the dictionary's word	གྲོང་གསེབ་ས་ཁུལ
+fern	fern	garden	སྤང་རྩྭ	monlam_llm	Melong replaced the dictionary's word	སྐྱེད་མ
+fertilizer	fertilizer	garden	ལུད	monlam_llm	Melong replaced the dictionary's word	ཚྭ་ལུད
+flower-bed	flower bed	garden	མེ་ཏོག་ལྡུམ་ར	monlam_llm	Melong replaced the dictionary's word	མེ་ཏོག་སྟེགས་བུ
+fountain	fountain	garden	ཆུ་མིག	monlam_llm	Melong replaced the dictionary's word	ཆུ་གཏོར / ཆུ་མིག
+garden	garden	garden	ལྡུམ་རྭ	monlam_llm	Melong replaced the dictionary's word	སྐྱེད་ཚལ / ལྡུམ་ར / ལྡུམ་རྭ / མེ་ཏོག་ལྡུམ་ར
+hay	hay	garden	རྩྭ་སྐྱ	monlam_llm	Melong replaced the dictionary's word	སྐྱ་རྩྭ
+hedge	hedge	garden	ཤིང་གི་ར་བ	monlam_llm	Melong replaced the dictionary's word	ཤིང་ཕྲན་གྱི་ར་བ / མ་འཛུགས་ཉེན་སྐྱོབ
+hose	hose	garden	ཆུ་སྦུག	monlam_llm	Melong replaced the dictionary's word	ཤ་སྦྱར
+ivy	ivy	garden	ལྕུག་མ	monlam_llm	Melong replaced the dictionary's word	ཤིང་ད་བྱིད
+jasmine	jasmine	garden	མེ་ཏོག་བར་ཤ་ཀ	monlam_llm	Melong replaced the dictionary's word	བར་ཤ་ཀ / མ་ལི་ཀ / མཱ་ལི་ཀ / མལ་ལི་ཀ / ཛ་ཏཱི / སྣ་མ
+juniper	juniper	garden	ཤུག་པ	monlam_llm	Melong replaced the dictionary's word	ཤུར་པ / ཤུག་སྡོང
+lavender	lavender	garden	ལི་ཤི	monlam_llm	Melong replaced the dictionary's word	ཤིང་སྤོས
+lily	lily	garden	མེ་ཏོག་པདྨ	monlam_llm	Melong replaced the dictionary's word	མེ་ཏོག་ཀུ་མུ་ད / ལུག་མཉེ་མེ་ཏོག / ལུག་མཉེ
+log	log	garden	ཤིང་དུམ	monlam_llm	Melong replaced the dictionary's word	ཉིན་ཐོ
+marigold	marigold	garden	སེར་ཆེན	monlam_llm	Melong replaced the dictionary's word	གུར་ཀུམ་མེ་ཏོག / མེ་ཏོག་སེར་ཆེན
+pebble	pebble	garden	རྡེའུ	monlam_llm	Melong replaced the dictionary's word	རྡི / རྡེའུ / ཆུ་རྡེའུ
+petal	petal	garden	མེ་ཏོག་གི་འདབ་མ	monlam_llm	Melong replaced the dictionary's word	དབ་མ / ལོ / མེ་ཏོག་གི་འདབ་མ
+pine-cone	pine cone	garden	ཤིང་གི་འབྲས་བུ	monlam_llm	Melong replaced the dictionary's word	ཐང་འབྲུ
+poplar	poplar	garden	སྦྱར་ལྕུག	monlam_llm	Melong replaced the dictionary's word	སྦྱར་ཤིང་ཞེས་ཤིང་གི་རིགས་ཤིག / སྦྱར་པ / མ་གལ / སྦྱར་བ
+poppy	poppy	garden	མེ་ཏོག	monlam_llm	Melong replaced the dictionary's word	ཉལ་ཐ་མེ་ཏོག
+pruning-shears	pruning shears	garden	གཅོད་བྱེད	monlam_llm	Melong replaced the dictionary's word	གེལ་ཆན
+rake	rake	garden	རྐོ་བྱེད	monlam_llm	Melong replaced the dictionary's word	གཡག་པ
+rock	rock	garden	རྡོ	monlam_llm	Melong replaced the dictionary's word	བྲག་རི
+rose	rose	garden	མེ་ཏོག་རྒྱ་སེ	monlam_llm	Melong replaced the dictionary's word	རྒྱ་སེ
+sprinkler	sprinkler	garden	ཆུ་གཏོར་བྱེད	monlam_llm	Melong replaced the dictionary's word	འཐོར་ཆུ་གཏོར་བྱེད
+stem	stem	garden	སྡོང་པོའི་ཡུ་བ	monlam_llm	Melong replaced the dictionary's word	ཡུ་བ / སྡོང་པོ
+tree	tree	garden	ཤིང	monlam_llm	Melong replaced the dictionary's word	སྡོང་འགྲེམས / ལྗོན་ཤིང / ཤིང / ཤིང་ལྗོན / ཡལ་ག་གེལ / ལྕང་མ
+trunk	trunk	garden	སྣ་རིང	monlam_llm	Melong replaced the dictionary's word	ཤིང་སྡོང་གི་གཞུང་རྟ / ཟོག་སྒྲོམ / ལམ་ཆས་སྒམ
+tulip	tulip	garden	མེ་ཏོག་ཊུ་ལིབ	monlam_llm	Melong replaced the dictionary's word	ཊུ་ལིབ་མེ་ཏོག / ཐིའུ་བཀླུབས་མེ་ཏོག
+vegetable-garden	vegetable garden	garden	སྔོ་ཚལ་ལྡུམ་རྭ	monlam_llm	Melong replaced the dictionary's word	སྔོ་ཚལ་ལྡུམ་ར
+vine	vine	garden	ལྕུག་མ	monlam_llm	Melong replaced the dictionary's word	ཁྲི་ཤིང / ཤིང་གི་ལྕུག་མ / འཁྲི་ཤིང
+watering-can	watering can	garden	ཆུ་བླུག་སྣོད	monlam_llm	Melong replaced the dictionary's word	ཆུ་ཊིན
+wheelbarrow	wheelbarrow	garden	འོར་འདྲེན་སྒམ་ཆུང	monlam_llm	Melong replaced the dictionary's word	འོར་འདྲེན་ལག་འཁོར
+altar	altar	home	མཆོད་སྒྲོམ	monlam_llm	Melong replaced the dictionary's word	མཆོད་ཁྲི / མཆོད་ཤོམ
+attic	attic	home	ཐོག་ཁང་ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	ཐོག་འོག་ཁང་ཆུང
+backpack	backpack	home	རྒྱབ་ཁུག	monlam_llm	Melong replaced the dictionary's word	རྒྱབ་ཕད
+bag	bag	home	ཁུག་མ	monlam_llm	Melong replaced the dictionary's word	རྒྱབ་ཁུག / སྒྱེ
+balcony	balcony	home	སྒོ་ཁྱམས	monlam_llm	Melong replaced the dictionary's word	མདའ་གཡབ / བཅད་ཤག / གཡབ
+beam	beam	home	ཀ་བ	monlam_llm	Melong replaced the dictionary's word	ཟེར་པ / ཟེར / འོད་མདངས
+bench	bench	home	རྐུབ་སྟེགས	monlam_llm	Melong replaced the dictionary's word	ཁྲིམས་དཔོན་ལྷན་ཚོགས / རྐུབ་ཀྱག་ནར་མོ
+book	book	home	དེབ	monlam_llm	Melong replaced the dictionary's word	དཔེ་དེབ / དཔེ་ལྡེབ / གླེགས་བམ / གླེགས / དཔེ་ཆ / དེབ
+bookshelf	bookshelf	home	དཔེ་སྒྲོམ	monlam_llm	Melong replaced the dictionary's word	ཡིག་གདང / དཔེ་སྒྲོམ
+box	box	home	སྒམ	monlam_llm	Melong replaced the dictionary's word	རྒྱ་ནག་ནང་ཕྱི་རྒྱལ་བཙན་ཤུགས་ལ་གྱེན་ལོག་བྱེད་པོ
+bulb	bulb	home	གློག་བཞུ	monlam_llm	Melong replaced the dictionary's word	ཤེལ་རྡོག
+cabinet	cabinet	home	སྒམ	monlam_llm	Melong replaced the dictionary's word	བཀའ་ཤག / ནང་སྲིད་ལས་ཁུངས
+carpet	carpet	home	ས་གདན	monlam_llm	Melong replaced the dictionary's word	རུམ / གྲུམ་གདན
+closet	closet	home	གོས་སྒམ	monlam_llm	Melong replaced the dictionary's word	སྒེར་ཤག
+door-handle	door handle	home	སྒོ་འཛིན	monlam_llm	Melong replaced the dictionary's word	སྒོ་ལུང
+fireplace	fireplace	home	ཐབ་ཀ	monlam_llm	Melong replaced the dictionary's word	མེ་ཁུང
+floor	floor	home	ཐིལ	monlam_llm	Melong replaced the dictionary's word	མཐིལ་ཞལ / ཐོག་ངོས
+flower-pot	flower pot	home	མེ་ཏོག་བུམ་པ	monlam_llm	Melong replaced the dictionary's word	མེ་ཏོག་ཁོག་མ
+fly-swatter	fly swatter	home	འབུ་སོད	monlam_llm	Melong replaced the dictionary's word	
+frame	frame	home	སྒྲོམ	monlam_llm	Melong replaced the dictionary's word	ལྡེབ / སྒྲོམ་གཞི / བཟོ་དབྱིབས / མཐའ་སྒྲོམ
+garage	garage	home	མོ་ཊ་འཇོག་ས	monlam_llm	Melong replaced the dictionary's word	མོ་ཊ་འཇོག་ཁང / སྣུམ་འཁོར་འཇོག་ཁང / འཁོར་མཛོད
+hanger	hanger	home	གོས་འགེལ	monlam_llm	Melong replaced the dictionary's word	དཔྱང་གསོད་ལས་མི / གོས་རྡང
+heater	heater	home	དྲོད་སྒམ	monlam_llm	Melong replaced the dictionary's word	ཚ་ཐབ / དྲོད་ཆས / དྲོད་འདོན་ཆས
+hook	hook	home	གཟེར་བུ	monlam_llm	Melong replaced the dictionary's word	ལྕགས་ཀྱུ
+iron	iron	home	ལྕགས་སྒྲོག	monlam_llm	Melong replaced the dictionary's word	ལྕགས / ཚ་ནོན
+laundry-basket	laundry basket	home	གོས་འཁྲུད་སྣོད	monlam_llm	Melong replaced the dictionary's word	གོས་འཁྲུད་སི་ར
+light	light	home	གློག་སྒྲོན	monlam_llm	Melong replaced the dictionary's word	ཨོད / གསལ་སྒྲོན / ཡང / གདངས / གསལ
+magazine	magazine	home	དུས་དེབ	monlam_llm	Melong replaced the dictionary's word	ཚག་པར / རྫས་ཁང / བརྙན་དེབ / དུས་དེབ
+nail	nail	home	གཟེར	monlam_llm	Melong replaced the dictionary's word	སེན / གཟེར / སེན་མོ / ལྕགས་འཛེར
+picture	picture	home	པར་རིས	monlam_llm	Melong replaced the dictionary's word	དྲ་པར / པར་རིས / ཡིག་རྟགས་ཕྲེང་གཞི་གྲངས་བརྗོད་པ / རི་མོ / ཚབ་བརྙན
+plant	plant	home	རྩི་ཤིང	monlam_llm	Melong replaced the dictionary's word	གདབ / གདེབས / གཙུགས / ཐེབས / དེབས་པ / དེབས
+plug	plug	home	གློག་ཁེབས	monlam_llm	Melong replaced the dictionary's word	ཁ་ཏིག / གློག་གི་རྩབ་ཕུར / བསྒར་སྣེ
+porch	porch	home	སྒོ་ཁྱམས	monlam_llm	Melong replaced the dictionary's word	ཀ་ཕིབས
+purse	purse	home	ཁུག་མ	monlam_llm	Melong replaced the dictionary's word	དངུལ་ཁུག
+radiator	radiator	home	དྲོད་སེལ་འཕྲུལ་ཆས	monlam_llm	Melong replaced the dictionary's word	ཁྱབ་འགྱེད་ཡོ་ཆས / དྲོད་སེལ་ཆས
+remote-control	remote control	home	རྒྱང་འཛིན	monlam_llm	Melong replaced the dictionary's word	རྒྱང་སྦྲེལ་ཚོད་འཛིན / རྒྱང་བཀོལ / རྒྱང་བཀོལ་ཡོ་ཆས
+room	room	home	ཁང་པ	monlam_llm	Melong replaced the dictionary's word	ཁང་མིག
+socket	socket	home	གློག་སྒམ	monlam_llm	Melong replaced the dictionary's word	སྒྲོག་མཐུད་ཡི་གེ / འཁོར་མིག / བསྒར་གདན
+speaker	speaker	home	སྒྲ་སྡུད་འཕྲུལ་ཆས	monlam_llm	Melong replaced the dictionary's word	སྨྲ་བ་པོ / སྨྲ་པ / གཏམ་བཤད་བྱེད་པོ / སྨྲ་རྗོད་མཁས་པ / གྲོས་དཔོན / སྒྲ་སྒམ
+step	step	home	སྐས་ཀ	monlam_llm	Melong replaced the dictionary's word	གོམ / གོམ་པ་སྤོ་བ
+string	string	home	ཐག་པ	monlam_llm	Melong replaced the dictionary's word	ཕྲེང / ཡིག་ཕྲེང / སྐུད་པ
+suitcase	suitcase	home	སྒམ	monlam_llm	Melong replaced the dictionary's word	འགྲུལ་སྒམ
+switch	switch	home	གློག་སྒྲོན	monlam_llm	Melong replaced the dictionary's word	མཐུད་འཁོར / སྒྱུར་བ / ལྕུག་མ / གློག་གཅོད / གློག་སྒོ / གཏོང་འཛིན
+torch	torch	home	སྒྲོན་མེ	monlam_llm	Melong replaced the dictionary's word	དཔལ་འབར
+umbrella	umbrella	home	ཆར་གདུགས	monlam_llm	Melong replaced the dictionary's word	གདུགས / ཆར་གདུགས
+vacuum-cleaner	vacuum cleaner	home	རྔུབ་འཕྲུལ	monlam_llm	Melong replaced the dictionary's word	རྔུབ་ཕྱགས / རླུང་རྔུབ་ཐལ་འཕྱག
+wall-clock	wall clock	home	རྩིག་ངོས་ཆུ་ཚོད	monlam_llm	Melong replaced the dictionary's word	རྩིགས་དགལ་ཆུ་ཚོད
+bug	bug	insects	འབུ	monlam_llm	Melong replaced the dictionary's word	འདྲེ་ཤིག
+caterpillar	caterpillar	insects	འབུ་སྔོན་པོ	monlam_llm	Melong replaced the dictionary's word	སྔོ་འབུ
+centipede	centipede	insects	སྦྲུལ་འབུ་རིང་པོ	monlam_llm	Melong replaced the dictionary's word	རྟ་བླ / འབུ་རྐང་བརྒྱ་ལག་བརྒྱ
+cockroach	cockroach	insects	འབུ་ནག	monlam_llm	Melong replaced the dictionary's word	ཞུ་ལུ་མ
+cocoon	cocoon	insects	སྐོགས་ཐུམ	monlam_llm	Melong replaced the dictionary's word	ཚང་འབུའི་སྐོགས་ཐུམ
+dragonfly	dragonfly	insects	འབུ་སྦྲང་མ	monlam_llm	Melong replaced the dictionary's word	ཆུ་སྲིན་རྒྱལ་མོ / འབུ་བླ་མ་མ་ཎི
+earthworm	earthworm	insects	འབུ་སྲིན	monlam_llm	Melong replaced the dictionary's word	བྷུ་ལ་ཏ
+flea	flea	insects	ཤིག	monlam_llm	Melong replaced the dictionary's word	ལྗི་བ / ཁྱི་ཤིག
+fly	fly	insects	སྦྲང་བུ	monlam_llm	Melong replaced the dictionary's word	ཤ་སྦྲང
+mosquito	mosquito	insects	སྦྲང་བུ	monlam_llm	Melong replaced the dictionary's word	དུག་སྦྲང
+slug	slug	insects	སྐྱོགས་འབུ	monlam_llm	Melong replaced the dictionary's word	སྐྱོགས་འབུ་རྩྭ་འཇོམས / གསར་འགྱུར་གནད་བསྡུས
+snail	snail	insects	འབུ་སྐྱོགས	monlam_llm	Melong replaced the dictionary's word	འབུ་ལྕོགས་ལྟོ / འབུ་སྐྱོགས་ལྟོ / ན་བུན་བུ་མོ
+spider-web	spider web	insects	སྡོམ་རྭ	monlam_llm	Melong replaced the dictionary's word	
+termite	termite	insects	གྲོག་མ	monlam_llm	Melong replaced the dictionary's word	གྲོག་མ་དཀར་པོ / གྲོག་དཀར
+wasp	wasp	insects	སྦྲང་བུ	monlam_llm	Melong replaced the dictionary's word	པོ་ཏོང་མ
+worm	worm	insects	འབུ	monlam_llm	Melong replaced the dictionary's word	མུག་འབུ / སྲིན་བུ / འབུ
+actor	actor	jobs	འཁྲབ་སྟོན་པ	monlam_llm	Melong replaced the dictionary's word	བྱེད་པ་པོ / བྱེད་པོ / རོལ་མོ / གློག་བརྙན་སོགས༽འཁྲབ་མཁན / ཟློས་གར་བ
+banker	banker	jobs	དངུལ་ཁང་ལས་བྱེད	monlam_llm	Melong replaced the dictionary's word	དངུལ་ཁང་ལས་འཛིན / དངུལ་ཁང་དོ་དམ་པ
+boss	boss	jobs	ལས་ཀ་བྱེད་མཁན	monlam_llm	Melong replaced the dictionary's word	མགོ་འཛིན་དང་པོ / དཔོན་པོ / དཔོན
+chef	chef	jobs	མ་བྱན	monlam_llm	Melong replaced the dictionary's word	མ་བྱན་ཆེན་མོ
+cleaner	cleaner	jobs	གཙང་མ་བྱེད་མཁན	monlam_llm	Melong replaced the dictionary's word	སྦྱོང་བྱེད / གད་པ
+cook	cook	jobs	མ་བྱན	monlam_llm	Melong replaced the dictionary's word	བཙོ་བ / བཙོ / བཙོས / མར་ཆེན / ཚོད / ཟས་བཟོ་བ
+engineer	engineer	jobs	བཟོ་མཁན	monlam_llm	Melong replaced the dictionary's word	སྣེ་ཁྲིད / བཟོ་བཀོད་མཁན
+gardener	gardener	jobs	ལྡུམ་ར་བཟོ་མཁན	monlam_llm	Melong replaced the dictionary's word	མེ་ཏོག་འདེབས་ལས་པ / ལྡུམ་ར་པ
+guide	guide	jobs	ལམ་སྟོན	monlam_llm	Melong replaced the dictionary's word	ཡོངས་སུ་འདྲེན་པ / ཕྱོགས་སྟོན / དེད་དཔོན / མཁན་པ / ཁྲིད་པ
+journalist	journalist	jobs	གསར་འགོད་པ	monlam_llm	Melong replaced the dictionary's word	གསར་འགོད་ལས་རིགས་པ
+judge	judge	jobs	ཁྲིམས་དཔོན	monlam_llm	Melong replaced the dictionary's word	གཅད་པ / གཅད / གཅོད་པ / གཅོད / བཅད / ཐག་གཅོད་བྱེད་པ
+leader	leader	jobs	འགོ་ཁྲིད	monlam_llm	Melong replaced the dictionary's word	ཡོངས་འདྲེན་པ / ཡོངས་སུ་འདྲེན་པ / རབ་ཏུ་འདྲེན་པ / རྗེ་བོ / རྣམ་པར་འདྲེན་པ / འགོ་ཁྲིད་མཁན
+librarian	librarian	jobs	དཔེ་མཛོད་ཁང་གི་ལས་བྱེད	monlam_llm	Melong replaced the dictionary's word	དཔེ་མཛོད་པ / དཔེ་མཛོད་དོ་དམ་པ
+manager	manager	jobs	འགན་འཛིན	monlam_llm	Melong replaced the dictionary's word	དོ་དམ་ཆས / གཉེར་པ / འགོ་འཛིན / གཉེར་དཔོན / དོ་དམ་པ
+mechanic	mechanic	jobs	འཕྲུལ་ཆས་བཟོ་མཁན	monlam_llm	Melong replaced the dictionary's word	འཕྲུལ་ཆས་ཀྱི / འཕྲུལ་ཆས་བཟོ་པ
+pharmacist	pharmacist	jobs	སྨན་པ	monlam_llm	Melong replaced the dictionary's word	སྨན་སྦྱོར་ལག་ལེན་པ / སྨན་སྡེབ་པ / སྨན་སྦྱོར་བ
+plumber	plumber	jobs	ཆུ་ལམ་བཟོ་མཁན	monlam_llm	Melong replaced the dictionary's word	ཆུ་ལམ་བཟོ་སྒྲིག་པ
+scientist	scientist	jobs	ཚན་རིག་པ	monlam_llm	Melong replaced the dictionary's word	ཚན་རིག་མཁས་པ
+translator	translator	jobs	སྐད་སྒྱུར་བ	monlam_llm	Melong replaced the dictionary's word	ཡིག་སྒྱུར་ཆས / ལོ་ཙཚ་བ / ལོ་ཙཱ་བ
+vet	vet	jobs	ཕྱུགས་སྨན་པ	monlam_llm	Melong replaced the dictionary's word	ཕྱུགས་ནད་སྨན་པ
+blender	blender	kitchen	འཁྱུད་བྱེད	monlam_llm	Melong replaced the dictionary's word	བསྲེ་བྱེད
+can-opener	can opener	kitchen	ལྕགས་ཀྲིན་ཁ་འབྱེད	monlam_llm	Melong replaced the dictionary's word	ལྕགས་ཀྲིན་ཁ་འབྱེད་ཆས
+chair	chair	kitchen	རྐུབ་སྟེགས	monlam_llm	Melong replaced the dictionary's word	རྐུབ་ཀྱག / ཞབས་སྟེགས / ཁྲིའུ
+dish-rack	dish rack	kitchen	སྡེར་སྒྲོམ་ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	སྡེར་སྒྲོམ
+dishcloth	dishcloth	kitchen	སྡེར་མ་འཁྲུད་བྱེད	monlam_llm	Melong replaced the dictionary's word	སྡེར་མ་འཁྲུད་རས
+dishwasher	dishwasher	kitchen	སྡེར་ཆས	monlam_llm	Melong replaced the dictionary's word	སྡེར་འཁྲུད / ཕོར་འཁྲུད་འཕྲུལ / སྡེར་མ་འཁྲུད་ཆས
+drawer	drawer	kitchen	འཐེན་སྒམ	monlam_llm	Melong replaced the dictionary's word	ཤུད་སྒམ / ཤུད་ཅོགའཐེན་གཞོང / འཐེན་གཞོང / ཤུར་ཅོག
+dustpan	dustpan	kitchen	འཕྱག་མ	monlam_llm	Melong replaced the dictionary's word	འཕྱག་ལེན
+flask	flask	kitchen	ཚ་དམ	monlam_llm	Melong replaced the dictionary's word	ཤེལ་བུམ / དམ་བི
+freezer	freezer	kitchen	འཁྱགས་སྒམ	monlam_llm	Melong replaced the dictionary's word	གྲང་སྒམ་རིགས་ཤིག / གྲང་སྒྲོམ / འཁྱགས་ཁང
+glass	glass	kitchen	ཆུ་ཤེལ	monlam_llm	Melong replaced the dictionary's word	ཤེལ
+jar	jar	kitchen	དཀར་ཡོལ	monlam_llm	Melong replaced the dictionary's word	བུམ་པ
+jug	jug	kitchen	ཆུ་རྐྱན	monlam_llm	Melong replaced the dictionary's word	རྐྱན
+lighter	lighter	kitchen	ཐབ་ཀྱི་མེ་ཆ	monlam_llm	Melong replaced the dictionary's word	མེ་ཆ
+lunch-box	lunch box	kitchen	གུང་ཟས་སྒམ	monlam_llm	Melong replaced the dictionary's word	
+microwave	microwave	kitchen	ཐབ་ཆས	monlam_llm	Melong replaced the dictionary's word	ཕྲ་རླབས / རླབས་ཕྲན
+mixer	mixer	kitchen	བསྲེ་སྦྱོར་འཕྲུལ་ཆས	monlam_llm	Melong replaced the dictionary's word	སྲེ་སྦྱོར་འཕྲུལ་འཁོར / དཀྲུག་འཕྲུལ / སྲེ་སྦྱོར་འཕྲུལ་ཆས
+mop	mop	kitchen	ཕྱགས་མ	monlam_llm	Melong replaced the dictionary's word	རྔ་ཕྱགས / འདྲུད་ཕྱིས / རྡོག་ཕྱིས
+mortar	mortar	kitchen	རྡོ་གཏུན	monlam_llm	Melong replaced the dictionary's word	སྒོག་ཏིང
+mug	mug	kitchen	ཕོར་པ	monlam_llm	Melong replaced the dictionary's word	མོག
+oven	oven	kitchen	ཐབ་ཀ	monlam_llm	Melong replaced the dictionary's word	ཐབ / ས་ཐབ / སྲེག་སྒམ
+pan	pan	kitchen	སྣོད་ཆེན	monlam_llm	Melong replaced the dictionary's word	
+pepper-shaker	pepper shaker	kitchen	ཕོ་རིས་བླུག་སྣོད	monlam_llm	Melong replaced the dictionary's word	ཕོ་རིས་དཀྲུག་བྱེད
+pitcher	pitcher	kitchen	ཆུ་བླུག་སྣོད	monlam_llm	Melong replaced the dictionary's word	རྡོ་གཅལ་འདིང་བྱེད / སྤོ་ལོ་གཡུག་མཁན
+rice-cooker	rice cooker	kitchen	འབྲས་བཙོ་སྣོད	monlam_llm	Melong replaced the dictionary's word	གློག་རྡིག
+rolling-pin	rolling pin	kitchen	བག་ལེབ་སྒྲིལ་བྱེད	monlam_llm	Melong replaced the dictionary's word	སྒྲིལ་ཤིང / རྒྱུག་རིལ / རྡལ་དབྱུགབསྒྲིལ་ཤིང
+sieve	sieve	kitchen	ཚགས་ཁྲོལ	monlam_llm	Melong replaced the dictionary's word	ཁྲོལ་བུ
+sink	sink	kitchen	ཁྲུས་གཞོང	monlam_llm	Melong replaced the dictionary's word	ནུབ་པ
+skewer	skewer	kitchen	ཤ་འཛིན་བྱེད	monlam_llm	Melong replaced the dictionary's word	ཤ་འཛིན
+spatula	spatula	kitchen	སྦྱིལ་མོ	monlam_llm	Melong replaced the dictionary's word	སྦྱིལ་ཐུར
+sponge	sponge	kitchen	སྤྲིན་པ	monlam_llm	Melong replaced the dictionary's word	མཚོ་བལ / མཉེན་གཟུགས་སྲོག་ཆགས
+steamer	steamer	kitchen	རླངས་བཙོས	monlam_llm	Melong replaced the dictionary's word	རླངས་ཤུགས་གྲུ
+tap	tap	kitchen	ཆུ་གཏོར་མགོ	monlam_llm	Melong replaced the dictionary's word	ཀ་ལའི་མགོ
+tea-bag	tea bag	kitchen	ཇ་ཐུམ	monlam_llm	Melong replaced the dictionary's word	ཇ་ཁུག / ཐུམ་སྦང་ཇ
+toaster	toaster	kitchen	བག་ལེབ་བཤུར་ཆས	monlam_llm	Melong replaced the dictionary's word	བག་སྲེག་བཟོ་ཆས / བཤུར་ཆས / གོར་སོབ་སྲེག་ཐབ
+towel	towel	kitchen	ལག་ཕྱིས	monlam_llm	Melong replaced the dictionary's word	ཨ་ཅོར / པགས་རས / ལག་ཕྱིས
+tray	tray	kitchen	སྡེར་མ	monlam_llm	Melong replaced the dictionary's word	ཤིང་ཁྲོལ
+whisk	whisk	kitchen	དཀྲུག་བྱེད	monlam_llm	Melong replaced the dictionary's word	གཡབ་ཕྱགས
+wok	wok	kitchen	ཐབ་སླང	monlam_llm	Melong replaced the dictionary's word	ཚལ་སླང
+accordion	accordion	music	མཛུབ་གནོན་སྦུད་པ	monlam_llm	Melong replaced the dictionary's word	མཛུབ་གནོན་སྦུད་བྱིངས / ལག་སྦྲེང
+band	band	music	རོལ་ཆ་ཚོགས	monlam_llm	Melong replaced the dictionary's word	སྡུད་ལམ་ཚོགས / འཆིང་ཐགསྡེམ་ཐག / སྒྲོག་ཐག / སྡུད་ལམ་ཚོ / འཆིང་ཐག
+choir	choir	music	གླུ་གཞས་རུ་ཁག	monlam_llm	Melong replaced the dictionary's word	མཆོད་དབྱངས་རུ་ཁག
+concert	concert	music	གླུ་གཞས་འདུ་འཛོམས	monlam_llm	Melong replaced the dictionary's word	གྲོས་མཐུན / རོལ་དབྱངས་འདུ་འཛོམས
+guitar	guitar	music	སྒྲ་སྙན	monlam_llm	Melong replaced the dictionary's word	སྒྲ་སྙན་རྒྱུད་དྲུག་མ / རྒྱུད་དྲུག / གྷི་ཊར
+harp	harp	music	སྒྲ་སྙན	monlam_llm	Melong replaced the dictionary's word	ཧར་ཕ / མཛུབ་བཀྲབ་རྒྱུད་མང / གཞུ་སྦྲེང
+piano	piano	music	པི་ཡ་ནོ	monlam_llm	Melong replaced the dictionary's word	རྣོ་སྦྲེང
+rhythm	rhythm	music	རོལ་དབྱངས	monlam_llm	Melong replaced the dictionary's word	སྒྲ་གདངས་བཅད་མཚམས་ཅན་གྱི་སྙན་རྩོམ / དབྱངས་འགྲོས
+tambourine	tambourine	music	སིལ་སྙན་རྔ་ལེབ	monlam_llm	Melong replaced the dictionary's word	སིལ་ཁྲོལ་རྔ་ལེབ / ཁྲོལ་རྔ༌ / སིལ་རྔ
+triangle	triangle	music	སྒྲ་སྙན་གྲུ་གསུམ	monlam_llm	Melong replaced the dictionary's word	གྲུ་གསུམ་མ / ཟུར་གསུམ་མ
+trumpet	trumpet	music	ཏྲམ་བུ	monlam_llm	Melong replaced the dictionary's word	ཏྲམ་དུང / ཏྲམ་གླིང / འཁྱིལ་དུང་ཆུང་བ
+air	air	nature	རླུང	monlam_llm	Melong replaced the dictionary's word	རླུང་ཁམས / འཕྲིན་ལམ
+bank	bank	nature	དངུལ་ཁང	monlam_llm	Melong replaced the dictionary's word	ངོགས / ཇུག་ངོགས / དངུལ་ཁང / དངུལ་ཁང༌
+cliff	cliff	nature	བྲག་རི	monlam_llm	Melong replaced the dictionary's word	བྲག་ཁ / བྲག་གཡང
+crystal	crystal	nature	ཁ་བ	monlam_llm	Melong replaced the dictionary's word	མན་ཤེལ / ཤེལ / ཆུ་ཤེལ / དྭངས་ཤེལ
+frost	frost	nature	བ་མོ	monlam_llm	Melong replaced the dictionary's word	སད / བ་མོ་འབབ་པ / བ་མོ / སད་བབས
+gem	gem	nature	རིན་ཆེན	monlam_llm	Melong replaced the dictionary's word	ནོར་བུ
+hail	hail	nature	སེར་བ	monlam_llm	Melong replaced the dictionary's word	སེར་བ་འབབ་པ
+horizon	horizon	nature	མཐའ་མཚམས	monlam_llm	Melong replaced the dictionary's word	གནམ་ས་འཕྲད་མཚམས
+land	land	nature	ས་གཞི	monlam_llm	Melong replaced the dictionary's word	ས / རྩྭ་ཐང / ས་གཞི
+nature	nature	nature	རང་བྱུང་ཁམས	monlam_llm	Melong replaced the dictionary's word	རང་བཞིན / ངང / ངོ་བོ་ཉིད
+planet	planet	nature	གཟའ་སྐར	monlam_llm	Melong replaced the dictionary's word	གདོན / རྒྱུ་སྐར / གཟའ / གཡོ་སྐར
+shore	shore	nature	མཚོ་ངོགས	monlam_llm	Melong replaced the dictionary's word	ངོགས
+storm	storm	nature	རླུང་འཚུབ	monlam_llm	Melong replaced the dictionary's word	དྲག་ཆར་རླུང་འཚུབ་རྒྱག་པ / དྲག་དམར
+tide	tide	nature	རྒྱ་མཚོའི་རླབས	monlam_llm	Melong replaced the dictionary's word	དུས་རླབས
+universe	universe	nature	འཇིག་རྟེན	monlam_llm	Melong replaced the dictionary's word	ཡོངས་ཁྱབ་གཟོ་བ / འཇིག་རྟེན / འཇིག་རྟེན་གྱི་ཁམས
+world	world	nature	ས་གཞི	monlam_llm	Melong replaced the dictionary's word	ཇིག་རྟེན / འཛམ་གླིང
+all	all	numbers	ཚང་མ	monlam_llm	Melong replaced the dictionary's word	ཆ་ཚང / ཆར / མཐའ་དག / ཡོངས / ཀུན་ལ / ཀུན
+count	count	numbers	གྲངས་ཀ	monlam_llm	Melong replaced the dictionary's word	བགྲང་གྲངས / བགྲང / བགྲང་བ / བགྲངས
+dozen	dozen	numbers	བཅུ་གཉིས	monlam_llm	Melong replaced the dictionary's word	བཅུ་གཉིས་ཚན་པ
+less	less	numbers	ཉུང་བ	monlam_llm	Melong replaced the dictionary's word	མིང་ཚིག་ལ་ལའི་མཐར་སྦྱར་ན་མེད་པའི་དོན་སྟོན་པའི་སྦྱོར་ཚིག་སྟེ
+many	many	numbers	མང་པོ	monlam_llm	Melong replaced the dictionary's word	དུ་མ་ཞིག / མང་གྲངས / དུ་མ / དུ་ཞིག / དུ
+more	more	numbers	མང་བ	monlam_llm	Melong replaced the dictionary's word	ལྷག་པ / ཆེས / ལྷག / མང་བ
+none	none	numbers	གཅིག་ཀྱང་མེད	monlam_llm	Melong replaced the dictionary's word	མེད་པ / གང་ཡང / དགག་སྒྲ
+second	second	numbers	སྐར་ཆ་གཅིག	monlam_llm	Melong replaced the dictionary's word	གཉིས་པ / གཉིས་པོ / ཅིག་དང་ཡུད་ཙམ་ཞིག
+some	some	numbers	ཁ་ཤས	monlam_llm	Melong replaced the dictionary's word	རེ / ཁ་ཅིག / ཁ་ཅིག་ན་རེ / གང་དག / གང་ཡང་རུང་བ / གཞན་ཞིག
+losar	Losar	people	མི	monlam_llm	Melong replaced the dictionary's word	
+adult	adult	people	མི་རྒན་པ	monlam_llm	Melong replaced the dictionary's word	རྒན་ཚད་ལོངས་པ / རྒན
+baby	baby	people	ཕྲུ་གུ	monlam_llm	Melong replaced the dictionary's word	ཕྲུ་གུ་མ་འབྱར
+birthday	birthday	people	སྐྱེས་སྐར	monlam_llm	Melong replaced the dictionary's word	སྐྱེ་ཉིན / འཁྲུངས་སྐར / སྐྱེས་སྐར
+blessing	blessing	people	མི་ཚང	monlam_llm	Melong replaced the dictionary's word	བྱིན་གྱི་བརླབས / བྱིན་རླབས
+brother	brother	people	སྤུན་མཆེད	monlam_llm	Melong replaced the dictionary's word	ཚེ་དང་ལྡན་པ / མཆེད / སྐུ་མཆེད / གཅེན་པོ་དང་གཅུང་པོ / སྤུན་ཟླ
+card	card	people	ཁྱིམ	monlam_llm	Melong replaced the dictionary's word	ཁཱ
+celebration	celebration	people	དགའ་སྟོན	monlam_llm	Melong replaced the dictionary's word	སྲུང་བརྩི
+cousin	cousin	people	སྤུན་མཆེད	monlam_llm	Melong replaced the dictionary's word	ཕ་མ་སྤུན་ཕྲུག
+family	family	people	ཁྱིམ	monlam_llm	Melong replaced the dictionary's word	རིགས / རུས / རིགས་ཅན / རིས / རུས་པ
+festival	festival	people	དུས་ཆེན	monlam_llm	Melong replaced the dictionary's word	དགའ་སྟོན / དུས་སྟོན / སྤྲོ་སྐྱིད
+gift	gift	people	ལག་རྟགས	monlam_llm	Melong replaced the dictionary's word	གསོལ་རས / སྐྱེས / བྱིན་པ / སྦྱིན་པ / སྦྱིན་པར་བྱ་བ / སྦྱིན
+holiday	holiday	people	གུང་སེང	monlam_llm	Melong replaced the dictionary's word	དགུང་སེང / གུང་སེང
+joke	joke	people	ཀུ་རེ	monlam_llm	Melong replaced the dictionary's word	བཞད་གད་སློང་བ / ཀྱལ་ཀ / ཆོབ
+lama	lama	people	མི	monlam_llm	Melong replaced the dictionary's word	བླ་མ / ནང་པའི་བླ་མ
+monk	monk	people	གྲྭ་པ	monlam_llm	Melong replaced the dictionary's word	དགེ་སློང / དགེའ་སློང / དགེ་སློང་ཕ / ངུར་སྨིག་འཛིན་པ / ཏཱ་ཤི
+people	people	people	མི	monlam_llm	Melong replaced the dictionary's word	ཇིག་རྟེན / སྐྱེ་བོ / མི་དམངས / མི་རིགས
+prayer	prayer	people	མི	monlam_llm	Melong replaced the dictionary's word	སྨོན་ལམ / གསོལ་བ་གདབ་པ / གསོལ་བ་བཏབ / གསོལ་བ་འདེབས / གསོལ་འདེབས
+present	present	people	ལག་རྟགས	monlam_llm	Melong replaced the dictionary's word	ད་ལྡ / གསོལ་རས / སྐྱེས / གཞོ / ད་ལྟ་བ / ད་ལྟ
+song	song	people	གླུ་གཞས	monlam_llm	Melong replaced the dictionary's word	གླུ་དབྱངས / གླུ / གཞས
+stranger	stranger	people	རྒྱུས་མེད་ཀྱི་མི	monlam_llm	Melong replaced the dictionary's word	ངོ་མི་ཤེས་པའི་མི / ཆ་རྒྱུས་མེད་པའི་མི
+teenager	teenager	people	ན་གཞོན	monlam_llm	Melong replaced the dictionary's word	ན་ཆུང
+apartment	apartment	places	ཁང་པ	monlam_llm	Melong replaced the dictionary's word	ཁང་མིག
+bakery	bakery	places	བག་ལེབ་ཚོང་ཁང	monlam_llm	Melong replaced the dictionary's word	བག་ལེབ་སྲེག་ཁང / བག་ཟན་ཚོང་ཁང
+barber	barber	places	སྐྲ་བཞར་ཁང	monlam_llm	Melong replaced the dictionary's word	དྲེག་མཁན / སྐྲ་བཞར་མཁན
+butcher	butcher	places	ཤན་པའི་ཚོང་ཁང	monlam_llm	Melong replaced the dictionary's word	ཤན་པ / བཤན་པ
+cafe	cafe	places	ཇ་ཁང	monlam_llm	Melong replaced the dictionary's word	ཀོ་ཕི་ཚོང་ཁང / ཀེ་ཕེ
+church	church	places	ལྷ་ཁང	monlam_llm	Melong replaced the dictionary's word	ཆྭར་ཅི
+clinic	clinic	places	སྨན་ཁང	monlam_llm	Melong replaced the dictionary's word	དམར་འཁྲིད་སློབ་སྟོན / བརྟག་བཅོས་ཁང / སྨན་བཅོས་ཁང
+cottage	cottage	places	སྤྱིལ་བུ	monlam_llm	Melong replaced the dictionary's word	ཁང་བུ / གྲོང་གསེབ་ཁང་ཆུང
+court	court	places	ཁྲིམས་ཁང	monlam_llm	Melong replaced the dictionary's word	ཁབ / རྩེ་ཤོད / ངོ་བསྟོད་བྱེད་པ / ཁྲིམས་ར / སྒོ་ར
+courtyard	courtyard	places	ཁྱམས་རྭ	monlam_llm	Melong replaced the dictionary's word	ར་བ / ཁྱམས / ཁྱམས་ར
+gym	gym	places	རྩེད་ཐང	monlam_llm	Melong replaced the dictionary's word	གྱི་བསྡུས་ཚིག / རྩལ་སྦྱོང་ཁང
+hut	hut	places	སྦྲ་ཆུང	monlam_llm	Melong replaced the dictionary's word	ཁང་ཆུང / སྤྱིལ་བུ
+mill	mill	places	ཆུ་འཁོར	monlam_llm	Melong replaced the dictionary's word	ཆུ་འཐག
+monument	monument	places	དྲན་གསོའི་རྟེན	monlam_llm	Melong replaced the dictionary's word	དྲན་རྟེན / དྲན་རྟེན་དངོས་རྫས
+mosque	mosque	places	ཁ་ཆེའི་ལྷ་ཁང	monlam_llm	Melong replaced the dictionary's word	ཨི་སི་ལིམ་ཆོས་ཁང
+museum	museum	places	འགྲེམ་སྟོན་ཁང	monlam_llm	Melong replaced the dictionary's word	ཁྱད་ནོར་འགྲེམ་སྟོན་ཁང / དངོས་མང་བཤམས་སྟོན་ཁང / འགྲེམས་སྟོན་ཁང༌
+pharmacy	pharmacy	places	སྨན་ཁང	monlam_llm	Melong replaced the dictionary's word	སྨན་སྦྱོར / སྨན་སྦྱོར་ཁང
+skyscraper	skyscraper	places	མཐོ་ཁང	monlam_llm	Melong replaced the dictionary's word	གནམ་བསྙེགས་ཁང་བཟང
+stadium	stadium	places	རྩེད་ཐང	monlam_llm	Melong replaced the dictionary's word	རྩེད་ར
+statue	statue	places	སྐུ་འདྲ	monlam_llm	Melong replaced the dictionary's word	སྐུ / འདྲ་སྐུ
+supermarket	supermarket	places	ཚོང་ཁང་ཆེན་པོ	monlam_llm	Melong replaced the dictionary's word	རིམ་འདས་ཁྲོམ་ར / ལྷག་རིམ་ཁྲོམ་ར / སྣ་འཛོམས་ཁྲོམ་ར
+swimming-pool	swimming pool	places	ཆུ་རྫིང	monlam_llm	Melong replaced the dictionary's word	རྐྱལ་རྫིང
+tower	tower	places	མཁར་རྫོང	monlam_llm	Melong replaced the dictionary's word	ལྕོག་མཁར
+workshop	workshop	places	བཟོ་གྲྭ	monlam_llm	Melong replaced the dictionary's word	ལས་གྲྭ / ལས་གྲ / བཟོ་ཁང
+art	art	school	རི་མོ	monlam_llm	Melong replaced the dictionary's word	སྒྱུ་རྩལ
+board	board	school	ཤིང་ལེབ	monlam_llm	Melong replaced the dictionary's word	བསྒར་པང / པང་ལེབ / ལྷན་རྒྱས
+compass	compass	school	ཕྱོགས་སྟོན་འཁོར་ལོ	monlam_llm	Melong replaced the dictionary's word	རྒྱ་ཁྱོན / སྒོར་ཆས
+counting	counting	school	གྲངས་ཀ་རྒྱག་པ	monlam_llm	Melong replaced the dictionary's word	གྲངས་པ
+exam	exam	school	རྒྱུགས་སྤྲོད	monlam_llm	Melong replaced the dictionary's word	རྒྱུགས་ལེན
+globe	globe	school	སའི་གོ་ལ	monlam_llm	Melong replaced the dictionary's word	རིལ་པོ
+letter	letter	school	འཕྲིན་ཡིག	monlam_llm	Melong replaced the dictionary's word	གསལ་བྱེད / ཕྱག་བྲིས / བྲུ / ཡི་གེ / འཕྲིན་ཡིག
+marker	marker	school	སྨྱུ་གུ	monlam_llm	Melong replaced the dictionary's word	རྟགས / མཚམས་རྟགས
+math	math	school	རྩིས་རིག	monlam_llm	Melong replaced the dictionary's word	གྲངས་རིག
+medal	medal	school	བྱ་དགའ་རྟགས་མ	monlam_llm	Melong replaced the dictionary's word	རྟགས་མ / གཟེངས་རྟགས
+page	page	school	ཤོག་ལྷེ	monlam_llm	Melong replaced the dictionary's word	ཤོག་ངོས / དཔར / གླེགས་བུ
+paintbrush	paintbrush	school	རི་མོའི་པིར	monlam_llm	Melong replaced the dictionary's word	རིས་པིར / ཚོན་ཟེ
+paper-clip	paper clip	school	ཤོག་སྒྲོག	monlam_llm	Melong replaced the dictionary's word	འཁྱིལ་འཛིན
+picture-book	picture book	school	པར་རིས་དེབ	monlam_llm	Melong replaced the dictionary's word	པར་རིས་དཔེ་དེབ
+pin	pin	school	སྦྱར་ཤིང	monlam_llm	Melong replaced the dictionary's word	ཁབ་གཟེར / ཁབ་འཛེར
+poster	poster	school	སྦྱར་ཡིག	monlam_llm	Melong replaced the dictionary's word	གསལ་བསྒྲགས་སྦྱར་ཡིག / དྲིལ་བསྒྲགས་རི་མོ / སྦྱར་ཡིག
+printer	printer	school	པར་འདེབས་འཕྲུལ་ཆས	monlam_llm	Melong replaced the dictionary's word	པར་འཁོར / དཔར་པ / ཡིག་དཔར་ཆས / པར་སྐྲུན་འཕྲུལ་འཁོར
+projector	projector	school	བརྙན་འཕྲུལ	monlam_llm	Melong replaced the dictionary's word	བརྙན་སྟོན་འཕྲུལ་འཁོར / འཆར་གཞི་བཟོ་མཁན / བརྙན་གཏོང་འཕྲུལ / བརྙན་སྟོན / བརྙན་སྤྲོ་ཆས
+protractor	protractor	school	རྐྱོང་ཤད	monlam_llm	Melong replaced the dictionary's word	རྐྱོང་ཤད་ཤ་གནད / ཟུར་ཚད་འཇལ་ཆས
+report-card	report card	school	སྙན་ཐོ	monlam_llm	Melong replaced the dictionary's word	སྙན་ཤོག
+sharpener	sharpener	school	སྨྱུ་གུ་རྣོ་པོ	monlam_llm	Melong replaced the dictionary's word	
+slate	slate	school	སློབ་ཁྲིད	monlam_llm	Melong replaced the dictionary's word	གཡའ་མ
+stapler	stapler	school	སྟེབ་གཟེར	monlam_llm	Melong replaced the dictionary's word	སྟེབ་གཟེར་ཡོ་ཆས / དེབ་འཛེར་ཆས / དེབ་འཛེར་ཡོ་བྱད
+story	story	school	སྒྲུང	monlam_llm	Melong replaced the dictionary's word	གཏམ
+tablet	tablet	school	པང་ལེབ	monlam_llm	Melong replaced the dictionary's word	བྲི་པང / བྱང་བུ / འབྲི་པང / སྨན་ལེབ
+tape	tape	school	ཊེབ་ཐག	monlam_llm	Melong replaced the dictionary's word	སྒྲ་སྡུད་འཁོར་ཐགཊེབ་ཐག / སྒྲོག་ཐག / སྒྲ་སྡུད་འཁོར་ཐག
+test	test	school	རྒྱུགས	monlam_llm	Melong replaced the dictionary's word	ཚོད་ལྟ / བརྟག་དཔྱད་བྱེད་པ / ལྟ་ཚོད
+timetable	timetable	school	དུས་ཚོད	monlam_llm	Melong replaced the dictionary's word	དུས་ཁྲ
+writing	writing	school	ཡི་གེ་འབྲི་བ	monlam_llm	Melong replaced the dictionary's word	ཡི་གེ་འདྲི་བ / ཕྱག་བྲིས / ཕྲིན་ཡིག / བྲིས་བ / ཡི་གེར་འདྲི་བ / ཡིག་གཟུགས
+aquarium	aquarium	sea	ཆུ་གནས་སྲོག་ཆགས་རྫིང་བུ	monlam_llm	Melong replaced the dictionary's word	གཤེར་གནས་སྲོག་ཆགས་རྫིང་བུ / ཤེལ་ཁང་རྫིང་བུ
+beach	beach	sea	མཚོ་འགྲམ	monlam_llm	Melong replaced the dictionary's word	མཚོ་ཁ
+clam	clam	sea	མཚོ་འབུ	monlam_llm	Melong replaced the dictionary's word	ཉ་སོག
+coral	coral	sea	མཚོ་སྤུག	monlam_llm	Melong replaced the dictionary's word	སྤུག / སྤུག་གི་ཤིང / བྱུ་རུ
+dolphin	dolphin	sea	ཆུ་ནང་གི་ཉ་ཆེན	monlam_llm	Melong replaced the dictionary's word	ཌོལ་ཕིན / མཚོ་ཕག
+goldfish	goldfish	sea	ཉ་གསེར་མིག	monlam_llm	Melong replaced the dictionary's word	གསེར་ཉ
+prawn	prawn	sea	བྱེ་མ་ཀར	monlam_llm	Melong replaced the dictionary's word	ཤཱ་རྨིད
+seal	seal	sea	རྒྱ་མཚོའི་སྲོག་ཆགས	monlam_llm	Melong replaced the dictionary's word	ཕྱག་རྒྱ / རྒྱས་བཏབ / རྒྱ / རྒྱས་འདེབས
+seaweed	seaweed	sea	ཆུ་རྩྭ	monlam_llm	Melong replaced the dictionary's word	རྒྱ་མཚོའི་རྩྭ་ཡན
+shark	shark	sea	ཉ་ཆེན	monlam_llm	Melong replaced the dictionary's word	ཉ་ཆེན་ཤཱརྐ / གཏུམ་ཉ
+shrimp	shrimp	sea	འབུ་རྐྱང	monlam_llm	Melong replaced the dictionary's word	འབུ་ཤཱ་མིག / ཆུ་འབུ་གློ་ཉ
+squid	squid	sea	མཚོ་འབུ	monlam_llm	Melong replaced the dictionary's word	ཡན་ལག་བཅུ་ལྡན་གྱི་མགོ་བོ་ལག་འབྲེལ་གྱི་མཚོ་འབུ་ཞིག
+tuna	tuna	sea	ཉ་ཊུ་ན	monlam_llm	Melong replaced the dictionary's word	མཚོ་ཉ་ཊུ་ན
+walrus	walrus	sea	རྒྱ་མཚོའི་སེམས་ཅན	monlam_llm	Melong replaced the dictionary's word	ཝོལ་རས
+cone	cone	shapes	ཟླུམ་པོ་རྩེ་རྣོན	monlam_llm	Melong replaced the dictionary's word	ཟླུམ་པོ་རྩེ་སྨྱུང / སྙུང་དབྱིབས
+cross	cross	shapes	སྣོལ་རྟགས	monlam_llm	Melong replaced the dictionary's word	སྣོལ་བ / སོན / ཀུ་རོ་སི / ཀུ་རུ་ཁ
+cube	cube	shapes	ཤོ་གཟུགས	monlam_llm	Melong replaced the dictionary's word	ཤོ་གཟུགས་མ / གྲུ་བཞི་ཤོ་གཟུགས་མ / དངོས་སྣང་གྲུ་བཞི་མ / རང་སུམ་སྒྱུར
+curve	curve	shapes	ཁྱོག་པོ	monlam_llm	Melong replaced the dictionary's word	ཁྱོག་ཐིག / གུག་གུག / འཁྱོག་ཐིག
+edge	edge	shapes	མཐའ	monlam_llm	Melong replaced the dictionary's word	དངོ
+flat	flat	shapes	ལེབ་མོ	monlam_llm	Melong replaced the dictionary's word	ཕྱ་ལེ / ཐེར་ལེབ / ཕྱང་ངེ་བ / ཞུམ
+half	half	shapes	ཕྱེད	monlam_llm	Melong replaced the dictionary's word	སྔ / ཕྱེད་ཀ
+pattern	pattern	shapes	རི་མོ	monlam_llm	Melong replaced the dictionary's word	རྒྱན་རིས / ཕུལ་དུ་བྱུང་བའི་མིག་དཔེ / འགྲོས
+sphere	sphere	shapes	པོ་ལོ	monlam_llm	Melong replaced the dictionary's word	གནས / ཀློང / ཁོར / ངང / དཁྱིལ་འཁོར / དབྱིངས
+spiral	spiral	shapes	གཅུས་སྒྲིལ	monlam_llm	Melong replaced the dictionary's word	གཅུས་སྒྲིམ་ཅན
+coach	coach	sports	རྐང་འཁོར	monlam_llm	Melong replaced the dictionary's word	བཞོན་པ / འགྲུལ་འཁོར / སྦྱོང་ཁྲིད་པ
+hockey	hockey	sports	ཧོག་ཀིའི་སྤོ་ལོ	monlam_llm	Melong replaced the dictionary's word	ཧོག་ཀིའ / དབྱུག་འཁྱོག་སྤོ་ལོ / ཧོག་ཀི
+jersey	jersey	sports	རྩེད་ཆས་སྟོད་ཐུང	monlam_llm	Melong replaced the dictionary's word	ཅེ་ནལ་གླིང་ཕྲན་ཆེ་ཤོས་ཀྱི་མིང
+long-jump	long jump	sports	རྒྱང་མཆོངས	monlam_llm	Melong replaced the dictionary's word	རྒྱང་མཆོང
+match	match	sports	མེ་འབར	monlam_llm	Melong replaced the dictionary's word	ཟླ་སྒྲིག / དོ / མུ་ཟི / མུ་ཟེ / ཞུགས་མེ་མུ་ཟེ
+referee	referee	sports	རྩེད་འགྲན་པ	monlam_llm	Melong replaced the dictionary's word	རྩེད་དཔང / རྩེད་དཔང༌
+running	running	sports	རྒྱུག་པ	monlam_llm	Melong replaced the dictionary's word	ཁོར་སྐྱོད་བྱེད་བཞིན་པ / མུ་སྦྲེལ
+score	score	sports	སྐར་མ	monlam_llm	Melong replaced the dictionary's word	ཉག་ག / བསྡུར་སྐར
+shuttlecock	shuttlecock	sports	བྱ་སྒྲོ	monlam_llm	Melong replaced the dictionary's word	རྩེད་ཆས་བྱ་སྒྲོ / ཐེབས་པད
+skating	skating	sports	དར་ཤུད་རྒྱག་པ	monlam_llm	Melong replaced the dictionary's word	དར་ཤུད / ཤུད་རྩེད
+track	track	sports	རྒྱུག་ལམ	monlam_llm	Melong replaced the dictionary's word	སྡུད་ལམ / འཕལ་ལམ / རྐང་ལམ / རྒྱུག་འགྲན / ཤུལ་ལམ
+volleyball	volleyball	sports	སྤོ་ལོ	monlam_llm	Melong replaced the dictionary's word	ཕྲེང་གྲུག / དྲྭ་སྤོལ
+win	win	sports	རྒྱལ་ཁ	monlam_llm	Melong replaced the dictionary's word	སྡུད་པ / རྒྱལ་བ
+wrestling	wrestling	sports	འཛིང་རེས	monlam_llm	Melong replaced the dictionary's word	སྦེ་ག
+yoga	yoga	sports	རྣལ་འབྱོར་སྦྱོང་བ	monlam_llm	Melong replaced the dictionary's word	རྣལ་འབྱོར / བྱོར་འབྲེལ
+potala	Potala	tibetan culture	པོ་ཏ་ལ	monlam_llm	Melong replaced the dictionary's word	གྲུ་འཛིན་རི
+endless-knot	endless knot	tibetan culture	མདུད་པ་མཐའ་མེད	monlam_llm	Melong replaced the dictionary's word	དཔལ་བེའུ / དཔལ་གྱི་བེའུ
+lungta	lungta	tibetan culture	ལུང་ཐང	monlam_llm	Melong replaced the dictionary's word	
+pangden	pangden	tibetan culture	རིག་གཞུང	monlam_llm	Melong replaced the dictionary's word	
+pecha	pecha	tibetan culture	པོ་ཏི	monlam_llm	Melong replaced the dictionary's word	
+august	August	time	བརྒྱད་པ	monlam_llm	Melong replaced the dictionary's word	བསྔགས་འོས
+july	July	time	ཕྱི་ཟླ་བདུན་པ	monlam_llm	Melong replaced the dictionary's word	ཕྱི་ཟླ་བདུན་པ་སྟེ་ཇུ་ལི་སི་སར་གྱི་མིང་ནས་དྲངས་པ
+tuesday	Tuesday	time	གཟའ་མིག་དམར	monlam_llm	Melong replaced the dictionary's word	མིག་དམར / རེས་གཟའ་མིག་དམར
+wednesday	Wednesday	time	ལྷག་པའི་ཉིན	monlam_llm	Melong replaced the dictionary's word	ལྷག་པ / རེས་གཟའ་ལྷག་པ
+age	age	time	ལོ	monlam_llm	Melong replaced the dictionary's word	དགུང་གྲངས / བསྐལ་པ / རྒ་རྒ / རྒ / ཚེ་ཚད / ན་ཚོད
+late	late	time	ཕྱིས	monlam_llm	Melong replaced the dictionary's word	ཕྱི་པོ
+minute	minute	time	སྐར་མ་གཅིག	monlam_llm	Melong replaced the dictionary's word	ཅིག་དང་ཡུད་ཙམ་ཞིག / ཕྲ་མོ / ཕྲ་རབ / ཕྲན་བུ / ཕྲན་རབ / ཕྲན
+moment	moment	time	སྐད་ཅིག	monlam_llm	Melong replaced the dictionary's word	ཐང / མོད / ཐང་ཅིག / ཡུད་ཙམ་ཞིག / ཡུད་ཙམ / ཡུད
+past	past	time	སྔོན་མ	monlam_llm	Melong replaced the dictionary's word	དས / དས་པ / འདས་པའི
+soon	soon	time	མགྱོགས་པོ	monlam_llm	Melong replaced the dictionary's word	མགྱོགས་པོར
+yesterday	yesterday	time	ཁ་སང	monlam_llm	Melong replaced the dictionary's word	ཁ་ས
+blade	blade	tools	གྲིའི་སོ	monlam_llm	Melong replaced the dictionary's word	ངོས / རླུང་གཤོག
+bolt	bolt	tools	ཨ་ཤིང	monlam_llm	Melong replaced the dictionary's word	ཨ་ཤིང་རྒྱག་པའམ་ཐེབས་པ / ཐོག་ལྕགས / མདའ་ཐུང / གཅུས་ཕུར
+brush	brush	tools	སོ་སྤུ་སྨྱུག	monlam_llm	Melong replaced the dictionary's word	སྤུ་སྨྱུག / ཕག་ཟེ
+crowbar	crowbar	tools	འཇོར	monlam_llm	Melong replaced the dictionary's word	འཇའ་ཤིང
+drill	drill	tools	གསོར་འབིག	monlam_llm	Melong replaced the dictionary's word	གསོར
+hinge	hinge	tools	སྒོ་ལྕགས	monlam_llm	Melong replaced the dictionary's word	དབྱེ་ལྕགས / ཀབ་སྦྱར / ལྟེབ་སྒྲོག
+level	level	tools	ཆུ་ཚད	monlam_llm	Melong replaced the dictionary's word	རིམ་པ / གནས་སྐབས / ཕྱ་ལེ་བ / ས / ས་ཁོད་འཇལ་ཆས
+nut	nut	tools	སྐོགས་ཤིང་འབྲས	monlam_llm	Melong replaced the dictionary's word	སྐོགས་མཁྲེགས་ཤིང་འབྲས / མོ་གཅུ
+pickaxe	pickaxe	tools	འཇོར	monlam_llm	Melong replaced the dictionary's word	ལ་ལྟོས
+pitchfork	pitchfork	tools	ཁ་དབྲག་གཟེར་མ	monlam_llm	Melong replaced the dictionary's word	ཁ་དབྲག
+pliers	pliers	tools	གཅུས་སྐམ	monlam_llm	Melong replaced the dictionary's word	གཅུས་འཛིན་སྐམ་པ
+pump	pump	tools	འཕྲུལ་འཁོར	monlam_llm	Melong replaced the dictionary's word	འཕེན
+roller	roller	tools	འཁོར་ལོ	monlam_llm	Melong replaced the dictionary's word	སྒྲིལ་ཤིང
+screwdriver	screwdriver	tools	གཅུ་སྐོར	monlam_llm	Melong replaced the dictionary's word	གཅུ་འབིགས / གཅུས་སྐོར
+tape-measure	tape measure	tools	ཐག་ཚད	monlam_llm	Melong replaced the dictionary's word	ཐག་ཁྲུ / འཇལ་ཐག
+washer	washer	tools	འཁྲུད་སྟན	monlam_llm	Melong replaced the dictionary's word	སྦྱོང་བྱེད / འཁྲུད་མཁན / འཛེར་སྟན
+wrench	wrench	tools	ལག་ཆ་སྒྲིམ་པ	monlam_llm	Melong replaced the dictionary's word	སྒྲིམ་པ / གཅུས་སྐམ
+ball	ball	toys	པོ་ལོ	monlam_llm	Melong replaced the dictionary's word	པུ་ལི / པོ་ལི / ཕོ་ལོང / འགྲིལ་རིལ
+balloon	balloon	toys	ལྒང་བུ	monlam_llm	Melong replaced the dictionary's word	སྒང་ཕུག / དབུགས་ལྒང
+board-game	board game	toys	རྩེད་ཆས	monlam_llm	Melong replaced the dictionary's word	གཞོང་རྩེད
+chessboard	chessboard	toys	རྩེད་གཞོང	monlam_llm	Melong replaced the dictionary's word	འགྲིག་གཞོང
+dollhouse	dollhouse	toys	བུ་མོའི་ཁང་པ	monlam_llm	Melong replaced the dictionary's word	
+frisbee	frisbee	toys	ལྡིང་སྒོར	monlam_llm	Melong replaced the dictionary's word	འཕུར་སྡེར / ལྡིང་སྡེར
+hopscotch	hopscotch	toys	རྡོ་མཆོང	monlam_llm	Melong replaced the dictionary's word	ས་རིས་ཐོག་གཏོང་རྒྱུའི་ཕྲུ་གྲུའི་རྩེད་མོ་ཞིག / ཁྲ་མཆོང / ཧོབ་མཆོང
+kite	kite	toys	ཤོག་བྱ	monlam_llm	Melong replaced the dictionary's word	ནེ་ལ / ཨོལ་པ / འོལ་པ / ཤོག་བྱ
+origami	origami	toys	ཤོག་ལྟེབ་རྩེད་ཆས	monlam_llm	Melong replaced the dictionary's word	ཤོག་ལྟེབ་སྒྱུ་རྩལ
+puzzle	puzzle	toys	པཟིལ	monlam_llm	Melong replaced the dictionary's word	མགོ་རྙོག
+race-car	race car	toys	རྩེད་འཁོར	monlam_llm	Melong replaced the dictionary's word	འགྲན་འཁོར
+rattle	rattle	toys	ཁྲོག་སྒྲ་ཅན	monlam_llm	Melong replaced the dictionary's word	ཁྲོག་སྒྲ་སྒྲོག་པའམ་གྲགས་པ / ཁྲོག་ཁྲོག་གི་སྒྲ་འབྱིན་པ
+rocking-horse	rocking horse	toys	འཁྱོམ་རྟིའུ	monlam_llm	Melong replaced the dictionary's word	འཁྱོམ་འགུལ་རྟིའུ / འགུལ་རྟ
+sand	sand	toys	བྱེ་མ	monlam_llm	Melong replaced the dictionary's word	བྱེ / བྱེ་མ
+sandcastle	sandcastle	toys	བྱེ་མའི་མཁར	monlam_llm	Melong replaced the dictionary's word	བྱེ་མའི་རྒྱལ་ཁང༌
+scooter	scooter	toys	ཁྱུག་འགྲོ་བྱེད	monlam_llm	Melong replaced the dictionary's word	ཁྱུག་འགྲོ་བྱེད་མཁན
+slinky	slinky	toys	སྤྲུག་སྤྲུག	monlam_llm	Melong replaced the dictionary's word	འཇབ་བུས་སྐྱོད་པ
+tag	tag	toys	རྩེད་ཆས	monlam_llm	Melong replaced the dictionary's word	སྣེ་ཤན / སྐུད་སྣེའི་ཤན་ལྕགས / རྟགས་བྱང
+tea-set	tea set	toys	ཇ་ཆས	monlam_llm	Melong replaced the dictionary's word	ཇ་ཆས / ཇ་དཀར་ཆ་འགྲིག
+toy-car	toy car	toys	རྩེད་ཆས	monlam_llm	Melong replaced the dictionary's word	
+toy-gun	toy gun	toys	རྩེད་མེ་མདའ	monlam_llm	Melong replaced the dictionary's word	
+tricycle	tricycle	toys	རྐང་འཁོར་ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	རྐང་འཁོར་འཁོར་གསུམ་མ / འཁོར་གསུམ་མ
+whistle	whistle	toys	ཤུག་པ	monlam_llm	Melong replaced the dictionary's word	ཤུ / བཤུག་རིལ
+artichoke	artichoke	vegetables	དོ་བའི་ཏོག	monlam_llm	Melong replaced the dictionary's word	དོ་བའི་ཏོག་མ
+basil	basil	vegetables	རྩྭ་སྨན་ཏུལ་སི	monlam_llm	Melong replaced the dictionary's word	ཨ་རྫ་ཀ / ཨརྫ་ཀ / ཏུལ་སི
+bean	bean	vegetables	སྲན་མ	monlam_llm	Melong replaced the dictionary's word	སྲན / རྒྱ་སྲན
+broccoli	broccoli	vegetables	སྤོའུ་ཚལ	monlam_llm	Melong replaced the dictionary's word	ཐེའུ་པད་ཚལ / ཐོའུ་པད་ཚལ / མེ་ཏོག་ལྗང་ཚལ / མེ་ཚལ་ལྗང་ཁུ
+cabbage	cabbage	vegetables	པད་ཚལ	monlam_llm	Melong replaced the dictionary's word	ལོ་འཁོར་པད་ཚལ / པད་ལོག / ཚལ་ལོག
+carrot	carrot	vegetables	ལ་ཕུག	monlam_llm	Melong replaced the dictionary's word	གུང་ལ་ཕུག / གུང་ལ་ཕུགལ་སེར / ལབ་དམར / ལབ་སེར
+cauliflower	cauliflower	vegetables	པད་ཚལ	monlam_llm	Melong replaced the dictionary's word	མེ་ཏོག་པད་ཚལ
+celery	celery	vegetables	སེལ་རི	monlam_llm	Melong replaced the dictionary's word	སྐམ་སྐྱེས་བྱིན་ཚལ / ཆིན་ཚལ / ལྕ་ཚལ
+cucumber	cucumber	vegetables	ཁུ་བུར	monlam_llm	Melong replaced the dictionary's word	ཁི་ར / རྡོ་ཀུ་བ
+eggplant	eggplant	vegetables	བྲ་བོ	monlam_llm	Melong replaced the dictionary's word	དོ་ལུམ་མ
+fennel	fennel	vegetables	སྒོག་པ	monlam_llm	Melong replaced the dictionary's word	ཤིང་ཀུན / ཟི་ར་དཀར་པོ / སོམ
+ginger	ginger	vegetables	སྒ་སྨུག	monlam_llm	Melong replaced the dictionary's word	སྒ་སྐྱ / སྒ་སྨུག / སྒ / ལྒ / བཅའ་ལྒ
+kale	kale	vegetables	ལོ་མ	monlam_llm	Melong replaced the dictionary's word	ལ་ལྟོས
+leek	leek	vegetables	སྒོག་པ	monlam_llm	Melong replaced the dictionary's word	རི་སྒོག / སྒོག་མ་བཙོང༌
+lettuce	lettuce	vegetables	ལོ་སེར	monlam_llm	Melong replaced the dictionary's word	དཀར་ཚལ / པད་སིབ / རྗེན་ཚལ
+okra	okra	vegetables	ལོ་མ	monlam_llm	Melong replaced the dictionary's word	ལ་ལྟོས
+parsley	parsley	vegetables	པར་སེ་ལི	monlam_llm	Melong replaced the dictionary's word	དྲི་ངད་ཅན་གྱི་སྔོ་ཚལ་ཞིག
+spinach	spinach	vegetables	ལོ་མ	monlam_llm	Melong replaced the dictionary's word	སྔོ་པཱ་ལག / ཚོད་སྣག / སྤོ་ཚལ
+sweet-potato	sweet potato	vegetables	ཞོག་ཁོག་མངར་མོ	monlam_llm	Melong replaced the dictionary's word	ཞོག་མངར / རྒྱ་གར་བྲོ་མ
+yam	yam	vegetables	གྲོ་མ	monlam_llm	Melong replaced the dictionary's word	དམའ་སར་སྐྱེ་བའི་གྲོ་མའི་རིགས་ཤིག
+zucchini	zucchini	vegetables	ཀ་པེད	monlam_llm	Melong replaced the dictionary's word	ཛུ་ཀི་ཀ་པེད / ལ་ལྟོས
+ambulance	ambulance	vehicles	སྨན་ཁང་འདྲེན་འཁོར	monlam_llm	Melong replaced the dictionary's word	ནད་པ་འདྲེན་འཁོར / མྱུར་སྐྱོབ་རླངས་འཁོར
+bulldozer	bulldozer	vehicles	འཕྲུལ་འཁོར	monlam_llm	Melong replaced the dictionary's word	འཕྲུལ་གླང / ས་གཤོང་འཕྲུལ་འཁོར / ས་འདེད་འཁོར
+bus-stop	bus stop	vehicles	སྤྱི་འཁོར་བབས་ཚིགས	monlam_llm	Melong replaced the dictionary's word	སྤྱི་འཁོར་བཀག་ས
+canoe	canoe	vehicles	ཀོ་གྲུ	monlam_llm	Melong replaced the dictionary's word	ཀོ་བ / ཀོ་གྲུ་རྩེ་སྙུང
+carriage	carriage	vehicles	རླངས་འཁོར	monlam_llm	Melong replaced the dictionary's word	བཞོན་པ / ཤིང་རྟ་འཁོར་ལོ / དོས་གླ
+cart	cart	vehicles	འཁོར་ལོ	monlam_llm	Melong replaced the dictionary's word	ཤིང་རྟ / དྲུད་འཁོར
+dump-truck	dump truck	vehicles	ས་འདྲུད་འཁོར་ལོ	monlam_llm	Melong replaced the dictionary's word	རང་འབོག་ཟོང་འཁོར / སྙིགས་འཁོར
+engine	engine	vehicles	འཕྲུལ་འཁོར	monlam_llm	Melong replaced the dictionary's word	ཕྲུལ་འཁོར / ཨིན་ཇེན / མ་འཕྲུལ / འཕྲུལ་འཁོར་ཨ་མ
+excavator	excavator	vehicles	ས་འབྲུ	monlam_llm	Melong replaced the dictionary's word	ས་དོང་འབྲུ་མཁན / འབྲུད་འཁོར
+ferry	ferry	vehicles	གྲུ་གཟིངས	monlam_llm	Melong replaced the dictionary's word	གྲུ་ཁ / སྒྲོལ་གཟིངས
+fuel	fuel	vehicles	སྣུམ	monlam_llm	Melong replaced the dictionary's word	བུད་ཤིང / བུད་རྫས / འབར་རྫས
+glider	glider	vehicles	འཕུར་གྲུ	monlam_llm	Melong replaced the dictionary's word	ལྡིང་གྲུ
+harbor	harbor	vehicles	རླངས་འཁོར་འཇོག་ས	monlam_llm	Melong replaced the dictionary's word	ཇུག་ངོགས
+horse-cart	horse cart	vehicles	ཤིང་རྟ	monlam_llm	Melong replaced the dictionary's word	
+jeep	jeep	vehicles	རླངས་འཁོར	monlam_llm	Melong replaced the dictionary's word	ཇིབ་འཁོར / ལྗིབ་འཁོར
+license-plate	license plate	vehicles	རླངས་འཁོར་གྱི་ཨང་རྟགས	monlam_llm	Melong replaced the dictionary's word	ཆོག་ཐམ་བྱང་བུ / ཆོག་ཐམ་གླེགས་བུ
+parking-lot	parking lot	vehicles	འཁོར་ལོ་འཇོག་ས	monlam_llm	Melong replaced the dictionary's word	འཁོར་ལྷས
+police-car	police car	vehicles	ཉེན་རྟོག་པའི་རླངས་འཁོར	monlam_llm	Melong replaced the dictionary's word	ཉེན་རྟོག་རླངས་འཁོར
+port	port	vehicles	རླངས་འཁོར	monlam_llm	Melong replaced the dictionary's word	མཐུད་ཁ / ངོགས / ཇུག་ངོགས / སྣེ་ཁུང
+raft	raft	vehicles	གྲུ་གཟིངས	monlam_llm	Melong replaced the dictionary's word	གདུང་གྲུ / རྫིངས
+rickshaw	rickshaw	vehicles	ལག་འཁོར	monlam_llm	Melong replaced the dictionary's word	འཁྱོགས / རིག་ཤཱ / མི་ཤུགས་འཁོར་ལོ
+road	road	vehicles	ལམ	monlam_llm	Melong replaced the dictionary's word	ལམ་ཁ / ལམ
+signpost	signpost	vehicles	ལམ་རྟགས	monlam_llm	Melong replaced the dictionary's word	ལམ་རྟགས་ཀ་བ
+steering-wheel	steering wheel	vehicles	ཁ་ལོ	monlam_llm	Melong replaced the dictionary's word	ཁ་འཁོར / ཁ་ལོ་གཅུ་བྱེད་འཁོར་ལོ
+street	street	vehicles	ལམ	monlam_llm	Melong replaced the dictionary's word	ཁྲོམ་ལམ / སྲང་ལམ / ཁྲོམ
+submarine	submarine	vehicles	ཆུའི་འོག་གི་གྲུ	monlam_llm	Melong replaced the dictionary's word	མཚོ་འོག་གི / གཏིང་གྲུ / བྱིངས་གྲུ
+tank	tank	vehicles	རླངས་འཁོར	monlam_llm	Melong replaced the dictionary's word	གསོག་མཛོད / ཆུ་མཛོད / འཐབ་འཁོར
+taxi	taxi	vehicles	གླ་འཁོར	monlam_llm	Melong replaced the dictionary's word	གླ་རྒྱུག་མོ་ཊ / གླ་འཁོར
+tire	tire	vehicles	འཁོར་ལོ	monlam_llm	Melong replaced the dictionary's word	ཨོ་བརྒྱལ
+traffic-light	traffic light	vehicles	འགྲིམ་འགྲུལ་གློག་དམར	monlam_llm	Melong replaced the dictionary's word	གློག་དམར་ལྗང / འགྲུལ་ལམ་གློག་བརྡ
+train	train	vehicles	མེ་འཁོར	monlam_llm	Melong replaced the dictionary's word	ཆེད་དུ་བྱ / རྣམ་པར་སྦྱོང་བ / སྦྱང / སྦྱང་བ / སྦྱངས་པ / སྦྱངས
+truck	truck	vehicles	རླངས་འཁོར	monlam_llm	Melong replaced the dictionary's word	དོས་འཁོར / རླངས་འཁོར་ཆེ་བ
+van	van	vehicles	སྣུམ་འཁོར	monlam_llm	Melong replaced the dictionary's word	ལྦེན་སྣུམ་འཁོར
+wagon	wagon	vehicles	རླངས་འཁོར་ཆུང་ཆུང	monlam_llm	Melong replaced the dictionary's word	ཟོག་འདྲེན་རླངས་འཁོར
+wiper	wiper	vehicles	ཕྱིས་བྱེད	monlam_llm	Melong replaced the dictionary's word	འབྱིད་བྱེད
+yacht	yacht	vehicles	གྲུ་གཟིངས	monlam_llm	Melong replaced the dictionary's word	དར་གྲུ
+zebra-crossing	zebra crossing	vehicles	རྐང་ལམ	monlam_llm	Melong replaced the dictionary's word	ཁྲ་ལམ / འཕྲེད་བཅད་རྐྱང་ལམ
 fold	fold	actions	ལྟེབ	monlam_llm	No dictionary entry; translated by Melong	
 pick-up	pick up	actions	ལེན་པ	monlam_llm	No dictionary entry; translated by Melong	
 beak	beak	animals	མཆུ་ཏོ	monlam_llm	No dictionary entry; translated by Melong	

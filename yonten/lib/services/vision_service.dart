@@ -23,6 +23,18 @@ class ScanRetry extends ScanOutcome {
   const ScanRetry([this.reason = '']);
 
   final String reason;
+
+  /// A person, or something not suitable for a child. The photo isn't kept
+  /// (D83).
+  bool get unsafe => reason == 'not_kid_safe';
+}
+
+/// Yonten is resting: today's scan limit is reached, or the owner paused
+/// scanning (DECISIONS.md D82). The photo was not looked at.
+class ScanResting extends ScanOutcome {
+  const ScanResting({this.untilTomorrow = true});
+
+  final bool untilTomorrow;
 }
 
 /// Couldn't reach the server. The photo is queued and checked later.
@@ -89,6 +101,10 @@ class FunctionsVisionService implements VisionService {
 
   final FirebaseFunctions _functions;
 
+  /// Longer than the function's own 60 s limit. Giving up first would queue
+  /// the photo while the server still finishes it, and pay Gemini twice.
+  static const patience = Duration(seconds: 70);
+
   @override
   String get name => 'functions';
 
@@ -97,13 +113,17 @@ class FunctionsVisionService implements VisionService {
     try {
       final result = await _functions
           .httpsCallable('identify_object',
-              options: HttpsCallableOptions(timeout: const Duration(seconds: 45)))
+              options: HttpsCallableOptions(timeout: patience))
           .call<Map<String, dynamic>>({'image': base64Encode(jpeg)});
       final data = Map<String, dynamic>.from(result.data);
       if (data['status'] == 'found' && data['word'] is Map) {
         return ScanFound(ScanWord.fromMap(Map<String, dynamic>.from(data['word'] as Map)));
       }
-      return ScanRetry('${data['reason'] ?? ''}');
+      return switch (data['reason']) {
+        'limit' => const ScanResting(),
+        'paused' => const ScanResting(untilTomorrow: false),
+        final reason => ScanRetry('${reason ?? ''}'),
+      };
     } on FirebaseFunctionsException catch (e) {
       // Bad input is a retry; anything about reaching the server is a
       // queue, so the photo is checked when we're back online.

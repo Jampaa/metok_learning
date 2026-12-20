@@ -25,7 +25,7 @@ import 'prayer_wheel.dart';
 import 'result_card.dart';
 import 'viewfinder.dart';
 
-enum ScanState { looking, thinking, found, retry, queued }
+enum ScanState { looking, thinking, found, retry, queued, resting }
 
 /// Magic Eye (spec §5 Scanner). Opened from the nav's Scan button, or from
 /// the map's active node with [lessonId], in which case a find completes
@@ -118,6 +118,7 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
       case ScanState.found:
       case ScanState.queued:
       case ScanState.retry:
+      case ScanState.resting:
         _reset();
         return;
       case ScanState.looking:
@@ -163,6 +164,8 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
         _show(ScanState.retry);
       case ScanQueued():
         _show(ScanState.queued);
+      case ScanResting():
+        _show(ScanState.resting);
     }
   }
 
@@ -191,6 +194,8 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
         _after(YMotion.retryReturn, _reset);
       case ScanState.queued:
         _after(const Duration(milliseconds: 2600), _reset);
+      case ScanState.resting:
+        _after(const Duration(seconds: 6), _reset);
       case ScanState.looking:
       case ScanState.thinking:
         break;
@@ -203,6 +208,7 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
     ScanState.found => 'ཡག་པོ་རེད། Great find!',
     ScanState.retry => "Hmm, let's try again!",
     ScanState.queued => "I'll check it later!",
+    ScanState.resting => 'I looked at so many things today!',
   };
 
   @override
@@ -319,6 +325,21 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
                     ),
                   ),
                 ),
+              if (_state == ScanState.resting)
+                Positioned(
+                  left: 24,
+                  right: 24,
+                  bottom: 40,
+                  child: Center(
+                    child: ViewfinderSticker(
+                      text: switch (_result?.outcome) {
+                        ScanResting(untilTomorrow: false) =>
+                          'Yonten needs a rest. Come back soon!',
+                        _ => 'Yonten needs a rest. Come back tomorrow!',
+                      },
+                    ),
+                  ),
+                ),
             ],
           ),
         ),
@@ -378,7 +399,7 @@ class _ScannerScreenState extends ConsumerState<ScannerScreen> {
         step?.$1 ??
         switch (_state) {
           ScanState.retry => YontenPose.think,
-          ScanState.queued => YontenPose.idle,
+          ScanState.queued || ScanState.resting => YontenPose.idle,
           ScanState.found => YontenPose.crouch,
           _ => YontenPose.explore,
         };

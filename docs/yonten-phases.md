@@ -231,6 +231,31 @@ The same Flutter code base, so this phase is configuration, compliance and store
 
 Waiting on the owner's priorities and content (workbook chapters, art, which legacy features come back).
 
+## Phase 13: Soft launch (D81 onward)
+
+Let a few families test safely, let parents review words, and give the owner
+an admin page.
+
+**13a. Make it safe**
+- [x] The word functions take only an id; the server ships with the catalog.
+- [x] Daily scan and Monlam limits, with a pause switch.
+- [x] Unsafe photos are never uploaded. Blank words are looked up again.
+- [x] `/dev` left out of release builds. Word list and legal pages always refresh.
+
+**13b. Fix the sound**
+
+**13c. Parents review words**
+
+**13d. Admin page**
+
+**13e. Legal text and launch check**
+
+**Owner**
+- [ ] `firebase login` with the account that owns `tashi-learn`, set the new `MONLAM_API_KEY` secret, then deploy rules, functions and hosting.
+- [ ] Add `yonten.web.app` under Authentication → Authorized domains.
+- [ ] Set a monthly spend cap in AI Studio.
+- [ ] Register App Check during round 1 and enforce it before round 2 (D52).
+
 ## Order and parallel work
 
 ```

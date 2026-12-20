@@ -791,3 +791,50 @@ translate a word the dictionary doesn't have. `melong-2.8` answers in the
 same format. The local Monlam key was also replaced, because the old one
 had no dictionary credits left. Production needs the new key in Secret
 Manager and a functions deploy.
+
+## Phase 13: soft launch
+
+The plan: a few families test Yonten, parents review words while using it,
+and the owner (later a hired reviewer) handles their reports at `/admin`.
+
+**D81. Nothing a client sends goes into the shared word list.** `vocab` is
+shared by every child, but `lookup_word` and `get_word_audio` used to save
+the English text the app sent, so any guest could add a word.
+- They now take only a word id, always cleaned with `normalize_key`, so an
+  id can't reach another file (a crafted one could replace a sentence's
+  sound).
+- The word must already exist, from a scan or our 2,000-word catalog.
+  Anything else is "not found".
+- The functions now ship with the catalog (`functions/catalog.py` reads
+  `data/vocab_translations.json`), so a Gallery word always gets the Tibetan
+  and sound shown on screen, even if the catalog was never uploaded, and
+  costs no Monlam lookup.
+- A word saved without Tibetan while Monlam was down is looked up again on
+  the next scan. Before, it stayed blank.
+- `/dev` is left out of release builds: it can wipe a child's data.
+- The review report now also lists the 694 words where Melong replaced the
+  dictionary's word. It covers all 961 words that need a person.
+
+**D82. Daily limits.** Set in `functions/.env`, counted in `usage/{day}`
+(India time) inside a transaction, before Gemini is called.
+- **Scans:** 60 per account and 300 for everyone. At about 0.05 ₹ a scan,
+  that's at most 15 ₹ a day. The total matters most, because guest accounts
+  are free to make. This replaces the 60-an-hour idea in D79.
+- **Monlam calls started by the app:** 300 per account, 3,000 in total.
+- **Pause switch:** `system/config.scanningOn`, for the admin page.
+- **At the limit** the app says "Yonten needs a rest. Come back tomorrow!".
+  Scans already waiting in the offline queue stay there.
+- **Paying twice:** the app used to give up after 45 s while the server ran
+  for 60 s, then queue the same photo again. It now waits 70 s.
+
+**D83. Unsafe photos are never uploaded (changes D37).** A photo used to
+upload while Gemini was still looking at it, so a photo of a face was kept
+in the cloud. Now a photo is uploaded only after its scan has checked it.
+One that isn't kid-safe is deleted from the device too, with no record.
+Photos Yonten is simply unsure about are still kept, as D37 says. A photo
+taken while Yonten is resting isn't kept, because nobody checked it.
+
+**D84. Word list and legal pages always refresh.** Hosting told browsers to
+keep everything under `assets/` for 30 days, so a corrected catalog or
+privacy policy could take a month to arrive. Those two folders are now
+re-checked on every open.

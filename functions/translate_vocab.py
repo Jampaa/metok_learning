@@ -44,19 +44,16 @@ import httpx
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+from catalog import RESULTS, REVIEW, is_verified, vocab_doc  # noqa: E402
 from monlam import MelongUnavailable, MonlamClient, QuotaError  # noqa: E402
 from pipeline import normalize_key  # noqa: E402
 
 DATA = HERE / "data"
 WORDS = DATA / "common_words.tsv"
-RESULTS = DATA / "vocab_translations.json"
 REPORT = DATA / "review_report.tsv"
 # Firebase Admin key for --upload (git-ignored). GOOGLE_APPLICATION_CREDENTIALS
 # also works.
 SERVICE_ACCOUNT = HERE / "service-account.json"
-
-# Methods that need a person to look at them.
-REVIEW = {"monlam_llm", "dictionary_first", "dictionary_unpicked", "llm_pending", "none", "error"}
 
 # Methods to redo on the next run (Melong was down, or Monlam unreachable).
 RETRY = {"dictionary_unpicked", "llm_pending", "error", "none"}
@@ -176,20 +173,12 @@ def write_report(results: dict) -> None:
             "dictionary_unpicked": "Several meanings; Melong was down, first meaning kept for now",
             "llm_pending": "No dictionary entry; waiting for Melong (it was down)",
             "error": "Monlam unreachable; run again",
+            "melong_corrected": "Melong replaced the dictionary's word",
         }
         for r in rows:
             w.writerow([r["id"], r["english"], r["category"], r["tibetan"], r["source"],
                         why[r["method"]], " / ".join(r.get("candidates", []))])
     print(f"Review report: {len(rows)} words")
-
-
-# Tibetan a child may see under the current rule (D36): a dictionary word
-# with one meaning, or the meaning Melong picked from the dictionary's own.
-VERIFIED = {"dictionary", "dictionary_picked"}
-
-
-def is_verified(r: dict) -> bool:
-    return r.get("source") == "monlam_dictionary" and r.get("method") in VERIFIED and bool(r.get("tibetan"))
 
 
 CATALOG = HERE.parent / "yonten" / "assets" / "data" / "catalog.json"
@@ -218,24 +207,6 @@ def export_catalog() -> None:
     print(f"Wrote {CATALOG.relative_to(HERE.parent)}: {len(words)} words, "
           f"{sum(w['verified'] for w in words)} with Tibetan "
           f"({sum(w['needsReview'] for w in words)} from Melong), {len(order)} categories")
-
-
-def vocab_doc(r: dict) -> dict:
-    return {
-        "english": r["english"].lower(),
-        "tibetan": r["tibetan"],
-        "phonetic": "",
-        "category": r["category"],
-        "source": r["source"],
-        # Dictionary words are verified (D36). Melong translations are
-        # stored, flagged for review; whether children see them is the
-        # verification rule's call (DECISIONS.md D69).
-        "verified": is_verified(r),
-        "needsReview": r["method"] in REVIEW or r["method"] == "melong_corrected",
-        "previousTibetan": r.get("previous_tibetan", ""),
-        "dictionaryCandidates": r.get("candidates", []),
-        "translatedBy": r["method"],
-    }
 
 
 def run_upload(project: str, emulator: bool) -> None:

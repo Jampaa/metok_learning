@@ -27,6 +27,7 @@ abstract final class Routes {
   static const privacy = '/privacy';
   static const beta = '/beta';
 
-  /// Hidden developer screen (tokens, images, data debug); URL only.
+  /// Hidden developer screen (tokens, images, data debug); URL only, and
+  /// left out of release builds.
   static const dev = '/dev';
 }

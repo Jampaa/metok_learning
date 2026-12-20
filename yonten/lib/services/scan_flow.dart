@@ -21,13 +21,15 @@ class ScanResult {
 
 /// Everything that happens after the shutter (spec §5 Scanner, §7):
 ///
-/// 1. The photo is kept: saved on the device, uploaded in the background,
-///    and recorded in `photos` whatever the outcome (D37).
+/// 1. The photo is saved on the device.
 /// 2. Gemini (via `identify_object`) says what it is.
 /// 3. Found: the word goes in the Backpack with this photo, XP and streak
 ///    update, and if the scanner was opened from the map's active node,
-///    that lesson is completed. Retry: nothing else changes. No
-///    connection: the scan is queued and checked later.
+///    that lesson is completed. Retry: the photo is kept, nothing else
+///    changes (D37). Either way it's then uploaded in the background.
+///    Not kid-safe, or Yonten is resting: the photo is dropped and never
+///    uploaded (D82, D83). No connection: the scan is queued and checked
+///    later, and the photo stays on the device until then.
 class ScanFlow {
   ScanFlow({
     required this.vision,
@@ -51,39 +53,44 @@ class ScanFlow {
     final takenAt = _now();
     final photoId = PhotoStore.newId(takenAt);
     await photos.keep(photoId, jpeg);
-    final upload = photos.upload(photoId);
 
     final outcome = await vision.identify(jpeg);
-    await _settle(outcome, photoId, takenAt, upload, lesson: lesson, ordered: ordered);
+    await _settle(outcome, photoId, takenAt, lesson: lesson, ordered: ordered);
+    if (outcome is ScanFound || outcome is ScanRetry) {
+      final wordId = outcome is ScanFound ? outcome.word.id : null;
+      unawaited(photos.upload(photoId).then((url) {
+        if (url != null) repo.attachPhotoUrl(photoId, url, wordId: wordId);
+      }));
+    }
     return ScanResult(outcome, photoId, jpeg);
   }
 
   Future<void> _settle(
     ScanOutcome outcome,
     String photoId,
-    DateTime takenAt,
-    Future<String?> upload, {
+    DateTime takenAt, {
     Lesson? lesson,
     List<Lesson> ordered = const [],
   }) async {
     switch (outcome) {
       case ScanFound(:final word):
-        await photos.linkWord(photoId, word.id);
+        await photos.approve(photoId, wordId: word.id);
         await repo.recordPhoto(PhotoRecord(
             id: photoId, takenAt: takenAt, status: 'found', wordId: word.id));
         await repo.recordScan(word.toFound(photoId: photoId, at: takenAt));
         if (lesson != null && !lesson.isChest) {
           await repo.completeLesson(lesson, ordered);
         }
-        unawaited(upload.then((url) {
-          if (url != null) repo.attachPhotoUrl(photoId, url, wordId: word.id);
-        }));
+      case ScanRetry(unsafe: true):
+        await photos.discard(photoId);
+        await repo.removePhotoRecord(photoId);
       case ScanRetry():
+        await photos.approve(photoId);
         await repo.recordPhoto(
             PhotoRecord(id: photoId, takenAt: takenAt, status: 'retry'));
-        unawaited(upload.then((url) {
-          if (url != null) repo.attachPhotoUrl(photoId, url);
-        }));
+      case ScanResting():
+        // Nobody looked at it, so it isn't kept.
+        await photos.discard(photoId);
       case ScanQueued():
         await repo.recordPhoto(
             PhotoRecord(id: photoId, takenAt: takenAt, status: 'queued'));
@@ -107,7 +114,8 @@ class ScanFlow {
       ]);
 
   /// Checks queued scans now that we may be online. Stops at the first one
-  /// that still can't reach the server. Returns how many were settled.
+  /// that still can't reach the server, or when Yonten is resting. Returns
+  /// how many were settled. [sync] uploads their photos afterwards.
   Future<int> drainQueue(List<Lesson> ordered) async {
     var done = 0;
     for (final item in List.of(_queue)) {
@@ -119,14 +127,13 @@ class ScanFlow {
         continue;
       }
       final outcome = await vision.identify(jpeg);
-      if (outcome is ScanQueued) break;
+      if (outcome is ScanQueued || outcome is ScanResting) break;
       await store.write(StoreKeys.scanQueue, remaining);
       final lessonId = item['lessonId'] as String?;
       final lesson = lessonId == null
           ? null
           : ordered.where((l) => l.id == lessonId).firstOrNull;
       await _settle(outcome, photoId, DateTime.parse(item['takenAt'] as String),
-          photos.upload(photoId),
           lesson: lesson, ordered: ordered);
       done++;
     }
